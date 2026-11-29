@@ -1,0 +1,68 @@
+name: build-android
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: 读取子模块信息
+        run: cat .gitmodules || true
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Android SDK / NDK
+        uses: android-actions/setup-android@v3
+
+      - name: 安装 SDK 组件
+        run: |
+          yes | sdkmanager --licenses > /dev/null || true
+          sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0" "ndk;27.2.12479018" "cmake;3.22.1"
+
+      - name: 安装 Godot 4.7.2 与导出模板
+        run: |
+          set -e
+          curl -L -o godot.zip https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip
+          unzip -q godot.zip -d /opt/godot
+          chmod +x /opt/godot/Godot_v4.7.2-stable_linux.x86_64
+          sudo ln -sf /opt/godot/Godot_v4.7.2-stable_linux.x86_64 /usr/local/bin/godot
+          godot --version
+          curl -L -o templates.tpz https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_export_templates.tpz
+          mkdir -p ~/.local/share/godot/export_templates
+          unzip -q templates.tpz -d /tmp/tpl
+          mv /tmp/tpl/templates ~/.local/share/godot/export_templates/4.7.2.stable
+          ls ~/.local/share/godot/export_templates/4.7.2.stable | head
+
+      - name: 编译 C++ 扩展（Android arm64）
+        run: |
+          set -e
+          python3 -m pip install --quiet scons
+          cd gdext
+          scons platform=android arch=arm64 target=template_release -j4 \
+            ANDROID_HOME="$ANDROID_HOME" ANDROID_NDK_ROOT="$ANDROID_HOME/ndk/27.2.12479018" 2>&1 | tail -30
+
+      - name: 安装 Android 构建模板
+        run: |
+          godot --headless --path game --install-android-build-template || true
+          ls -la game/android 2>/dev/null | head
+
+      - name: 导出 APK
+        run: |
+          mkdir -p out
+          godot --headless --path game --export-debug "Android" ../out/PocketRA-debug.apk 2>&1 | tail -40
+          ls -lh out
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PocketRA-apk
+          path: out/*.apk
+          if-no-files-found: warn
