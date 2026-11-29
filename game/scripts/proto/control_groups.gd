@@ -134,7 +134,7 @@ func _draw() -> void:
 				draw_texture_rect(icon, ir, false, Color(0.6, 0.75, 1.0) if not pressed else Color(1, 1, 0.8))
 			# 中文时用深色条盖住图标上烘焙的英文名，改画中文名 + 数量；
 			# 英文/德文沿用图标自带的烘焙文字
-			if Lang.is_zh() and FileAccess.file_exists("res://i18n/cameos_zh/%s.png" % str(groups[i][0].type + "icon")):
+			if Lang.is_zh() and ResourceLoader.exists("res://i18n/cameos_zh/%s.png" % str(groups[i][0].type + "icon")):
 				# 图标本身已带中文名，只标数量
 				var small1 := int(maxf(8.0, Dp.px(8)))
 				var cnt1 := "×%d" % n

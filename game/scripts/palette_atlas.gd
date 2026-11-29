@@ -187,7 +187,7 @@ func make_rgba_texture(sprite: String, frame: int, player_row: int = 0) -> Image
 		if _zh_cameos.has(sprite):
 			return _zh_cameos[sprite]
 		var zp := "res://i18n/cameos_zh/%s.png" % sprite
-		if FileAccess.file_exists(zp):
+		if ResourceLoader.exists(zp):
 			var tex := load(zp)
 			if tex is Texture2D:
 				_zh_cameos[sprite] = tex

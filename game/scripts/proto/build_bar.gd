@@ -929,4 +929,4 @@ func has_zh_cameo(type_id: int) -> bool:
 	if n == "":
 		return false
 	var icon_name: String = world.types[n].get("icon", n + "icon")
-	return FileAccess.file_exists("res://i18n/cameos_zh/%s.png" % icon_name)
+	return ResourceLoader.exists("res://i18n/cameos_zh/%s.png" % icon_name)
