@@ -183,15 +183,18 @@ func _load_palette(path: String, player_colors: Array[Color]) -> void:
 
 func make_rgba_texture(sprite: String, frame: int, player_row: int = 0) -> ImageTexture:
 	# 中文图标：仓库内预渲染的 cameo（文字已画进图片，与英文/德文方式一致）
-	if Lang.is_zh() and frame == 0:
+	if Lang.is_zh() and frame == 0 and sprite.ends_with("icon"):
 		if _zh_cameos.has(sprite):
 			return _zh_cameos[sprite]
 		var zp := "res://i18n/cameos_zh/%s.png" % sprite
 		if ResourceLoader.exists(zp):
-			var tex := load(zp)
-			if tex is Texture2D:
-				_zh_cameos[sprite] = tex
-				return tex
+			var src := load(zp) as Texture2D
+			if src != null:
+				var img := src.get_image()
+				if img != null:
+					var it := ImageTexture.create_from_image(img)
+					_zh_cameos[sprite] = it
+					return it
 	if cameo_override != null and cameo_override.sprite_first_frame.has(sprite):
 		return cameo_override.make_rgba_texture(sprite, frame, player_row)
 	var f: Dictionary = _frames[frame_index(sprite, frame)]

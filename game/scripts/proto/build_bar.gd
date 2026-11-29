@@ -926,7 +926,7 @@ func has_zh_cameo(type_id: int) -> bool:
 	if world == null or world.atlas() == null:
 		return false
 	var n: String = world.type_names.get(type_id, "")
-	if n == "":
+	if n == "" or not world.types.has(n):
 		return false
 	var icon_name: String = world.types[n].get("icon", n + "icon")
 	return ResourceLoader.exists("res://i18n/cameos_zh/%s.png" % icon_name)
