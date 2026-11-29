@@ -1012,9 +1012,12 @@ func _build_ui() -> void:
 
 
 	var lang_btn := _button("", func(): pass, 268, 34)
-	lang_btn.text = tr("menu.options.language") % ("Deutsch" if Lang.is_de() else "English")
+	var lang_names := {"de": "Deutsch", "en": "English", "zh": "中文"}
+	lang_btn.text = tr("menu.options.language") % lang_names.get(Lang.code(), "English")
 	lang_btn.pressed.connect(func():
-		Lang.set_language("en" if Lang.is_de() else "de")
+		var order := ["en", "zh", "de"]
+		var idx := order.find(Lang.code())
+		Lang.set_language(order[(idx + 1) % order.size()])
 		_rebuild_ui("options"))
 	op.add_child(lang_btn)
 
