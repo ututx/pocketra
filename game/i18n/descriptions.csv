@@ -72,7 +72,7 @@ pt,Leichtes Aufklärungs- und Unterstützungsschiff. Kann U-Boote aufspüren.\nS
 qtnk,Fügt Fahrzeugen und Gebäuden in der Nähe seismischen Schaden zu.\nStark gegen Fahrzeuge und Gebäude\nSchwach gegen Infanterie und Flugzeuge,Deals seismic damage to nearby vehicles and structures.\nStrong vs Vehicles and Buildings\nWeak vs Infantry and Aircraft,对附近载具与建筑造成震波伤害。\n强于：载具与建筑\n弱于：步兵与飞机
 sam,Flugabwehrstellung. Braucht Strom.\nStark gegen Flugzeuge\nSchwach gegen Bodeneinheiten,Anti-Air base defense. Requires power to operate.\nStrong vs Aircraft\nWeak vs Ground units,防空基地防御设施，需要电力运行。\n强于：飞机\n弱于：地面单位
 sbag,Hält Infanterie und leichte Fahrzeuge auf. Von Panzern niederwalzbar.,Stops infantry and light vehicles. Can be crushed by tanks.,阻挡步兵与轻型车辆，可被坦克碾碎。
-shok,Elite-Infanterie mit tragbaren Tesla-Spulen.\nStark gegen Infanterie und Fahrzeuge\nSchwach gegen Flugzeuge,Elite infantry with portable Tesla coils.\nStrong vs Infantry and Vehicles\nWeak vs Aircraft,装备便携特斯拉线圈的精英步兵。\n强于：步兵与载具\n弱于：飞机
+shok,Elite-Infanterie mit tragbaren Tesla-Spulen.\nStark gegen Infanterie und Fahrzeuge\nSchwach gegen Flugzeuge,Elite infantry with portable Tesla coils.\nStrong vs Infantry and Vehicles\nWeak vs Aircraft,装备便携磁暴线圈的精英步兵。\n强于：步兵与载具\n弱于：飞机
 silo,Lagert überschüssiges verarbeitetes Erz und Edelsteine.,Stores excess refined Ore and Gems.,储存多余的矿石与宝石。
 spef,Sieht aus wie ein U-Boot-Bunker.,Looks like a Sub Pen.,看起来像潜艇坞。
 spen,Baut und repariert U-Boote und Transporter.,Produces and repairs submarines and transports.,生产并修理潜艇与运输船。
@@ -88,7 +88,7 @@ thf,Stiehlt feindliche Credits. Kapert feindliche Fahrzeuge.\nUnbewaffnet,Steals
 tran,Schneller Infanterie-Transporthubschrauber.\nUnbewaffnet,Fast infantry transport helicopter.\nUnarmed,快速步兵运输直升机。\n无武器
 truk,Bringt Bargeld zu anderen Spielern.\nUnbewaffnet,Transports cash to other players.\nUnarmed,把资金运给其他玩家。\n无武器
 tsla,Fortschrittliche Verteidigung. Braucht Strom. Kann getarnte Einheiten aufspüren.\nStark gegen Fahrzeuge und Infanterie\nSchwach gegen Flugzeuge,Advanced base defense. Requires power to operate. Can detect cloaked units.\nStrong vs Vehicles and Infantry\nWeak vs Aircraft,高级基地防御设施，需要电力运行，可探测隐形单位。\n强于：载具与步兵\n弱于：飞机
-ttnk,"Panzer mit montierter Tesla-Spule.\nStark gegen Infanterie, Fahrzeuge und Gebäude\nSchwach gegen Flugzeuge","Tank with mounted Tesla coil.\nStrong vs Infantry, Vehicles and Buildings\nWeak vs Aircraft",装有特斯拉线圈的坦克。\n强于：步兵、载具与建筑\n弱于：飞机
+ttnk,"Panzer mit montierter Tesla-Spule.\nStark gegen Infanterie, Fahrzeuge und Gebäude\nSchwach gegen Flugzeuge","Tank with mounted Tesla coil.\nStrong vs Infantry, Vehicles and Buildings\nWeak vs Aircraft",装有磁暴线圈的坦克。\n强于：步兵、载具与建筑\n弱于：飞机
 v2rl,Raketenartillerie mit großer Reichweite.\nStark gegen Infanterie und Gebäude\nSchwach gegen Fahrzeuge und Flugzeuge,Long-range rocket artillery.\nStrong vs Infantry and Buildings\nWeak vs Vehicles and Aircraft,远程火箭炮。\n强于：步兵与建筑\n弱于：载具与飞机
 volk,"Sowjetischer Spezialagent mit Schalldämpfer-Pistole und C4. Nur einer kann gebaut werden.\nStark gegen Infanterie, Fahrzeuge und Gebäude\nSchwach gegen Flugzeuge\nFähigkeit: Sprengt Gebäude mit C4","Soviet special agent with a silenced pistol and C4. Maximum of one can be built.\nStrong vs Infantry, Vehicles and Buildings\nWeak vs Aircraft\nSpecial: Destroys buildings with C4",装备消音手枪与 C4 的苏军特工，最多只能建造一名。\n强于：步兵、载具与建筑\n弱于：飞机\n特殊：用 C4 摧毁建筑
 weaf,Sieht aus wie eine Waffenfabrik.,Looks like a War Factory.,看起来像战车工厂。
