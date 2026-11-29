@@ -78,20 +78,8 @@ jobs:
       - name: 生成签名密钥并配置发布版
         run: |
           set -e
-          keytool -genkeypair -keystore game/release.keystore -alias dsh -keyalg RSA -keysize 2048 \
-            -validity 10000 -storepass dshpass -keypass dshpass -dname "CN=DSH" -noprompt
-          python3 - <<'EOF'
-import re
-p = 'game/export_presets.cfg'
-s = open(p).read()
-ents = [('keystore/release', 'res://release.keystore'), ('keystore/release_user', 'dsh'), ('keystore/release_password', 'dshpass')]
-for k, v in ents:
-    if re.search(rf'^{k}=', s, re.M):
-        s = re.sub(rf'^{k}=.*$', f'{k}="{v}"', s, flags=re.M)
-    else:
-        s = s.replace('gradle_build/export_format=0', 'gradle_build/export_format=0\n' + f'{k}="{v}"', 1)
-open(p, 'w').write(s)
-EOF
+          keytool -genkeypair -keystore game/release.keystore -alias dsh -keyalg RSA -keysize 2048 -validity 10000 -storepass dshpass -keypass dshpass -dname "CN=DSH" -noprompt
+          python3 tools/ci_set_keystore.py game/export_presets.cfg
           ls -l game/release.keystore
 
       - name: 导出 APK（发布版）
