@@ -129,7 +129,7 @@ class BuildSlot extends Control:
 
 			draw_rect(r.grow(-Dp.px(3)), Color(0, 0, 0, 0.34), true)
 
-		if not done and name_text != "" and Lang.is_zh():
+		if not done and name_text != "" and Lang.is_zh() and not has_zh_cameo(type_id):
 			var strip_h := Dp.px(11)
 			var strip := Rect2(r.position.x, r.end.y - strip_h, r.size.x, strip_h)
 			HudTheme.draw_nameplate(self, strip, name_text)
@@ -920,3 +920,13 @@ func _close_popup() -> void:
 	if _popup_backdrop != null:
 		_popup_backdrop.queue_free()
 		_popup_backdrop = null
+
+
+func has_zh_cameo(type_id: int) -> bool:
+	if world == null or world.atlas() == null:
+		return false
+	var n: String = world.type_names.get(type_id, "")
+	if n == "":
+		return false
+	var icon_name: String = world.types[n].get("icon", n + "icon")
+	return FileAccess.file_exists("res://i18n/cameos_zh/%s.png" % icon_name)

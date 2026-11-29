@@ -134,7 +134,16 @@ func _draw() -> void:
 				draw_texture_rect(icon, ir, false, Color(0.6, 0.75, 1.0) if not pressed else Color(1, 1, 0.8))
 			# 中文时用深色条盖住图标上烘焙的英文名，改画中文名 + 数量；
 			# 英文/德文沿用图标自带的烘焙文字
-			if Lang.is_zh():
+			if Lang.is_zh() and FileAccess.file_exists("res://i18n/cameos_zh/%s.png" % str(groups[i][0].type + "icon")):
+				# 图标本身已带中文名，只标数量
+				var small1 := int(maxf(8.0, Dp.px(8)))
+				var cnt1 := "×%d" % n
+				var w1 := font.get_string_size(cnt1, HORIZONTAL_ALIGNMENT_LEFT, -1, small1).x
+				draw_rect(Rect2(r.position.x + (r.size.x - w1) / 2.0 - Dp.px(2), r.end.y - small1 - Dp.px(4),
+						w1 + Dp.px(4), small1 + Dp.px(3)), Color(0, 0, 0, 0.85), true)
+				draw_string(font, Vector2(r.position.x + (r.size.x - w1) / 2.0, r.end.y - Dp.px(3)),
+						cnt1, HORIZONTAL_ALIGNMENT_LEFT, -1, small1, HudTheme.TEXT)
+			elif Lang.is_zh():
 				# 中文：深色条盖住图标上烘焙的英文名，改画中文名 + 数量
 				var strip_h := Dp.px(11)
 				var strip := Rect2(r.position.x, r.end.y - strip_h, r.size.x, strip_h)
