@@ -7,6 +7,7 @@ const CSV_PATH := "res://i18n/descriptions.csv"
 
 static var _de := {}
 static var _en := {}
+static var _zh := {}
 static var _loaded := false
 
 
@@ -24,9 +25,13 @@ static func _load() -> void:
 		if row.size() >= 3 and row[0] != "":
 			_de[row[0]] = row[1].replace("\\n", "\n")
 			_en[row[0]] = row[2].replace("\\n", "\n")
+			if row.size() >= 4:
+				_zh[row[0]] = row[3].replace("\\n", "\n")
 
 
 static func description(key: String) -> String:
 	_load()
+	if Lang.is_zh() and _zh.has(key):
+		return str(_zh[key])
 	var table := _de if Lang.is_de() else _en
 	return str(table.get(key, ""))
