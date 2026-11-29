@@ -136,20 +136,10 @@ func _draw() -> void:
 			# 英文/德文沿用图标自带的烘焙文字
 			if Lang.is_zh():
 				# 中文：深色条盖住图标上烘焙的英文名，改画中文名 + 数量
-				var small := int(maxf(8.0, Dp.px(8)))
-				var strip_h := small + Dp.px(4)
+				var strip_h := Dp.px(11)
 				var strip := Rect2(r.position.x, r.end.y - strip_h, r.size.x, strip_h)
-				draw_rect(strip, Color(0.05, 0.045, 0.03, 0.92), true)
 				var uname := Names.of_key(str(groups[i][0].type), str(groups[i][0].type))
-				var cnt := "×%d" % n
-				var label_txt := "%s %s" % [uname, cnt]
-				var tw2 := font.get_string_size(label_txt, HORIZONTAL_ALIGNMENT_LEFT, -1, small).x
-				if tw2 > strip.size.x - Dp.px(4):
-					label_txt = cnt
-					tw2 = font.get_string_size(label_txt, HORIZONTAL_ALIGNMENT_LEFT, -1, small).x
-				var at := Vector2(strip.position.x + maxf(2.0, (strip.size.x - tw2) * 0.5), strip.end.y - Dp.px(2))
-				draw_string(font, at, label_txt, HORIZONTAL_ALIGNMENT_LEFT, -1, small,
-						HudTheme.TEXT if not pressed else Color.BLACK)
+				HudTheme.draw_nameplate(self, strip, "%s ×%d" % [uname, n], 8.0)
 			else:
 				# 英文/德文：沿用图标自带的烘焙文字，只标数量
 				var small0 := int(maxf(8.0, Dp.px(8)))

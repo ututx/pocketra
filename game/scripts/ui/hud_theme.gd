@@ -38,6 +38,44 @@ static func font() -> Font:
 	return _font
 
 
+
+# 中文名条：盖住 cameo 上烘焙的英文名，做成红警风格的铜色铭牌
+static func draw_nameplate(ci: CanvasItem, rect: Rect2, text: String, font_size: float = 9.0) -> void:
+	var h := rect.size.y
+	var top := Color(0.28, 0.23, 0.12, 0.95)
+	var mid := Color(0.12, 0.10, 0.06, 0.95)
+	var bottom := Color(0.05, 0.045, 0.03, 0.95)
+	ci.draw_rect(Rect2(rect.position, Vector2(rect.size.x, h * 0.28)), top, true)
+	ci.draw_rect(Rect2(rect.position + Vector2(0, h * 0.28), Vector2(rect.size.x, h * 0.42)), mid, true)
+	ci.draw_rect(Rect2(rect.position + Vector2(0, h * 0.70), Vector2(rect.size.x, h * 0.30)), bottom, true)
+	ci.draw_line(rect.position, rect.position + Vector2(rect.size.x, 0),
+			Color(0.86, 0.71, 0.36, 0.55), maxf(1.0, Dp.px(1.0)))
+	ci.draw_line(rect.position + Vector2(0, rect.size.y), rect.position + Vector2(rect.size.x, rect.size.y),
+			Color(0.0, 0.0, 0.0, 0.65), maxf(1.0, Dp.px(1.0)))
+	var f := font()
+	if f == null:
+		return
+	var label := text.replace("假目标：", "假：")
+	var avail := rect.size.x - Dp.px(4)
+	var fs := int(maxf(8.0, Dp.px(font_size)))
+	var tw := f.get_string_size(label, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
+	while tw > avail and fs > 7:
+		fs -= 1
+		tw = f.get_string_size(label, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
+	var truncated := false
+	while tw > avail and label.length() > 2:
+		truncated = true
+		label = label.substr(0, label.length() - 1)
+		tw = f.get_string_size(label + "…", HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
+	if truncated:
+		label += "…"
+		tw = f.get_string_size(label, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
+	var at := Vector2(rect.position.x + maxf(2.0, (rect.size.x - tw) * 0.5),
+			rect.position.y + rect.size.y * 0.5 + fs * 0.36)
+	ci.draw_string(f, at + Vector2(1, 1), label, HORIZONTAL_ALIGNMENT_LEFT, -1, fs, Color(0, 0, 0, 0.85))
+	ci.draw_string(f, at, label, HORIZONTAL_ALIGNMENT_LEFT, -1, fs, Color(0.98, 0.95, 0.86))
+
+
 static var log_overlays := false
 
 static var log_tick := Callable()

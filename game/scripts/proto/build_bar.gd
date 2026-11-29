@@ -130,15 +130,9 @@ class BuildSlot extends Control:
 			draw_rect(r.grow(-Dp.px(3)), Color(0, 0, 0, 0.34), true)
 
 		if not done and name_text != "" and Lang.is_zh():
-			var lfs := int(maxf(9.0, Dp.px(9)))
-			var strip_h := lfs + Dp.px(3)
+			var strip_h := Dp.px(11)
 			var strip := Rect2(r.position.x, r.end.y - strip_h, r.size.x, strip_h)
-			draw_rect(strip, Color(0.05, 0.045, 0.03, 0.92), true)
-			var f2 := HudTheme.font()
-			var tw2 := f2.get_string_size(name_text, HORIZONTAL_ALIGNMENT_LEFT, -1, lfs).x
-			var tx := strip.position.x + maxf(2.0, (strip.size.x - tw2) * 0.5)
-			draw_string(f2, Vector2(tx, strip.end.y - Dp.px(3)), name_text,
-					HORIZONTAL_ALIGNMENT_LEFT, -1, lfs, HudTheme.TEXT)
+			HudTheme.draw_nameplate(self, strip, name_text)
 		if count > 0 and not done:
 			var covered := r.size.y * (1.0 - progress)
 			draw_rect(Rect2(r.position, Vector2(r.size.x, covered)), Color(0, 0, 0, 0.6), true)
