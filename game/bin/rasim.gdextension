@@ -7,6 +7,8 @@ compatibility_minimum = "4.7"
 
 macos.debug.arm64 = "res://bin/librasim.macos.arm64.dylib"
 macos.release.arm64 = "res://bin/librasim.macos.arm64.dylib"
+linux.debug.x86_64 = "res://bin/librasim.linux.x86_64.so"
+linux.release.x86_64 = "res://bin/librasim.linux.x86_64.so"
 android.debug.arm64 = "res://bin/librasim.android.arm64.so"
 android.release.arm64 = "res://bin/librasim.android.arm64.so"
 ios.debug = "res://bin/librasim.ios.xcframework"
