@@ -18,8 +18,8 @@ toast.cancelled,Abgebrochen,Cancelled,已取消
 toast.place_pending,"Einheiten weichen aus — hier wird gebaut, sobald der Platz frei ist",Units are moving aside — building starts as soon as the spot is clear,单位正在让开，空出位置后立即开工
 toast.placement_cancelled,"Platzierung abgebrochen — Gebäude bleibt bereit, Cameo antippen","Placement cancelled — building stays ready, tap its cameo",放置已取消，建筑仍在待命，点击图标继续
 toast.select_target,Ziel wählen: %s,Select target: %s,选择目标：%s
-toast.move_count,Bewegen (%d Einheiten),Move (%d units),移动（%d 个单位）
-toast.attack_move_count,Angriffszug (%d Einheiten),Attack move (%d units),攻击移动（%d 个单位）
+toast.move_count,Bewegen (%d Einheiten),Move (%d units),移动(%d 个单位)
+toast.attack_move_count,Angriffszug (%d Einheiten),Attack move (%d units),攻击移动(%d 个单位)
 toast.no_harvester,Kein Harvester in der Auswahl,No harvester selected,未选中采矿车
 toast.force_fire_impossible,Zwangsfeuer nicht möglich,Force fire not possible,无法强制攻击
 toast.guarding,Bewacht: %s,Guarding: %s,正在守卫：%s
@@ -58,8 +58,8 @@ toast.demolish_impossible,Hier kann keine Sprengladung gelegt werden,Cannot plan
 toast.infiltrating,Infiltrieren: %s,Infiltrating: %s,正在潜入：%s
 toast.repairing_bridge,Brücke reparieren: %s,Repairing bridge: %s,正在修复桥梁：%s
 toast.disguised_as,Verkleidet als %s,Disguised as %s,伪装成 %s
-toast.attacking,Angriff auf %s (%d Einheiten),Attacking %s (%d units),正在攻击 %s（%d 个单位）
-toast.force_attacking,Zwangsfeuer auf %s (%d Einheiten),Force firing at %s (%d units),正在强制攻击 %s（%d 个单位）
+toast.attacking,Angriff auf %s (%d Einheiten),Attacking %s (%d units),正在攻击 %s(%d 个单位)
+toast.force_attacking,Zwangsfeuer auf %s (%d Einheiten),Force firing at %s (%d units),正在强制攻击 %s(%d 个单位)
 toast.own_building_required,Eigenes Gebäude antippen,Tap your own building,请点击自己的建筑
 toast.sold_unit,%s verkauft,%s sold,%s 已出售
 toast.repair_toggled,Reparatur umgeschaltet,Repair toggled,修理已切换
@@ -96,18 +96,18 @@ cmd.zoom_out.tip,Weiter weg,Zoom out,缩小
 help.btn.music,Musik ein- oder ausschalten.,Turn music on or off.,开关音乐。
 help.btn.menu,"Spielmenü öffnen: Fortsetzen, Ziele, Steuerung, Musik, Beenden.","Open the game menu: resume, objectives, controls, music, quit.",打开游戏菜单：继续、目标、操作说明、音乐、退出。
 help.btn.build_toggle,"Bauleiste ein- oder ausblenden. Sie klappt auch von selbst auf, wenn der Bauhof ins Bild kommt, und zu, wenn kein eigener Baubereich mehr zu sehen ist.",Show or hide the build bar. It also opens by itself when the construction yard comes into view and closes when no buildable area of yours is on screen.,显示或隐藏建造栏。当建造厂进入视野时会自动打开，视野内没有可建造区域时自动收起。
-help.placement,"Bauen: Alles außer Mauern und Zäunen erweitert den Baubereich — du kannst deine Basis beliebig weit wachsen lassen, solange ein eigenes Gebäude in der Nähe steht. Grüne Felder sind frei, rote nicht. Steht eine eigene Einheit im Weg, darfst du trotzdem bauen: sie geht zur Seite und das Gebäude entsteht danach von selbst. Mit Maus (Mac, Windows) hängt ein fertiges Gebäude schon beim Überfahren der Karte am Zeiger; Linksklick baut, Rechtsklick oder Escape legt es zurück.","Building: everything except walls and fences extends your buildable area — your base can grow as far as you like as long as one of your buildings is nearby. Green cells are free, red ones are not. If one of your own units is in the way you may still build: it steps aside and the building goes up afterwards. With a mouse (Mac, Windows) a finished building follows the pointer as soon as you move over the map; left click builds, right click or Escape puts it back.",建造：除围墙和栅栏外，任何建筑都会扩展你的可建造范围——只要附近有你的建筑，基地就能一直延伸。绿色格子可建造，红色不可。若自己的单位挡在格子上也可以建造：它会先让开，随后建筑自动落成。使用鼠标时（Mac、Windows），建筑完成后移动到地图上即跟随指针，左键建造，右键或 Esc 收回。
-help.btn.sell,"Verkauf: Gebäude antippen, um es zu verkaufen (50 % Erstattung).",Sell: tap a building to sell it (50% refund).,出售：点击建筑将其出售（退还 50%）。
+help.placement,"Bauen: Alles außer Mauern und Zäunen erweitert den Baubereich — du kannst deine Basis beliebig weit wachsen lassen, solange ein eigenes Gebäude in der Nähe steht. Grüne Felder sind frei, rote nicht. Steht eine eigene Einheit im Weg, darfst du trotzdem bauen: sie geht zur Seite und das Gebäude entsteht danach von selbst. Mit Maus (Mac, Windows) hängt ein fertiges Gebäude schon beim Überfahren der Karte am Zeiger; Linksklick baut, Rechtsklick oder Escape legt es zurück.","Building: everything except walls and fences extends your buildable area — your base can grow as far as you like as long as one of your buildings is nearby. Green cells are free, red ones are not. If one of your own units is in the way you may still build: it steps aside and the building goes up afterwards. With a mouse (Mac, Windows) a finished building follows the pointer as soon as you move over the map; left click builds, right click or Escape puts it back.",建造：除围墙和栅栏外，任何建筑都会扩展你的可建造范围——只要附近有你的建筑，基地就能一直延伸。绿色格子可建造，红色不可。若自己的单位挡在格子上也可以建造：它会先让开，随后建筑自动落成。使用鼠标时(Mac、Windows)，建筑完成后移动到地图上即跟随指针，左键建造，右键或 Esc 收回。
+help.btn.sell,"Verkauf: Gebäude antippen, um es zu verkaufen (50 % Erstattung).",Sell: tap a building to sell it (50% refund).,出售：点击建筑将其出售(退还 50%)。
 help.btn.repair,"Reparatur: Gebäude antippen, um die Reparatur ein- oder auszuschalten.",Repair: tap a building to toggle repair on or off.,修理：点击建筑切换修理状态。
 help.btn.add,"Mehr+: die nächste Auswahl zur bestehenden hinzufügen, statt sie zu ersetzen. Solange der Modus läuft, ist der Bildschirmrand gelb.","More+: add the next selection instead of replacing it. While the mode is on, the screen border is yellow.",多选+：把下一次选择追加进当前选择，而不是替换。开启时屏幕边缘显示黄色。
 help.btn.all,Alle: alle eigenen Einheiten auswählen.,All: select every unit you own.,全部：选中你拥有的所有单位。
 help.btn.clear,Leer: Auswahl aufheben.,Clear: deselect everything.,清除：取消所有选择。
-help.btn.harv,"Erzsammler: Ein Tipp holt alle deine Erzsammler zum nächsten eigenen Bauhof zurück, wo sie daneben warten — gut, wenn ein Erzfeld unter Beschuss liegt. Zweimal kurz hintereinander tippen schickt sie wieder los und sie sammeln weiter.","Harvesters: one tap sends every harvester you own back to your nearest construction yard, where they wait beside it — useful when an ore field is under fire. Tap twice in quick succession to send them out again and resume harvesting.",采矿车：单击把全部采矿车召回最近的建造厂旁待命（矿区遭到攻击时很有用）；快速双击让它们重新出去采矿。
+help.btn.harv,"Erzsammler: Ein Tipp holt alle deine Erzsammler zum nächsten eigenen Bauhof zurück, wo sie daneben warten — gut, wenn ein Erzfeld unter Beschuss liegt. Zweimal kurz hintereinander tippen schickt sie wieder los und sie sammeln weiter.","Harvesters: one tap sends every harvester you own back to your nearest construction yard, where they wait beside it — useful when an ore field is under fire. Tap twice in quick succession to send them out again and resume harvesting.",采矿车：单击把全部采矿车召回最近的建造厂旁待命(矿区遭到攻击时很有用)；快速双击让它们重新出去采矿。
 help.btn.base,Basis: Kamera zur eigenen Basis springen lassen.,Base: jump the camera to your base.,基地：镜头跳到基地。
 help.btn.event,Alarm: Kamera zum letzten Angriff springen lassen.,Alert: jump the camera to the last attack.,警报：镜头跳到最近一次受攻击的位置。
 help.btn.sel,Ausw.: Kamera zur aktuellen Auswahl springen lassen.,Sel.: jump the camera to the current selection.,选中：镜头跳到当前选中的单位。
 help.btn.zoom_in,Zoom +: näher heranzoomen.,Zoom +: zoom in closer.,放大+：拉近视角。
-help.btn.zoom_out,Zoom −: weiter herauszoomen.,Zoom −: zoom further out.,缩小−：拉远视角。
+help.btn.zoom_out,Zoom −: weiter herauszoomen.,Zoom −: zoom further out.,缩小-：拉远视角。
 help.btn.tab_building,Reiter Gebäude: Bauliste für Gebäude anzeigen.,Buildings tab: show the building production list.,建筑页：显示建筑生产列表。
 help.btn.tab_defense,Reiter Abwehr: Bauliste für Verteidigungsanlagen anzeigen.,Defense tab: show the defense structure list.,防御页：显示防御设施列表。
 help.btn.tab_infantry,Reiter Infanterie: Bauliste für Infanterie anzeigen.,Infantry tab: show the infantry production list.,步兵页：显示步兵生产列表。
@@ -192,7 +192,7 @@ radial.action.stop,Stopp,Stop,停止
 radial.action.harvest,Ernten,Harvest,采矿
 radial.action.mine,Mine legen,Lay mine,布雷
 radial.action.detonate,Sprengen,Detonate,引爆
-radial.action.c4,Sprengen (C4),Demolish (C4),爆破（C4）
+radial.action.c4,Sprengen (C4),Demolish (C4),爆破(C4)
 info.deploy.deploy,Sonderfunktion: Antippen der ausgewählten Einheit klappt sie zum Bauhof aus.,Special ability: tapping the selected unit deploys it into a Construction Yard.,特殊能力：点击选中单位，将其展开为建造厂。
 info.deploy.mine,"Sonderfunktion: Antippen der ausgewählten Einheit legt eine Mine unter dem Fahrzeug. Vorrat fünf Minen, Nachschub an der Reparaturwerkstatt.","Special ability: tapping the selected unit lays a mine under the vehicle. Five mines, resupplied at the Service Depot.",特殊能力：点击选中单位，在其车底布雷。共五枚，可在维修厂补给。
 info.deploy.detonate,"Sonderfunktion: Antippen der ausgewählten Einheit startet die Sprengfolge — Erschütterungsschaden auf Fahrzeuge und Gebäude im Umkreis von sieben Zellen, danach zerstört sich der Panzer selbst.","Special ability: tapping the selected unit starts the detonation sequence — seismic damage to vehicles and buildings within seven cells, then the tank destroys itself.",特殊能力：点击选中单位开始自毁倒计时——对七格内的车辆和建筑造成震波伤害，随后坦克自毁。
@@ -220,8 +220,8 @@ menu.main.continue,Weiter,Continue,继续
 menu.main.load,Laden,Load,读取
 menu.main.tutorial,Tutorial,Tutorial,教学
 menu.main.skirmish,Gefecht,Skirmish,遭遇战
-menu.skirmish.empty,Keine Karten vorhanden. Bitte unter Optionen > Spielinhalte das Freeware-Paket herunterladen.,No maps available. Please download the freeware package under Settings > Game content.,没有可用地图。请在「设置 → 游戏内容」里下载免费版素材包。
-menu.main.missions,Missionen (im Test),Missions (beta),任务（测试版）
+menu.skirmish.empty,Keine Karten vorhanden. Bitte unter Optionen > Spielinhalte das Freeware-Paket herunterladen.,No maps available. Please download the freeware package under Settings > Game content.,没有可用地图。请在「设置 -> 游戏内容」里下载免费版素材包。
+menu.main.missions,Missionen (im Test),Missions (beta),任务(测试版)
 menu.main.options,Optionen,Settings,设置
 menu.main.quit,Beenden,Quit,退出
 menu.main.subtitle,Godot-Neubau · Logik nach OpenRA,Godot remake · Logic follows OpenRA,Godot 重制版 · 规则沿用 OpenRA
@@ -236,7 +236,7 @@ menu.skirmish.crates,Kisten: %s,Crates: %s,箱子：%s
 menu.skirmish.explored_map,Karte erkundet: %s,Explored map: %s,已探索地图：%s
 menu.skirmish.fog,Nebel: %s,Fog: %s,战争迷雾：%s
 menu.skirmish.ai_count,KI-Gegner: %d,AI opponents: %d,AI 对手：%d
-menu.skirmish.ai_count_max,KI-Gegner: %d (Karte: höchstens %d),AI opponents: %d (map allows %d),AI 对手：%d（地图允许 %d）
+menu.skirmish.ai_count_max,KI-Gegner: %d (Karte: höchstens %d),AI opponents: %d (map allows %d),AI 对手：%d(地图允许 %d)
 menu.skirmish.map_slots,Plätze: %d,Slots: %d,位置数：%d
 menu.skirmish.ai_difficulty,KI-Stärke: %s,AI strength: %s,AI 强度：%s
 menu.skirmish.ai_easy,Leicht,Easy,简单
@@ -258,7 +258,7 @@ faction.soviet,Sowjets,Soviets,苏军
 menu.missions.progress,"%s — %d von %d spielbar, %d geschafft","%s — %d of %d playable, %d completed",%s — 共 %d 关，可玩 %d 关，已完成 %d 关
 menu.missions.difficulty,Schwierigkeit: %s,Difficulty: %s,难度：%s
 menu.missions.pick,"Im Test: Skripte laufen, Balance und Spielbarkeit sind noch nicht von Hand geprüft. Gesperrte Einträge nennen den Grund.","Beta: scripts run, balance and playability are not yet hand-tested. Locked entries name the reason.",测试版：脚本可运行，平衡性与可玩性尚未人工测试。锁定项会注明原因。
-menu.missions.completed_suffix,   (bereits geschafft),   (already completed),   （已完成）
+menu.missions.completed_suffix,   (bereits geschafft),   (already completed),   (已完成)
 menu.missions.locked,"%s
 Gesperrt: %s","%s
 Locked: %s",%s 锁定：%s
@@ -270,8 +270,8 @@ menu.options.sfx,Effekte,Effects,音效
 menu.options.voice,Sprache,Voice,语音
 menu.options.video,Video,Video,视频
 menu.options.controls_button,Steuerung ansehen,View Controls,查看操作
-menu.options.fullscreen_on,Vollbild: an (F11),Fullscreen: on (F11),全屏：开（F11）
-menu.options.fullscreen_off,Vollbild: aus (F11),Fullscreen: off (F11),全屏：关（F11）
+menu.options.fullscreen_on,Vollbild: an (F11),Fullscreen: on (F11),全屏：开(F11)
+menu.options.fullscreen_off,Vollbild: aus (F11),Fullscreen: off (F11),全屏：关(F11)
 tileset.temperat,gemäßigt,temperate,温带
 tileset.snow,Schnee,Snow,雪地
 tileset.desert,Wüste,Desert,沙漠
@@ -294,7 +294,7 @@ lock.tileset_missing,Tileset %s fehlt,Tileset %s missing,地形集 %s 缺失
 lock.not_ported,noch nicht übertragen,not ported yet,尚未移植
 lock.reason.allies_05a,"Spion und Verstärkung kommen per Landungsboot, Tanya wird per Chinook ausgeflogen; die vier SAM-Stellungen des Nebenziels sind reine Flugabwehr und in der Sim nicht vorhanden","The spy and every reinforcement arrive by landing craft, Tanya is flown out by Chinook; the four SAM sites of the side objective are pure anti-air and do not exist in the sim",间谍和所有增援都由登陆艇送达，谭雅由支奴干接送；支线目标的四个防空导弹阵地属于纯防空，模拟器里没有
 lock.reason.allies_05b,"wie allies-05a: Landungsboot beim Einsetzen und bei jeder Verstärkung, Chinook-Extraktion, SAM-Stellungen","like allies-05a: landing craft for the insertion and every reinforcement, Chinook extraction, SAM sites",与 allies-05a 相同：登陆艇送入与增援、支奴干撤离、防空导弹阵地
-lock.reason.allies_06a,Werft (syrd) und Landungsboot gibt es seit 2026-09-04; das Missionsskript ist noch nicht übertragen,naval yard (syrd) and landing craft exist since 2026-09-04; the mission script has not been ported yet,船坞（syrd）和登陆艇自 2026-09-04 起可用；任务脚本尚未移植
+lock.reason.allies_06a,Werft (syrd) und Landungsboot gibt es seit 2026-09-04; das Missionsskript ist noch nicht übertragen,naval yard (syrd) and landing craft exist since 2026-09-04; the mission script has not been ported yet,船坞(syrd)和登陆艇自 2026-09-04 起可用；任务脚本尚未移植
 lock.reason.allies_06b,Landungsboot und Spion-Infiltration gibt es seit 2026-09-04; das Missionsskript ist noch nicht übertragen,landing craft and spy infiltration exist since 2026-09-04; the mission script has not been ported yet,登陆艇与间谍潜入自 2026-09-04 起可用；任务脚本尚未移植
 lock.reason.soviet_03,"Cargo, Landungsboot und Transporthubschrauber gibt es seit 2026-09-04; das Missionsskript ist noch nicht übertragen","cargo, landing craft and transport helicopter exist since 2026-09-04; the mission script has not been ported yet",货运、登陆艇与运输直升机自 2026-09-04 起可用；任务脚本尚未移植
 buildbar.buildings,Gebäude,Buildings,建筑
@@ -322,18 +322,18 @@ buildbar.cancel_all,Alle abbrechen,Cancel All,全部取消
 buildbar.info.price,Preis: $%d,Price: $%d,价格：$%d
 buildbar.info.time,Bauzeit: %d:%02d,Build time: %d:%02d,建造时间：%d:%02d
 buildbar.info.power_gen,Strom: +%d,Power: +%d,电力：+%d
-buildbar.info.power_use,Strom: −%d,Power: −%d,电力：−%d
+buildbar.info.power_use,Strom: −%d,Power: −%d,电力：-%d
 status.credits,Credits,Credits,资金
 status.storage,Lager %d / %d,Storage %d / %d,储量 %d / %d
 status.power,Strom,Power,电力
 status.power_detail,Bedarf %d · Strom %d,Drain %d · Power %d,消耗 %d · 电力 %d
 gesture.one_finger.label,Ein Finger,One finger,单指
 gesture.one_finger.desc,"gehört immer den Einheiten, nie der Kamera","always controls units, never the camera",始终控制单位，不移动镜头
-gesture.tap_own.label,Tippen auf eigene Einheit (ohne Auswahl),Tap own unit (nothing selected),点自己的单位（未选中时）
+gesture.tap_own.label,Tippen auf eigene Einheit (ohne Auswahl),Tap own unit (nothing selected),点自己的单位(未选中时)
 gesture.tap_own.desc,auswählen,select,选中
-gesture.tap_friendly.label,Tippen auf eigene Einheit (mit Auswahl),Tap own unit (with selection),点自己的单位（已选中时）
+gesture.tap_friendly.label,Tippen auf eigene Einheit (mit Auswahl),Tap own unit (with selection),点自己的单位(已选中时)
 gesture.tap_friendly.desc,die Auswahl fährt hin; ein Transporter nimmt passende Einheiten auf,the selection moves there; a transport picks up units that fit,选择会移动过去；运输车会装载能装下的单位
-gesture.tap_own_building.label,Tippen auf eigenes Gebäude (mit Auswahl),Tap own building (with selection),点自己的建筑（已选中时）
+gesture.tap_own_building.label,Tippen auf eigenes Gebäude (mit Auswahl),Tap own building (with selection),点自己的建筑(已选中时)
 gesture.tap_own_building.desc,"daneben fahren; Raffinerie: abliefern, Reparaturhof: reparieren, Landeplatz: landen","move next to it; refinery: deliver, service depot: repair, helipad: land",移动到它旁边；精炼厂：卸载，维修厂：修理，停机坪：降落
 gesture.tap_selected.label,Tippen auf gewählte Einheit,Tap a selected unit,点已选中的单位
 gesture.tap_selected.desc,"ein Transporter entlädt, ein MBF klappt aus, sonst fährt die Auswahl hin","a transport unloads, an MCV deploys, otherwise the selection moves there",运输车卸载、MCV 展开，否则选择会移动过去
@@ -347,12 +347,12 @@ gesture.tap_ground.label,Tippen auf Boden,Tap ground,点地面
 gesture.tap_ground.desc,hinbewegen,move there,移动到那里
 gesture.tap_enemy.label,Tippen auf Gegner,Tap enemy,点敌人
 gesture.tap_enemy.desc,angreifen,attack,攻击
-gesture.tap_ore.label,Tippen auf Erz (Harvester),Tap ore (harvester),点矿石（采矿车）
+gesture.tap_ore.label,Tippen auf Erz (Harvester),Tap ore (harvester),点矿石(采矿车)
 gesture.tap_ore.desc,dort ernten,harvest there,到那里采矿
-gesture.long_press_selection.label,Langes Drücken auf Boden (mit Auswahl),Long press on ground (with selection),长按地面（已选中时）
+gesture.long_press_selection.label,Langes Drücken auf Boden (mit Auswahl),Long press on ground (with selection),长按地面(已选中时)
 gesture.long_press_selection.desc,"Stelle markieren: Aktionsleiste mit Bewegen, Angriffszug, Zwangsfeuer, Entladen hier, Mine legen, Stopp","mark the spot: action bar with move, attack move, force fire, unload here, lay mine, stop",标记该点：动作栏含移动、攻击移动、强制射击、在此卸载、布雷、停止
 gesture.long_press_own.label,Langes Drücken auf eigene Einheit,Long press on own unit,长按自己的单位
-gesture.long_press_own.desc,"auswählen (mit „Auswahl erweitern“ dazunehmen); auf eine gewählte Einheit: ihre Befehle (Bewachen, Zwangsfeuer, Stopp …) und die Infokarte","select it (adds it while Add is on); on a selected unit: its orders (guard, force fire, stop …) and the info card",选中它（「多选+」开启时追加）；对已选单位：显示指令（守卫、强制射击、停止…）和信息卡
+gesture.long_press_own.desc,"auswählen (mit „Auswahl erweitern“ dazunehmen); auf eine gewählte Einheit: ihre Befehle (Bewachen, Zwangsfeuer, Stopp …) und die Infokarte","select it (adds it while Add is on); on a selected unit: its orders (guard, force fire, stop …) and the info card",选中它(「多选+」开启时追加)；对已选单位：显示指令(守卫、强制射击、停止…)和信息卡
 gesture.long_press_foreign.label,Langes Drücken auf fremdes Objekt,Long press on another object,长按其他对象
 gesture.long_press_foreign.desc,"ohne Auswahl die Infokarte; mit Auswahl Aktionsleiste mit Zwangsangriff, Sprengen, Bewachen, Infokarte","nothing selected: the info card; with a selection: action bar with force attack, demolish, guard, info card",未选中时：信息卡；有选中时：动作栏含强制攻击、爆破、守卫、信息卡
 gesture.two_finger_drag.label,Zwei Finger ziehen,Two-finger drag,双指拖动
@@ -400,12 +400,12 @@ save.failed,Speichern fehlgeschlagen,Saving failed,保存失败
 save.autosaved,Automatisch gespeichert,Autosaved,已自动保存
 save.mode_skirmish,Gefecht,Skirmish,遭遇战
 save.mode_mission,Mission,Mission,任务
-save.mode_restart,Mission (Neustart),Mission (restart),任务（重新开始）
+save.mode_restart,Mission (Neustart),Mission (restart),任务(重新开始)
 save.mission_restart_only,Missionen sichern nur den Startpunkt: Der Stand beginnt die Mission von vorn.,Missions only store the starting point: loading restarts the mission.,任务只保存起点：读取会重新开始该任务。
 lobby.you,Ich,You,你
 lobby.ai,KI %d,AI %d,AI %d
 lobby.team,Team %s,Team %s,队伍 %s
-lobby.team_none,–,–,–
+lobby.team_none,–,–,-
 lobby.spawn,Startpunkt: %s,Start: %s,起点：%s
 lobby.spawn_random,zufällig,random,随机
 lobby.map_hint,Marker antippen = eigener Startpunkt,Tap a marker to pick your start,点击标记选择你的出生点
@@ -428,31 +428,31 @@ armor.heavy,schwer,heavy,重型
 armor.concrete,Beton,concrete,混凝土
 armor.tree,Baum,tree,树木
 menu.options.content_button,Spielinhalte,Game content,游戏内容
-content.locked_hint,Erst unter Optionen > Spielinhalte das Freeware-Paket herunterladen.,Download the freeware package under Settings > Game content first.,请先在「设置 → 游戏内容」里下载免费素材包。
+content.locked_hint,Erst unter Optionen > Spielinhalte das Freeware-Paket herunterladen.,Download the freeware package under Settings > Game content first.,请先在「设置 -> 游戏内容」里下载免费素材包。
 content.title,Spielinhalte einrichten,Set up game content,设置游戏内容
-content.freeware_title,Freeware-Paket (Pflicht),Freeware package (required),免费素材包（必需）
+content.freeware_title,Freeware-Paket (Pflicht),Freeware package (required),免费素材包(必需)
 content.freeware_hint,"Enthält Einheiten, Gebäude, Gelände, Karten, Regeln und Soundeffekte, also alles, was ein Gefecht braucht. Ohne dieses Paket bleiben Gefecht, Missionen und Tutorial gesperrt.","Contains units, buildings, terrain, maps, rules and sound effects, everything a battle needs. Without it, skirmish, missions and the tutorial stay locked.",包含单位、建筑、地形、地图、规则和音效，战斗所需的一切。没有它，遭遇战无法开始
-content.cd_title,CD-Inhalte (optional),CD content (optional),光盘内容（可选）
+content.cd_title,CD-Inhalte (optional),CD content (optional),光盘内容(可选)
 content.cd_hint,Optional: Missionsfilme und Original-Musik.,Optional: mission movies and the original music.,可选：任务过场动画和原版音乐。
 content.cd_allied,Alliierte CD,Allied CD,盟军光盘
 content.cd_soviet,Sowjet-CD,Soviet CD,苏军光盘
 content.cd_german,Deutsche CD,German CD,德文光盘
-content.pick_file,Datei wählen (ISO/MIX),Choose file (ISO/MIX),选择文件（ISO/MIX）
+content.pick_file,Datei wählen (ISO/MIX),Choose file (ISO/MIX),选择文件(ISO/MIX)
 content.pick_title,Eigene CD oder eigenes Abbild,Your own CD or image,你自己的光盘或镜像
 content.pick_unsupported,Dateiauswahl wird auf diesem Gerät nicht unterstützt.,File picker is not supported on this device.,此设备不支持文件选择。
 content.lang_hint,Deutsche Sprachausgabe gibt es nur mit der deutschen CD.,German voice acting is only available with the German CD.,德文语音仅在德文光盘中提供。
 content.voice_en,Sprachausgabe: Englisch,Voices: English,语音：英文
-content.voice_de,Sprachausgabe: Deutsch (%d Dateien),Voices: German (%d files),语音：德文（%d 个文件）
+content.voice_de,Sprachausgabe: Deutsch (%d Dateien),Voices: German (%d files),语音：德文(%d 个文件)
 content.voice_missing,Sprachausgabe: Englisch — die deutschen Stimmen sind noch nicht aus der CD ausgelesen.,Voices: English — the German voices have not been read out of the CD yet.,语音：英文——德文语音尚未从光盘中读取。
 content.voice_build,Deutsche Stimmen auslesen,Read German voices,读取德文语音
 content.voice_rebuild,Deutsche Stimmen neu auslesen,Read German voices again,重新读取德文语音
-content.voice_done,Deutsche Sprachausgabe bereit (%d Dateien).,German voices ready (%d files).,德文语音已就绪（%d 个文件）。
+content.voice_done,Deutsche Sprachausgabe bereit (%d Dateien).,German voices ready (%d files).,德文语音已就绪(%d 个文件)。
 content.voice_partial,"Nur %d von %d deutschen Clips — die Bestätigungen der Fahrzeuge fehlen. Sie stecken in Archiven, die ein älterer Import nicht behalten hat: die deutsche CD einmal löschen und neu einlesen holt sie nach.",Only %d of %d German clips — the vehicle acknowledgements are missing. They sit in archives an older import did not keep: delete the German CD once and read it in again to get them.,%d/%d 个德文语音片段——缺少载具的应答语音。它们在旧版导入不支持的归档中
 content.err_voice,Deutsche Stimmen konnten nicht ausgelesen werden.,Could not read the German voices.,无法读取德文语音。
-content.installed,Installiert (%s),Installed (%s),已安装（%s）
+content.installed,Installiert (%s),Installed (%s),已安装(%s)
 content.not_installed,Nicht installiert,Not installed,未安装
 content.dev_bundled,In dieser Entwicklungsfassung bereits enthalten.,Already bundled in this development build.,此开发版已内置。
-content.download,Herunterladen (%s MB),Download (%s MB),下载（%s MB）
+content.download,Herunterladen (%s MB),Download (%s MB),下载(%s MB)
 content.freeware_get,Paket herunterladen,Download package,下载素材包
 extras.loading,Lade %s … %d %%,Loading %s … %d %%,正在加载 %s … %d %%
 extras.done,Inhalte vollstaendig geladen,Content fully loaded,内容已全部加载
@@ -461,18 +461,18 @@ content.cd_download,Herunterladen,Download,下载
 content.delete,Löschen,Delete,删除
 content.cancelled,Abgebrochen.,Cancelled.,已取消。
 content.done,Fertig.,Done.,完成。
-content.err_request,Anfrage fehlgeschlagen (%s),Request failed (%s),请求失败（%s）
-content.err_download,"Download fehlgeschlagen (Ergebnis %s, Code %s)","Download failed (result %s, code %s)",下载失败（结果 %s，代码 %s）
-content.err_checksum,"Prüfsumme falsch (erwartet %s, erhalten %s)","Checksum mismatch (expected %s, got %s)",校验值不匹配（期望 %s，实际 %s）
+content.err_request,Anfrage fehlgeschlagen (%s),Request failed (%s),请求失败(%s)
+content.err_download,"Download fehlgeschlagen (Ergebnis %s, Code %s)","Download failed (result %s, code %s)",下载失败(结果 %s，代码 %s)
+content.err_checksum,"Prüfsumme falsch (erwartet %s, erhalten %s)","Checksum mismatch (expected %s, got %s)",校验值不匹配(期望 %s，实际 %s)
 content.err_zip,Zip-Archiv beschädigt oder leer.,Zip archive damaged or empty.,压缩包损坏或为空。
 content.err_backend,Inhalte-Erweiterung noch nicht geladen — bitte später erneut versuchen.,Content extension not loaded yet — please try again later.,内容扩展尚未加载，请稍后再试。
 content.err_iso,Abbild konnte nicht gelesen werden.,Could not read image.,无法读取图片。
-content.err_space,"Zu wenig freier Speicher: %s frei, mindestens %s nötig (Abbild rund 650 MB plus Auslesen).","Not enough free storage: %s free, at least %s required (image about 650 MB plus extraction).",存储空间不足：剩 %s，至少需要 %s（镜像约 650 MB，另需解压空间）。
+content.err_space,"Zu wenig freier Speicher: %s frei, mindestens %s nötig (Abbild rund 650 MB plus Auslesen).","Not enough free storage: %s free, at least %s required (image about 650 MB plus extraction).",存储空间不足：剩 %s，至少需要 %s(镜像约 650 MB，另需解压空间)。
 content.freeware_src_web,"Herkunft: Electronic Arts hat diese Ausgabe 2008 kostenlos freigegeben. Die Seite selbst kann sie nicht laden, weil die Spiegel keine Zugriffe von fremden Seiten erlauben. Der Knopf lädt „ra-quickinstall.zip“ deshalb über Deinen Browser herunter (openra.ppmsite.com). Danach wählst Du die Datei unten aus.","Where it comes from: Electronic Arts released this edition for free in 2008. This page cannot fetch it itself, because the mirrors do not allow requests from other sites. The button therefore downloads “ra-quickinstall.zip” through your browser (openra.ppmsite.com). Then choose the file below.",来源：EA 于 2008 年免费发布了这个版本。本页面无法自行下载，
 content.cd_web_unavailable,"Im Browser nicht verfügbar: die Abbilder lassen sich von hier aus nicht laden, und 650 MB je CD passen nicht in den Speicher, den ein Browser einer Seite gibt. Filme und Original-Musik gibt es deshalb nur in den App-Fassungen.","Not available in the browser: the images cannot be fetched from here, and 650 MB per CD do not fit into the storage a browser grants a page. Movies and the original music are therefore only in the app versions.",浏览器中不可用：这里无法获取镜像，而且每张光盘 650 MB 放不进存储
 content.pick_title_web,Eigene Datei wählen,Choose your own file,选择你自己的文件
-content.pick_file_web,Datei wählen (ZIP/MIX),Choose file (ZIP/MIX),选择文件（ZIP/MIX）
-content.pick_hint_web,"Der Weg im Browser: zeige auf Dein eigenes „ra-quickinstall.zip“ (13,5 MB) oder eine MIX-Datei. Die Datei wird nur gelesen und bleibt liegen, wo sie ist; das Ausgelesene bleibt in diesem Browser und wird nirgendwohin geschickt.",The way in the browser: point at your own “ra-quickinstall.zip” (13.5 MB) or a MIX file. The file is only read and stays where it is; what is read out of it stays in this browser and is sent nowhere.,浏览器中的做法：指定你自己的 ra-quickinstall.zip（13.5 MB）或 MIX 文件。文件只会被读取
+content.pick_file_web,Datei wählen (ZIP/MIX),Choose file (ZIP/MIX),选择文件(ZIP/MIX)
+content.pick_hint_web,"Der Weg im Browser: zeige auf Dein eigenes „ra-quickinstall.zip“ (13,5 MB) oder eine MIX-Datei. Die Datei wird nur gelesen und bleibt liegen, wo sie ist; das Ausgelesene bleibt in diesem Browser und wird nirgendwohin geschickt.",The way in the browser: point at your own “ra-quickinstall.zip” (13.5 MB) or a MIX file. The file is only read and stays where it is; what is read out of it stays in this browser and is sent nowhere.,浏览器中的做法：指定你自己的 ra-quickinstall.zip(13.5 MB)或 MIX 文件。文件只会被读取
 content.pick_waiting,Dateiauswahl geöffnet — bitte eine Datei wählen.,File picker opened — please choose a file.,已打开文件选择器——请选择文件。
 content.phase_copy,Datei wird übernommen,Copying file,正在复制文件
 content.err_no_source,"Hier gibt es keine Adresse, von der sich das Paket laden ließe. Wähle unten Deine eigene Datei aus.",There is no address here the package could be loaded from. Choose your own file below.,这里没有可下载素材包的地址。请在下方选择你自己的文件。
@@ -512,7 +512,7 @@ content.why_title,Warum Du etwas herunterladen musst,Why you need to download so
 content.why,"Diese App enthält nur eigenen Code. Grafiken, Sounds, Filme und Musik von Westwood und Electronic Arts sind urheberrechtlich geschützt und dürfen nicht mitgeliefert werden — die Spieldaten muss jeder selbst beschaffen.","This app contains only its own code. Graphics, sounds, movies and music by Westwood and Electronic Arts are copyrighted and may not be shipped with it — everyone has to obtain the game data themselves.",本应用只包含自己的代码。Westwood 与 EA 的图形、音效、影片和音乐来自
 content.why2,"Alles Geladene bleibt nur auf diesem Gerät. Die App lädt nichts hoch und gibt nichts weiter. Unter „Optionen > Spielinhalte“ siehst Du, was installiert ist, und kannst alles wieder löschen.",Everything downloaded stays on this device only. The app uploads nothing and passes nothing on. Under “Settings > Game content” you can see what is installed and delete it all again.,所有下载内容只保存在本设备。应用不上传、不转发任何东西。在「设置
 content.freeware_src,"Herkunft: Electronic Arts hat diese Ausgabe 2008 kostenlos freigegeben. Geladen wird sie vom Community-Spiegel openra.ppmsite.com — demselben, den OpenRA benutzt.",Where it comes from: Electronic Arts released this edition for free in 2008. It is downloaded from the community mirror openra.ppmsite.com — the same one OpenRA uses.,来源：EA 于 2008 年免费发布了这个版本。它从社区镜像下载
-content.cd_src,"Herkunft: Abbilder der Original-CDs aus dem Internet-Archiv (archive.org). Die App lädt sie nur herunter und gibt nichts weiter. Aus dem Abbild werden nur die nötigen Archivdateien ausgelesen, danach wird es sofort gelöscht. Rund 650 MB je Download — WLAN empfohlen, 1,5 GB frei.","Where they come from: images of the original CDs from the Internet Archive (archive.org). The app only downloads them and passes nothing on. Only the archive files that are needed are read out of the image, then it is deleted right away. About 650 MB per download — Wi-Fi recommended, 1.5 GB free.",来源：原版光盘映像来自 Internet Archive（archive.org）。应用只下载
+content.cd_src,"Herkunft: Abbilder der Original-CDs aus dem Internet-Archiv (archive.org). Die App lädt sie nur herunter und gibt nichts weiter. Aus dem Abbild werden nur die nötigen Archivdateien ausgelesen, danach wird es sofort gelöscht. Rund 650 MB je Download — WLAN empfohlen, 1,5 GB frei.","Where they come from: images of the original CDs from the Internet Archive (archive.org). The app only downloads them and passes nothing on. Only the archive files that are needed are read out of the image, then it is deleted right away. About 650 MB per download — Wi-Fi recommended, 1.5 GB free.",来源：原版光盘映像来自 Internet Archive(archive.org)。应用只下载
 content.cd_allied_what,"Missionsfilme der Alliierten, Original-Musik","Allied mission movies, original music",盟军任务影片、原版音乐
 content.cd_soviet_what,"Missionsfilme der Sowjets, Original-Musik","Soviet mission movies, original music",苏军任务影片、原版音乐
 content.cd_german_what,"Deutsche Sprachausgabe und Beschriftungen, Filme, Musik","German voice acting and labels, movies, music",德文语音与文字、影片、音乐
@@ -542,32 +542,32 @@ content.speed,%s/s,%s/s,%s/秒
 content.retry,Erneut versuchen,Try again,重试
 content.log_show,Protokoll anzeigen,Show log,显示日志
 content.log_hide,Protokoll verbergen,Hide log,隐藏日志
-content.err_code,"(Ergebnis %d, Code %d)","(result %d, code %d)",（结果 %d，代码 %d）
+content.err_code,"(Ergebnis %d, Code %d)","(result %d, code %d)",(结果 %d，代码 %d)
 content.err_stalled,Verbindung unterbrochen — seit %d Sekunden kamen keine Daten mehr an.,Connection stalled — no data received for %d seconds.,连接停滞——%d 秒未收到数据。
 content.err_net_resolve,Keine Verbindung — ist das Internet an? Die Serveradresse ließ sich nicht auflösen.,No connection — is the internet on? The server address could not be resolved.,没有网络——是否已联网？无法解析服务器地址。
 content.err_net_connect,Keine Verbindung zum Server — Internet an? Berechtigung erteilt?,Cannot reach the server — internet on? Permission granted?,无法连接服务器——是否联网？权限是否已授予？
 content.err_net_conn,Die Verbindung ist während des Downloads abgerissen.,The connection dropped during the download.,下载过程中连接断开。
-content.err_net_tls,Verschlüsselter Verbindungsaufbau fehlgeschlagen (TLS) — Datum und Uhrzeit des Geräts prüfen.,Secure handshake failed (TLS) — check the device date and time.,安全握手失败（TLS）——请检查设备日期和时间。
+content.err_net_tls,Verschlüsselter Verbindungsaufbau fehlgeschlagen (TLS) — Datum und Uhrzeit des Geräts prüfen.,Secure handshake failed (TLS) — check the device date and time.,安全握手失败(TLS)——请检查设备日期和时间。
 content.err_net_noresp,Der Server hat nicht geantwortet.,The server did not respond.,服务器没有响应。
 content.err_net_timeout,Zeitüberschreitung beim Warten auf den Server.,Timed out waiting for the server.,等待服务器超时。
 content.err_net_write,Die Datei ließ sich nicht schreiben — ist der Speicher voll?,Could not write the file — is storage full?,无法写入文件——存储是否已满？
 content.err_net_open,Die Zieldatei ließ sich nicht anlegen.,Could not create the target file.,无法创建目标文件。
 content.err_net_redirect,Zu viele Weiterleitungen — der Spiegel antwortet nicht wie erwartet.,Too many redirects — the mirror is not answering as expected.,重定向次数过多——镜像服务器响应异常。
 content.err_net_other,Netzwerkfehler beim Herunterladen.,Network error while downloading.,下载时发生网络错误。
-content.err_http_404,Die Datei liegt nicht mehr auf dem Server (HTTP 404).,The file is no longer on the server (HTTP 404).,服务器上已无该文件（HTTP 404）。
-content.err_http_403,Der Server hat den Zugriff abgelehnt (HTTP 403).,The server refused access (HTTP 403).,服务器拒绝访问（HTTP 403）。
-content.err_http_5xx,Der Server meldet einen Fehler (HTTP %d) — später noch einmal versuchen.,The server reports an error (HTTP %d) — try again later.,服务器报错（HTTP %d）——请稍后再试。
-content.err_http_other,Unerwartete Antwort des Servers (HTTP %d).,Unexpected response from the server (HTTP %d).,服务器返回异常响应（HTTP %d）。
+content.err_http_404,Die Datei liegt nicht mehr auf dem Server (HTTP 404).,The file is no longer on the server (HTTP 404).,服务器上已无该文件(HTTP 404)。
+content.err_http_403,Der Server hat den Zugriff abgelehnt (HTTP 403).,The server refused access (HTTP 403).,服务器拒绝访问(HTTP 403)。
+content.err_http_5xx,Der Server meldet einen Fehler (HTTP %d) — später noch einmal versuchen.,The server reports an error (HTTP %d) — try again later.,服务器报错(HTTP %d)——请稍后再试。
+content.err_http_other,Unerwartete Antwort des Servers (HTTP %d).,Unexpected response from the server (HTTP %d).,服务器返回异常响应(HTTP %d)。
 log.title,Protokoll,Log,日志
 log.copy,Protokoll kopieren,Copy log,复制日志
 log.refresh,Aktualisieren,Refresh,刷新
-log.copied,In die Zwischenablage kopiert (%d Zeilen).,Copied to the clipboard (%d lines).,已复制到剪贴板（%d 行）。
+log.copied,In die Zwischenablage kopiert (%d Zeilen).,Copied to the clipboard (%d lines).,已复制到剪贴板(%d 行)。
 log.unavailable,Diese App-Version führt noch kein eigenes Protokoll — bitte die neue App laden.,This app version does not keep its own log yet — please install the new app.,此版本应用还没有日志功能——请安装新版应用。
 menu.options.log_button,Protokoll anzeigen,Show log,显示日志
-music.src_scores,aus scores.mix (Original-CD),from scores.mix (original CD),来自 scores.mix（原版光盘）
+music.src_scores,aus scores.mix (Original-CD),from scores.mix (original CD),来自 scores.mix(原版光盘)
 music.src_folder,aus dem Ordner „original/music“,from the “original/music” folder,来自「original/music」文件夹
 music.src_own,eigene Stücke,own tracks,自有曲目
-options.music_source_original,Musik: Original (CD),Music: original (CD),音乐：原版（光盘）
+options.music_source_original,Musik: Original (CD),Music: original (CD),音乐：原版(光盘)
 options.music_source_own,Musik: Eigene Stücke,Music: own tracks,音乐：自有曲目
 options.music_now,Läuft: %s,Now playing: %s,正在播放：%s
 music.own_track,Stück %s,Track %s,曲目 %s
@@ -605,9 +605,9 @@ mp.not_ready,Nicht bereit,Not ready,未准备
 mp.start,Starten,Start,开始
 mp.add_bot,KI hinzufügen,Add AI,添加 AI
 mp.bot,KI,AI,AI
-mp.waiting,Warte auf %s … (%.0f s),Waiting for %s … (%.0f s),正在等待 %s …（%.0f 秒）
+mp.waiting,Warte auf %s … (%.0f s),Waiting for %s … (%.0f s),正在等待 %s …(%.0f 秒)
 mp.lost,Verbindung verloren,Connection lost,连接丢失
-mp.desync,Die Spielstände laufen auseinander (Rahmen %d) — Partie beendet,Games are out of sync (frame %d) — match ended,游戏不同步（帧 %d）——对局结束
+mp.desync,Die Spielstände laufen auseinander (Rahmen %d) — Partie beendet,Games are out of sync (frame %d) — match ended,游戏不同步(帧 %d)——对局结束
 mp.desync_title,Spielstände laufen auseinander,Out of sync,不同步
 mp.ping,Ping %d ms,Ping %d ms,延迟 %d 毫秒
 mp.ping_none,Ping —,Ping —,延迟 —
@@ -665,10 +665,10 @@ cmd.chat.tip,Nachricht an alle oder an das Team,Message to all or to your team,�
 help.btn.chat,"Öffnet die Chatzeile. Kurzrufe darüber gehen mit einem Tipp raus; der Umschalter links wählt zwischen allen Mitspielern und dem eigenen Team. Solange die Zeile offen ist, bewegt ein Tipp die Karte nicht.","Opens the chat line. The quick calls above send with one tap; the switch on the left chooses between everyone and your own team. While the line is open, tapping does not move the map.",打开聊天栏。上方快捷键单击即发；左侧开关切换「所有人」或「队伍」
 cmd.mic.label,Sprechfunk,Voice,语音
 cmd.mic.tip,Tipp: Mikrofon an das Team — lang drücken: offener Kanal an alle,Tap: mic to your team — hold: open channel to everyone,单击：对自己队伍说话——长按：向所有人开麦
-help.btn.mic,"Sprechfunk im Mehrspieler. Ein Tipp schaltet das Mikrofon an dein Team (grün), ein langer Druck öffnet den offenen Kanal an alle Mitspieler — auch an die Gegner (orange). Ein weiterer Tipp bzw. langer Druck schaltet wieder aus. Gesendet wird nur, solange du wirklich redest. Lautstärke und Abschalten stehen in den Optionen; einzelne Mitspieler lassen sich in der Spielerliste stumm schalten.","Voice chat in multiplayer. A tap opens the mic to your team (green), a long press opens the channel to everyone in the room — enemies included (orange). Tapping or long-pressing again turns it off. Audio is only sent while you actually speak. Volume and the on/off switch are in the options; individual players can be muted in the player list.",多人对战语音。单击开麦给本队（绿色），长按则向房间内所有人开麦
+help.btn.mic,"Sprechfunk im Mehrspieler. Ein Tipp schaltet das Mikrofon an dein Team (grün), ein langer Druck öffnet den offenen Kanal an alle Mitspieler — auch an die Gegner (orange). Ein weiterer Tipp bzw. langer Druck schaltet wieder aus. Gesendet wird nur, solange du wirklich redest. Lautstärke und Abschalten stehen in den Optionen; einzelne Mitspieler lassen sich in der Spielerliste stumm schalten.","Voice chat in multiplayer. A tap opens the mic to your team (green), a long press opens the channel to everyone in the room — enemies included (orange). Tapping or long-pressing again turns it off. Audio is only sent while you actually speak. Volume and the on/off switch are in the options; individual players can be muted in the player list.",多人对战语音。单击开麦给本队(绿色)，长按则向房间内所有人开麦
 mp.voice_team,Team,Team,队伍
 mp.voice_all,An alle,To all,所有人
-mp.voice_all_mark, (an alle), (to all),（所有人）
+mp.voice_all_mark, (an alle), (to all),(所有人)
 mp.voice_speaking,spricht:,speaking:,正在说话：
 mp.voice_mute_title,Sprechfunk: Mitspieler stumm schalten,Voice: mute players,语音：屏蔽玩家
 mp.voice_muted_mark,stumm,muted,已屏蔽
@@ -707,7 +707,7 @@ menu.options.notify_start,Spielstart,Match start,对局开始
 menu.options.notify_perm,Android hat Benachrichtigungen noch nicht erlaubt.,Android has not allowed notifications yet.,Android 尚未允许通知。
 menu.options.notify_allow,Erlauben,Allow,允许
 toast.voice_team,Mikrofon an — nur dein Team hört mit,Mic on — only your team hears you,麦克风开——只有本队能听到你
-toast.voice_all,"Offener Kanal — alle hören mit, auch die Gegner","Open channel — everyone hears you, enemies too",公开频道——所有人（包括敌人）都能听到你
+toast.voice_all,"Offener Kanal — alle hören mit, auch die Gegner","Open channel — everyone hears you, enemies too",公开频道——所有人(包括敌人)都能听到你
 toast.voice_off,Mikrofon aus,Mic off,麦克风关
 toast.voice_off_setting,Sprechfunk ist in den Optionen abgeschaltet.,Voice chat is switched off in the options.,语音聊天已在选项里关闭。
 toast.voice_no_permission,Ohne Mikrofonfreigabe kein Sprechfunk.,No voice chat without microphone permission.,没有麦克风权限就无法使用语音聊天。
@@ -719,7 +719,7 @@ pause.players_none,Keine Spielerangaben vorhanden.,No player information availab
 pause.rel_self,ich,you,你
 pause.rel_allied,verbündet,allied,盟友
 pause.rel_enemy,feindlich,enemy,敌人
-pause.state_alive,im Spiel (%d),in play (%d),游戏中（%d）
+pause.state_alive,im Spiel (%d),in play (%d),游戏中(%d)
 pause.state_defeated,besiegt,defeated,已击败
 pause.state_gone,Verbindung weg,disconnected,已断开
 pause.state_stalled,keine Antwort,not responding,无响应
@@ -727,7 +727,7 @@ mp.voice_audible,hörbar,audible,可听
 toast.paused,Pause,Paused,已暂停
 toast.resumed,Weiter,Resumed,已继续
 toast.no_pause_mp,Im Mehrspieler nicht möglich,Not possible in multiplayer,多人对战中不可用
-keys.title,Tastatur und Maus (PC),Keyboard and mouse (PC),键盘鼠标（PC）
+keys.title,Tastatur und Maus (PC),Keyboard and mouse (PC),键盘鼠标(PC)
 keys.rmb,Rechtsklick,Right-click,右键
 keys.lmb,Linksklick,Left-click,左键
 keys.lmb2,Doppelklick links,Left double-click,左键双击
@@ -758,17 +758,17 @@ keys.build_bar,Bauleiste auf/zu,Toggle build bar,显示/隐藏建造栏
 keys.tabs,Bauleisten-Reiter,Build bar tabs,建造栏分页
 keys.pause,Pause,Pause,暂停
 keys.music,Musik an/aus,Toggle music,开关音乐
-keys.left_click,"Ohne Auswahl: eigene Einheit wählen. Mit Auswahl: Befehl, auch auf eigene Einheiten (bewegen, angreifen, einsteigen, abliefern)","Nothing selected: select your own unit. With a selection: order, also onto your own units (move, attack, board, deliver)",未选中时：选自己的单位。有选中时：下达指令，也可作用到自己单位上（移动、攻击、登车
+keys.left_click,"Ohne Auswahl: eigene Einheit wählen. Mit Auswahl: Befehl, auch auf eigene Einheiten (bewegen, angreifen, einsteigen, abliefern)","Nothing selected: select your own unit. With a selection: order, also onto your own units (move, attack, board, deliver)",未选中时：选自己的单位。有选中时：下达指令，也可作用到自己单位上(移动、攻击、登车
 keys.left_drag,Auswahlrahmen,Selection box,框选
 keys.left_click_add,"Auswahl erweitern, oder Befehl anhängen","Add to the selection, or queue the order",追加选择，或将指令排队
 keys.left_click_force,Zwangsfeuer,Force fire,强制射击
 keys.double_click,Nach einem Auswahlklick: alle sichtbaren desselben Typs,After a selecting click: all visible units of that type,在选中点击之后：选中视野内该类型全部单位
-keys.left_hold,Eigene Einheit auswählen (danach ziehen: Auswahlrahmen),Select your own unit (then drag: selection box),选中自己的单位（随后拖拽：框选）
-keys.right_click,"Radialmenü (Zwangsfeuer, Bewachen, Anhalten …); räumt zuerst Offenes weg","Radial menu (force fire, guard, stop, ...); first closes what is open",环形菜单（强制射击、守卫、停止…）；先关闭已打开的界面
+keys.left_hold,Eigene Einheit auswählen (danach ziehen: Auswahlrahmen),Select your own unit (then drag: selection box),选中自己的单位(随后拖拽：框选)
+keys.right_click,"Radialmenü (Zwangsfeuer, Bewachen, Anhalten …); räumt zuerst Offenes weg","Radial menu (force fire, guard, stop, ...); first closes what is open",环形菜单(强制射击、守卫、停止…)；先关闭已打开的界面
 keys.right_click_build,"In der Bauleiste: anhalten, nochmal abbrechen","In the build bar: hold, again to cancel",建造栏内：按住，再按一次取消
 menu.options.commander,KI-Kommandeur: Laya-Dienst,AI commander: Laya service,AI 指挥：Laya 服务
 menu.options.commander_url,Adresse,Address,地址
-menu.options.commander_hint,"Dienst läuft nur am Rechner (tools/laya/start.sh). Ohne Dienst entscheiden die KIs wie bisher nach Regeln. Gilt ab dem nächsten Gefecht, nie im Mehrspieler.","The service runs only on a computer (tools/laya/start.sh). Without it the AIs decide by rules as before. Applies from the next battle, never in multiplayer.",该服务只在电脑上运行（tools/laya/start.sh）。没有它时 AI 仍按规则决策。应用
+menu.options.commander_hint,"Dienst läuft nur am Rechner (tools/laya/start.sh). Ohne Dienst entscheiden die KIs wie bisher nach Regeln. Gilt ab dem nächsten Gefecht, nie im Mehrspieler.","The service runs only on a computer (tools/laya/start.sh). Without it the AIs decide by rules as before. Applies from the next battle, never in multiplayer.",该服务只在电脑上运行(tools/laya/start.sh)。没有它时 AI 仍按规则决策。应用
 commander.panel.title,KI-Kommandeur,AI commander,AI 指挥
 commander.panel.show,Kommandeur anzeigen,Show commander,显示指挥
 commander.panel.state_ok,verbunden,connected,已连接
