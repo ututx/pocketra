@@ -132,12 +132,21 @@ func _draw() -> void:
 			if icon != null:
 				var ir := Rect2(r.position + Vector2(2, 2), r.size - Vector2(4, 4))
 				draw_texture_rect(icon, ir, false, Color(0.6, 0.75, 1.0) if not pressed else Color(1, 1, 0.8))
-			var small := int(Dp.px(9))
-			var cnt := "%d ×%d" % [i + 1, n]
-			var cw := font.get_string_size(cnt, HORIZONTAL_ALIGNMENT_CENTER, -1, small).x
-			var at := Vector2(r.position.x + (r.size.x - cw) / 2.0, r.end.y - Dp.px(3))
-			draw_string(font, at + Vector2(1, 1), cnt, HORIZONTAL_ALIGNMENT_LEFT, -1, small, Color.BLACK)
-			draw_string(font, at, cnt, HORIZONTAL_ALIGNMENT_LEFT, -1, small, Color.WHITE if not pressed else Color.BLACK)
+			# 底部深色条盖住图标上烘焙的英文名，改用中文名 + 数量
+			var small := int(maxf(8.0, Dp.px(8)))
+			var strip_h := small + Dp.px(4)
+			var strip := Rect2(r.position.x, r.end.y - strip_h, r.size.x, strip_h)
+			draw_rect(strip, Color(0.05, 0.045, 0.03, 0.92), true)
+			var uname := Names.of_key(str(groups[i][0].type), str(groups[i][0].type))
+			var cnt := "×%d" % n
+			var label_txt := "%s %s" % [uname, cnt]
+			var tw2 := font.get_string_size(label_txt, HORIZONTAL_ALIGNMENT_LEFT, -1, small).x
+			if tw2 > strip.size.x - Dp.px(4):
+				label_txt = cnt
+				tw2 = font.get_string_size(label_txt, HORIZONTAL_ALIGNMENT_LEFT, -1, small).x
+			var at := Vector2(strip.position.x + maxf(2.0, (strip.size.x - tw2) * 0.5), strip.end.y - Dp.px(2))
+			draw_string(font, at, label_txt, HORIZONTAL_ALIGNMENT_LEFT, -1, small,
+					HudTheme.TEXT if not pressed else Color.BLACK)
 		else:
 			var tw := font.get_string_size(label, HORIZONTAL_ALIGNMENT_CENTER, -1, fs).x
 			draw_string(font, Vector2(r.position.x + (r.size.x - tw) / 2.0, r.position.y + r.size.y / 2.0 + fs / 2.5), label,
