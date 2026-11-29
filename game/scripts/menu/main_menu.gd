@@ -653,7 +653,13 @@ func _build_ui() -> void:
 	var bg_path := "res://assets/ui/menu_bg_wide_%s.png" % lang_code
 	if not (wide and ResourceLoader.exists(bg_path)):
 		bg_path = "res://assets/ui/menu_bg_%s.png" % lang_code
-	bg.texture = load(bg_path)
+	# 该语言没有专属背景图时退回英文图，避免加载不存在的资源
+	if not ResourceLoader.exists(bg_path):
+		bg_path = "res://assets/ui/menu_bg_wide_en.png" if wide else "res://assets/ui/menu_bg_en.png"
+	if not ResourceLoader.exists(bg_path):
+		bg_path = "res://assets/ui/menu_bg_en.png"
+	if ResourceLoader.exists(bg_path):
+		bg.texture = load(bg_path)
 	bg.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	bg.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 	bg.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR

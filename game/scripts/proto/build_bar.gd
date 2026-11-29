@@ -118,6 +118,7 @@ class BuildSlot extends Control:
 	var cost := 0
 	var seconds := 0
 	var name_text := ""
+	var zh_icon := false
 
 	func _draw() -> void:
 		var r := Rect2(Vector2.ZERO, size)
@@ -129,7 +130,7 @@ class BuildSlot extends Control:
 
 			draw_rect(r.grow(-Dp.px(3)), Color(0, 0, 0, 0.34), true)
 
-		if not done and name_text != "" and Lang.is_zh() and not has_zh_cameo(type_id):
+		if not done and name_text != "" and Lang.is_zh() and not zh_icon:
 			var strip_h := Dp.px(11)
 			var strip := Rect2(r.position.x, r.end.y - strip_h, r.size.x, strip_h)
 			HudTheme.draw_nameplate(self, strip, name_text)
@@ -615,6 +616,9 @@ func _rebuild() -> void:
 		s.limited = sim.has_method("build_limit_reached") and sim.build_limit_reached(world.local_player, t)
 		s.paused = _paused and i == _first_index
 		s.name_text = Names.of(world.types[world.type_names[t]])
+		var nm: String = world.type_names[t]
+		var ic: String = world.types[nm].get("icon", nm + "icon")
+		s.zh_icon = ResourceLoader.exists("res://i18n/cameos_zh/%s.png" % ic)
 		if not _icons.has(t):
 			var name: String = world.type_names[t]
 			var icon_name: String = world.types[name].get("icon", name + "icon")
@@ -920,13 +924,3 @@ func _close_popup() -> void:
 	if _popup_backdrop != null:
 		_popup_backdrop.queue_free()
 		_popup_backdrop = null
-
-
-func has_zh_cameo(type_id: int) -> bool:
-	if world == null or world.atlas() == null:
-		return false
-	var n: String = world.type_names.get(type_id, "")
-	if n == "" or not world.types.has(n):
-		return false
-	var icon_name: String = world.types[n].get("icon", n + "icon")
-	return ResourceLoader.exists("res://i18n/cameos_zh/%s.png" % icon_name)
