@@ -878,6 +878,7 @@ func _begin_placement(type_id: int) -> void:
 func _show_confirm(mode: String, label: String) -> void:
 	_confirm_mode = mode
 	place_confirm.text = label
+	place_cancel.text = tr("ui.cancel")
 	place_confirm.visible = mode != "order"
 	place_cancel.visible = true
 
