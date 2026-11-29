@@ -45,7 +45,7 @@ const SLOT_W_DP := 64.0
 const SLOT_H_DP := 48.0
 
 
-const HIDDEN_TYPES: Array[String] = []
+const HIDDEN_TYPES: Array[String] = ["e7.noautotarget"]
 
 
 const ARMOR_TR_KEYS := ["armor.none", "armor.wood", "armor.light", "armor.heavy", "armor.concrete", "armor.tree"]
