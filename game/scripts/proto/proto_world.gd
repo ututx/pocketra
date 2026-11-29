@@ -4470,7 +4470,7 @@ func _draw_float_texts() -> void:
 	if _float_texts.is_empty():
 		return
 	var now := Time.get_ticks_msec() / 1000.0
-	var font := ThemeDB.fallback_font
+	var font := HudTheme.font()
 	var fs := 10
 	for i in range(_float_texts.size() - 1, -1, -1):
 		var age: float = now - _float_texts[i][3]
@@ -4556,7 +4556,7 @@ func _draw_detection_circles(w: float) -> void:
 
 
 func _draw_building_decorations(w: float) -> void:
-	var font := ThemeDB.fallback_font
+	var font := HudTheme.font()
 	var blink := int(Time.get_ticks_msec() / 250) % 2 == 0
 	for u in units:
 		if not u.alive or u.player != local_player or not types[u.type].get("building", false):

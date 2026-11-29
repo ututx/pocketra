@@ -95,7 +95,7 @@ class ChargeOverlay extends Control:
 				draw_rect(cameo.grow(-Dp.px(2)), Color(0.8, 0.1, 0.1, 0.25), true)
 
 
-		var font := ThemeDB.fallback_font
+		var font := HudTheme.font()
 		var fs := int(Dp.px(10))
 		var strip_h := fs + Dp.px(4)
 		var strip := Rect2(cameo.position.x + Dp.px(2), cameo.end.y - strip_h - Dp.px(2),
@@ -124,7 +124,7 @@ class MoreBadge extends Control:
 	func _draw() -> void:
 		var r := _face()
 		HudTheme.draw_panel(self, r, HudTheme.PANEL_BG_SOLID, HudTheme.BORDER, 6.0)
-		var font := ThemeDB.fallback_font
+		var font := HudTheme.font()
 		var fs := int(maxf(Dp.px(20), 10.0))
 		var txt := "+%d" % count
 		var tw := font.get_string_size(txt, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x

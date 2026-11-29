@@ -44,6 +44,10 @@ static func list_maps() -> Array:
 		return []
 	var idx = JSON.parse_string(FileAccess.get_file_as_string(path))
 	var out: Array = idx if idx is Array else []
+	for m in out:
+		if m is Dictionary:
+			var slug := str(m.get("slug", ""))
+			m["title"] = MapNames.title(slug, str(m.get("title", slug)))
 
 
 	if not _gemeldet:
@@ -62,7 +66,7 @@ static func load(map_slug: String) -> MapData:
 		return null
 	var m := MapData.new()
 	m.slug = d.get("slug", map_slug)
-	m.title = d.get("title", map_slug)
+	m.title = MapNames.title(m.slug, str(d.get("title", map_slug)))
 	m.tileset = d.get("tileset", "temperat")
 	m.width = int(d["width"])
 	m.height = int(d["height"])

@@ -90,7 +90,7 @@ func _draw() -> void:
 	else:
 		draw_rect(Rect2(Vector2.ZERO, size), Color(0.08, 0.08, 0.07, 0.9))
 	HudTheme.draw_panel(self, Rect2(Vector2.ZERO, size), Color(0, 0, 0, 0), HudTheme.BORDER_DIM, 4.0)
-	var font := ThemeDB.fallback_font
+	var font := HudTheme.font()
 	var r := Dp.px(8)
 	for i in _spawns.size():
 		var p := spawn_point(_spawns[i], _bounds, area)

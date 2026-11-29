@@ -52,6 +52,10 @@ boot_splash/image="res://icons/splash.png"
 boot_splash/fullsize=true
 boot_splash/use_filter=true
 
+[gui]
+
+theme/custom_font="res://fonts/NotoSansSC-Regular.ttf"
+
 [internationalization]
 
 locale/translations=PackedStringArray("res://i18n/strings.de.translation", "res://i18n/strings.en.translation", "res://i18n/strings.zh.translation")

@@ -13523,7 +13523,7 @@ func _show_briefing(text: String) -> void:
 
 func _text_rows_height(font_dp: float, reserved: float, min_rows: int, max_rows: int) -> float:
 	var fs := maxi(1, int(Dp.px(font_dp)))
-	var line := ThemeDB.fallback_font.get_height(fs)
+	var line := HudTheme.font().get_height(fs)
 	var avail := get_viewport().get_visible_rect().size.y - reserved
 	var rows := clampi(int(avail / maxf(line, 1.0)), min_rows, max_rows)
 	return rows * line

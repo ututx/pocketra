@@ -103,7 +103,7 @@ func _process(_delta: float) -> void:
 
 
 func _draw() -> void:
-	var font := ThemeDB.fallback_font
+	var font := HudTheme.font()
 
 	var fs := int(Dp.px(12))
 

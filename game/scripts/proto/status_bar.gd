@@ -36,7 +36,7 @@ func _process(delta: float) -> void:
 
 
 func _draw() -> void:
-	var font := ThemeDB.fallback_font
+	var font := HudTheme.font()
 	var gap := Dp.px(4)
 	var row_h := (size.y - gap) / 2.0
 

@@ -68,7 +68,7 @@ func cancel() -> void:
 func _draw() -> void:
 	var n := ITEMS.size()
 	var seg := TAU / n
-	var font := ThemeDB.fallback_font
+	var font := HudTheme.font()
 	var fs := int(Dp.px(11))
 	for i in n:
 		var a0 := -PI / 2.0 + i * seg - seg / 2.0 + 0.03

@@ -27,6 +27,17 @@ const VOICE_ALL := Color(1.00, 0.45, 0.10)
 const VOICE_BLOCKED := Color(0.90, 0.25, 0.22)
 
 
+static var _font: Font
+
+
+static func font() -> Font:
+	if _font == null:
+		_font = load("res://fonts/NotoSansSC-Regular.ttf")
+		if _font == null:
+			_font = ThemeDB.fallback_font
+	return _font
+
+
 static var log_overlays := false
 
 static var log_tick := Callable()
