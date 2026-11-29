@@ -51,3 +51,17 @@
 - cameo 图标内的英文名在方案 B/C 落地前仍存在，只是被中文条盖住。
 - 语音、过场影片、音乐不涉及翻译。
 - 中文文本长度普遍短于德语，个别按钮在极窄屏可能出现省略号。
+
+## 素材与许可（重要）
+
+本仓库**不包含任何 EA / Westwood 的游戏素材**，与上游一致。
+
+| 内容 | 是否入库 | 说明 |
+|---|---|---|
+| 游戏素材（SHP/MIX 等） | ❌ | 玩家首次运行时由应用自行下载免费素材包 |
+| 中文 cameo 图标 | ❌（构建期生成） | `tools/zh_cameos.py` 在构建机上从免费素材包生成，产物目录 `game/i18n/cameos_zh/` 已被 `.gitignore` 忽略 |
+| 中文字体 | ✅ | Noto Sans SC，SIL Open Font License 1.1，见 `game/fonts/LICENSE-NotoSansSC.txt` |
+| 译文（csv/json/ftl） | ✅ | 由本项目翻译，遵循上级仓库的 GPL-3.0-or-later |
+| 地图名/任务名表 | ✅ | 仅名称字符串，用于替换官方内容包内烘焙的标题 |
+
+译文来自 OpenRA 的规则与任务文本（GPL-3.0-or-later），中文翻译同样以 GPL-3.0-or-later 发布。

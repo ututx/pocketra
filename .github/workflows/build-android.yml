@@ -59,6 +59,16 @@ jobs:
           ls -lh ../game/bin/*.so || true
 
 
+      - name: 生成中文图标（素材在构建时下载，不入库）
+        timeout-minutes: 20
+        run: |
+          set -e
+          python3 -m pip install --quiet pillow
+          curl -sL -o /tmp/ra.zip https://pocketra-content.erik-grauberg.workers.dev/ra-quickinstall.zip
+          rm -rf /tmp/ra && mkdir -p /tmp/ra && unzip -q /tmp/ra.zip -d /tmp/ra
+          python3 tools/zh_cameos.py --mix-dir /tmp/ra
+          ls game/i18n/cameos_zh | wc -l
+
       - name: 导入工程（首次导入较慢）
         timeout-minutes: 45
         run: |
