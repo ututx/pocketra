@@ -127,7 +127,7 @@ static func create(slug: String) -> MissionScript:
 
 
 static func briefing(slug: String) -> String:
-	var path := ContentPaths.maps_dir().path_join("%s.map.ftl" % slug)
+	var path := _ftl_for(slug)
 	if not FileAccess.file_exists(path):
 		return ""
 	var lines := FileAccess.get_file_as_string(path).split("\n")
@@ -159,3 +159,10 @@ static func video(slug: String, role: String) -> String:
 	if name == "" or not ResourceLoader.exists(Movie.path(name)):
 		return ""
 	return name
+
+
+static func _ftl_for(slug: String) -> String:
+	var p := ContentPaths.maps_dir().path_join("%s.map.%s.ftl" % [slug, Lang.code()])
+	if FileAccess.file_exists(p):
+		return p
+	return ContentPaths.maps_dir().path_join("%s.map.ftl" % slug)

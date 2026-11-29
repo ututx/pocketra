@@ -63,7 +63,7 @@ func setup(w: ProtoWorld) -> void:
 
 	messages = RulesDb.data().get("lua_messages", {}).duplicate()
 	if world.map_data != null:
-		messages.merge(_load_ftl(ContentPaths.maps_dir().path_join("%s.map.ftl" % world.map_data.slug)), true)
+		messages.merge(_load_ftl(_ftl_for(world.map_data.slug)), true)
 		map_notifications = world.map_data.notifications.duplicate()
 		var tl: Dictionary = world.map_data.time_limit
 		countdown_text = tl.get("countdown_text", "")
@@ -1631,3 +1631,10 @@ func _find(id: int) -> ProtoWorld.Unit:
 		if u.id == id:
 			return u
 	return null
+
+
+static func _ftl_for(slug: String) -> String:
+	var p := ContentPaths.maps_dir().path_join("%s.map.%s.ftl" % [slug, Lang.code()])
+	if FileAccess.file_exists(p):
+		return p
+	return ContentPaths.maps_dir().path_join("%s.map.ftl" % slug)
