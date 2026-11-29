@@ -250,14 +250,18 @@ menu.skirmish.strat_air,Luft,Air,空军
 menu.skirmish.strat_naval,Marine,Navy,海军
 menu.skirmish.strat_random,Zufall,Random,随机
 menu.skirmish.credits,Startgeld: %d,Starting cash: %d,初始资金：%d
-menu.skirmish.map_info,%s%d Spieler · %s · %d×%d Zellen,%s%d players · %s · %d×%d cells,%s %d 名玩家 · %s · %d×%d 格
+menu.skirmish.map_info,"%s
+%d Spieler · %s · %d×%d Zellen","%s
+%d players · %s · %d×%d cells",%s %d 名玩家 · %s · %d×%d 格
 faction.allies,Alliierte,Allies,盟军
 faction.soviet,Sowjets,Soviets,苏军
 menu.missions.progress,"%s — %d von %d spielbar, %d geschafft","%s — %d of %d playable, %d completed",%s — 共 %d 关，可玩 %d 关，已完成 %d 关
 menu.missions.difficulty,Schwierigkeit: %s,Difficulty: %s,难度：%s
 menu.missions.pick,"Im Test: Skripte laufen, Balance und Spielbarkeit sind noch nicht von Hand geprüft. Gesperrte Einträge nennen den Grund.","Beta: scripts run, balance and playability are not yet hand-tested. Locked entries name the reason.",测试版：脚本可运行，平衡性与可玩性尚未人工测试。锁定项会注明原因。
 menu.missions.completed_suffix,   (bereits geschafft),   (already completed),   （已完成）
-menu.missions.locked,%sGesperrt: %s,%sLocked: %s,%s 锁定：%s
+menu.missions.locked,"%s
+Gesperrt: %s","%s
+Locked: %s",%s 锁定：%s
 menu.missions.no_difficulty,Diese Mission kennt keine Schwierigkeitsgrade.,This mission has no difficulty levels.,本关没有难度分级。
 menu.options.language,Sprache: %s,Language: %s,语言：%s
 menu.options.master,Gesamt,Master,主音量
@@ -299,488 +303,488 @@ buildbar.infantry,Infanterie,Infantry,步兵
 buildbar.vehicles,Fahrzeuge,Vehicles,载具
 buildbar.aircraft,Flugzeuge,Aircraft,飞行器
 buildbar.ships,Schiffe,Ships,舰船
-buildbar.ready,BEREIT,READY,
-buildbar.hold_count,HALT ×%d,HOLD ×%d,
-buildbar.limit,Limit,Limit,
-buildbar.locked,gesperrt,locked,
-buildbar.production_building,Produktionsgebäude,Production building,
-buildbar.limit_reached,%s: Höchstzahl erreicht%s,%s: limit reached%s,
-buildbar.requires,%s benötigt: %s,%s requires: %s,
-buildbar.missing_producer,%s: %s fehlt,%s: %s missing,
-buildbar.not_buildable_now,%s ist gerade nicht baubar,%s cannot be built right now,
-buildbar.no_landing_pad,%s: kein freier Landeplatz,%s: no free landing pad,
-buildbar.queue_empty,Nichts in der Warteschlange,Nothing in the queue,
-buildbar.resume,Fortsetzen,Resume,
-buildbar.hold,Anhalten,Hold,
-buildbar.ready_hint,Fertig. Antippen platziert das Gebäude; „Abbrechen“ in der Platzierung behält es hier. Die Produktion brichst Du unten ab (Kosten werden erstattet).,Ready. Tap to place it; „Cancel“ during placement keeps it here. Cancel the production below (cost is refunded).,
-buildbar.cancel_one,1 abbrechen,Cancel 1,
-buildbar.cancel_all,Alle abbrechen,Cancel All,
-buildbar.info.price,Preis: $%d,Price: $%d,
-buildbar.info.time,Bauzeit: %d:%02d,Build time: %d:%02d,
-buildbar.info.power_gen,Strom: +%d,Power: +%d,
-buildbar.info.power_use,Strom: −%d,Power: −%d,
-status.credits,Credits,Credits,
-status.storage,Lager %d / %d,Storage %d / %d,
-status.power,Strom,Power,
-status.power_detail,Bedarf %d · Strom %d,Drain %d · Power %d,
-gesture.one_finger.label,Ein Finger,One finger,
-gesture.one_finger.desc,"gehört immer den Einheiten, nie der Kamera","always controls units, never the camera",
-gesture.tap_own.label,Tippen auf eigene Einheit (ohne Auswahl),Tap own unit (nothing selected),
-gesture.tap_own.desc,auswählen,select,
-gesture.tap_friendly.label,Tippen auf eigene Einheit (mit Auswahl),Tap own unit (with selection),
-gesture.tap_friendly.desc,die Auswahl fährt hin; ein Transporter nimmt passende Einheiten auf,the selection moves there; a transport picks up units that fit,
-gesture.tap_own_building.label,Tippen auf eigenes Gebäude (mit Auswahl),Tap own building (with selection),
-gesture.tap_own_building.desc,"daneben fahren; Raffinerie: abliefern, Reparaturhof: reparieren, Landeplatz: landen","move next to it; refinery: deliver, service depot: repair, helipad: land",
-gesture.tap_selected.label,Tippen auf gewählte Einheit,Tap a selected unit,
-gesture.tap_selected.desc,"ein Transporter entlädt, ein MBF klappt aus, sonst fährt die Auswahl hin","a transport unloads, an MCV deploys, otherwise the selection moves there",
-gesture.action_bar.label,Aktionsleiste,Action bar,
-gesture.action_bar.desc,Eintrag antippen führt ihn aus; ein Tipp daneben schließt sie ohne Befehl,"tap an entry to run it; a tap beside it closes it, no order is given",
-gesture.double_tap.label,Doppeltippen,Double-tap,
-gesture.double_tap.desc,"nach einem Auswahltipp: alle sichtbaren Einheiten desselben Typs, bei einem Gebäude nur dieses","after a selecting tap: all visible units of the same type, or just that building",
-gesture.drag_empty.label,Ziehen auf leerem Boden,Drag on empty ground,
-gesture.drag_empty.desc,Auswahlrahmen; am Bildschirmrand schwenkt die Karte mit,selection box; panning at the screen edge scrolls the map,
-gesture.tap_ground.label,Tippen auf Boden,Tap ground,
-gesture.tap_ground.desc,hinbewegen,move there,
-gesture.tap_enemy.label,Tippen auf Gegner,Tap enemy,
-gesture.tap_enemy.desc,angreifen,attack,
-gesture.tap_ore.label,Tippen auf Erz (Harvester),Tap ore (harvester),
-gesture.tap_ore.desc,dort ernten,harvest there,
-gesture.long_press_selection.label,Langes Drücken auf Boden (mit Auswahl),Long press on ground (with selection),
-gesture.long_press_selection.desc,"Stelle markieren: Aktionsleiste mit Bewegen, Angriffszug, Zwangsfeuer, Entladen hier, Mine legen, Stopp","mark the spot: action bar with move, attack move, force fire, unload here, lay mine, stop",
-gesture.long_press_own.label,Langes Drücken auf eigene Einheit,Long press on own unit,
-gesture.long_press_own.desc,"auswählen (mit „Auswahl erweitern“ dazunehmen); auf eine gewählte Einheit: ihre Befehle (Bewachen, Zwangsfeuer, Stopp …) und die Infokarte","select it (adds it while Add is on); on a selected unit: its orders (guard, force fire, stop …) and the info card",
-gesture.long_press_foreign.label,Langes Drücken auf fremdes Objekt,Long press on another object,
-gesture.long_press_foreign.desc,"ohne Auswahl die Infokarte; mit Auswahl Aktionsleiste mit Zwangsangriff, Sprengen, Bewachen, Infokarte","nothing selected: the info card; with a selection: action bar with force attack, demolish, guard, info card",
-gesture.two_finger_drag.label,Zwei Finger ziehen,Two-finger drag,
-gesture.two_finger_drag.desc,Karte schwenken,pan the map,
-gesture.three_finger_spread.label,Drei Finger spreizen,Three-finger spread,
-gesture.three_finger_spread.desc,zoomen,zoom in and out,
-gesture.minimap.label,Minimap,Minimap,
-gesture.minimap.desc,"Tippen springt dorthin, Doppeltippen zur eigenen Basis","tap to jump there, double-tap for your own base",
-gesture.build_bar.label,Bauleiste,Build bar,
-gesture.build_bar.desc,"Tippen baut, Wischen scrollt, langes Drücken bricht ab","tap to build, swipe to scroll, long press to cancel",
-gesture.place_building.label,Gebäude setzen,Place building,
-gesture.place_building.desc,"Icon tippen, Stelle tippen, dieselbe Stelle nochmal = bauen","tap the icon, tap the spot, tap the same spot again to build",
-gesture.group_column.label,Gruppenspalte links,"Group column, left",
-gesture.group_column.desc,"Tippen wählt, Doppeltippen springt hin, langes Drücken weist zu","tap to select, double-tap to jump there, long press to assign",
-gesture.button_over_enemy.label,Knopf über einem Gegner,Button on top of an enemy,
-gesture.button_over_enemy.desc,"erst greift die Auswahl an, danach macht der Knopf sein Eigenes","the selection attacks first, then the button does its own job",
-gesture.bottom_buttons.label,Knöpfe unten links,"Buttons, bottom left",
-gesture.bottom_buttons.desc,"Verkaufen, Reparieren, Auswahl erweitern, alle Einheiten, Erzsammler","Sell, repair, add to selection, all units, harvesters",
-test.build_bar_run,Testlauf: Bauleiste,Test run: build bar,
-sp.ironcurtain,Eiserner Vorhang,Iron Curtain,
-sp.chronoshift,Chronosphäre,Chronosphere,
-sp.nuke,Atomrakete,Nuclear missile,
-sp.gps,GPS-Satellit,GPS satellite,
-sp.more,Weitere Superwaffen,More support powers,
-toast.sp_fired,%s ausgelöst,%s activated,
-toast.sp_not_ready,%s lädt noch,%s is still charging,
-toast.sp_no_power,Zu wenig Strom: %s lädt nicht,Low power: %s is not charging,
-toast.sp_chrono_dest,Zielzelle für die Chronosphäre antippen,Tap the chronoshift destination,
-toast.sp_failed,Nicht möglich,Not possible,
-toast.sp_gps_auto,"%s startet von selbst, sobald er geladen ist",%s launches by itself once charged,
-ui.ready,BEREIT,READY,
-menu.options.game_speed,Geschwindigkeit,Game speed,
-speed.slowest,Sehr langsam,Slowest,
-speed.slower,Langsam,Slower,
-speed.normal,Normal,Normal,
-speed.fast,Schnell,Fast,
-speed.faster,Sehr schnell,Faster,
-speed.superfast,Super-Schnell,Super fast,
-save.slot,Slot %s,Slot %s,
-save.slot_auto,Autosave,Autosave,
-save.slot_empty,leer,empty,
-save.none,Noch kein Spielstand,No saved game yet,
-save.saved,In Slot %s gespeichert,Saved to slot %s,
-save.failed,Speichern fehlgeschlagen,Saving failed,
-save.autosaved,Automatisch gespeichert,Autosaved,
-save.mode_skirmish,Gefecht,Skirmish,
-save.mode_mission,Mission,Mission,
-save.mode_restart,Mission (Neustart),Mission (restart),
-save.mission_restart_only,Missionen sichern nur den Startpunkt: Der Stand beginnt die Mission von vorn.,Missions only store the starting point: loading restarts the mission.,
-lobby.you,Ich,You,
-lobby.ai,KI %d,AI %d,
-lobby.team,Team %s,Team %s,
-lobby.team_none,–,–,
-lobby.spawn,Startpunkt: %s,Start: %s,
-lobby.spawn_random,zufällig,random,
-lobby.map_hint,Marker antippen = eigener Startpunkt,Tap a marker to pick your start,
-lobby.map_hint_ai,Marker antippen = Startpunkt für %s,Tap a marker to set the start for %s,
-lobby.spawn_short,Nr. %s,#%s,
-lobby.spawn_ai_tip,Startpunkt dieser KI wählen,Pick this AI's start point,
-lobby.spawn_taken,Startpunkt ist schon belegt,That start point is taken,
-lobby.slots,Plätze,Slots,
-faction.random,Zufällig,Random,
-toast.you_play,Du spielst: %s,You play: %s,
-info.armor,Panzerung: %s,Armor: %s,
-info.speed,Tempo: %s Zellen/s,Speed: %s cells/s,
-info.weapon_range,Waffe: %s · Reichweite %s Zellen,Weapon: %s · Range %s cells,
-info.prereq,Voraussetzung: %s,Requires: %s,
-info.unarmed,Unbewaffnet,Unarmed,
-armor.none,keine,none,
-armor.wood,Holz,wood,
-armor.light,leicht,light,
-armor.heavy,schwer,heavy,
-armor.concrete,Beton,concrete,
-armor.tree,Baum,tree,
-menu.options.content_button,Spielinhalte,Game content,
-content.locked_hint,Erst unter Optionen > Spielinhalte das Freeware-Paket herunterladen.,Download the freeware package under Settings > Game content first.,
-content.title,Spielinhalte einrichten,Set up game content,
-content.freeware_title,Freeware-Paket (Pflicht),Freeware package (required),
-content.freeware_hint,"Enthält Einheiten, Gebäude, Gelände, Karten, Regeln und Soundeffekte, also alles, was ein Gefecht braucht. Ohne dieses Paket bleiben Gefecht, Missionen und Tutorial gesperrt.","Contains units, buildings, terrain, maps, rules and sound effects, everything a battle needs. Without it, skirmish, missions and the tutorial stay locked.",
-content.cd_title,CD-Inhalte (optional),CD content (optional),
-content.cd_hint,Optional: Missionsfilme und Original-Musik.,Optional: mission movies and the original music.,
-content.cd_allied,Alliierte CD,Allied CD,
-content.cd_soviet,Sowjet-CD,Soviet CD,
-content.cd_german,Deutsche CD,German CD,
-content.pick_file,Datei wählen (ISO/MIX),Choose file (ISO/MIX),
-content.pick_title,Eigene CD oder eigenes Abbild,Your own CD or image,
-content.pick_unsupported,Dateiauswahl wird auf diesem Gerät nicht unterstützt.,File picker is not supported on this device.,
-content.lang_hint,Deutsche Sprachausgabe gibt es nur mit der deutschen CD.,German voice acting is only available with the German CD.,
-content.voice_en,Sprachausgabe: Englisch,Voices: English,
-content.voice_de,Sprachausgabe: Deutsch (%d Dateien),Voices: German (%d files),
-content.voice_missing,Sprachausgabe: Englisch — die deutschen Stimmen sind noch nicht aus der CD ausgelesen.,Voices: English — the German voices have not been read out of the CD yet.,
-content.voice_build,Deutsche Stimmen auslesen,Read German voices,
-content.voice_rebuild,Deutsche Stimmen neu auslesen,Read German voices again,
-content.voice_done,Deutsche Sprachausgabe bereit (%d Dateien).,German voices ready (%d files).,
-content.voice_partial,"Nur %d von %d deutschen Clips — die Bestätigungen der Fahrzeuge fehlen. Sie stecken in Archiven, die ein älterer Import nicht behalten hat: die deutsche CD einmal löschen und neu einlesen holt sie nach.",Only %d of %d German clips — the vehicle acknowledgements are missing. They sit in archives an older import did not keep: delete the German CD once and read it in again to get them.,
-content.err_voice,Deutsche Stimmen konnten nicht ausgelesen werden.,Could not read the German voices.,
-content.installed,Installiert (%s),Installed (%s),
-content.not_installed,Nicht installiert,Not installed,
-content.dev_bundled,In dieser Entwicklungsfassung bereits enthalten.,Already bundled in this development build.,
-content.download,Herunterladen (%s MB),Download (%s MB),
-content.freeware_get,Paket herunterladen,Download package,
-extras.loading,Lade %s … %d %%,Loading %s … %d %%,
-extras.done,Inhalte vollstaendig geladen,Content fully loaded,
-extras.failed,Nachladen fehlgeschlagen. Beim naechsten Start wird es erneut versucht.,Loading failed. It will be retried on the next start.,
-content.cd_download,Herunterladen,Download,
-content.delete,Löschen,Delete,
-content.cancelled,Abgebrochen.,Cancelled.,
-content.done,Fertig.,Done.,
-content.err_request,Anfrage fehlgeschlagen (%s),Request failed (%s),
-content.err_download,"Download fehlgeschlagen (Ergebnis %s, Code %s)","Download failed (result %s, code %s)",
-content.err_checksum,"Prüfsumme falsch (erwartet %s, erhalten %s)","Checksum mismatch (expected %s, got %s)",
-content.err_zip,Zip-Archiv beschädigt oder leer.,Zip archive damaged or empty.,
-content.err_backend,Inhalte-Erweiterung noch nicht geladen — bitte später erneut versuchen.,Content extension not loaded yet — please try again later.,
-content.err_iso,Abbild konnte nicht gelesen werden.,Could not read image.,
-content.err_space,"Zu wenig freier Speicher: %s frei, mindestens %s nötig (Abbild rund 650 MB plus Auslesen).","Not enough free storage: %s free, at least %s required (image about 650 MB plus extraction).",
-content.freeware_src_web,"Herkunft: Electronic Arts hat diese Ausgabe 2008 kostenlos freigegeben. Die Seite selbst kann sie nicht laden, weil die Spiegel keine Zugriffe von fremden Seiten erlauben. Der Knopf lädt „ra-quickinstall.zip“ deshalb über Deinen Browser herunter (openra.ppmsite.com). Danach wählst Du die Datei unten aus.","Where it comes from: Electronic Arts released this edition for free in 2008. This page cannot fetch it itself, because the mirrors do not allow requests from other sites. The button therefore downloads “ra-quickinstall.zip” through your browser (openra.ppmsite.com). Then choose the file below.",
-content.cd_web_unavailable,"Im Browser nicht verfügbar: die Abbilder lassen sich von hier aus nicht laden, und 650 MB je CD passen nicht in den Speicher, den ein Browser einer Seite gibt. Filme und Original-Musik gibt es deshalb nur in den App-Fassungen.","Not available in the browser: the images cannot be fetched from here, and 650 MB per CD do not fit into the storage a browser grants a page. Movies and the original music are therefore only in the app versions.",
-content.pick_title_web,Eigene Datei wählen,Choose your own file,
-content.pick_file_web,Datei wählen (ZIP/MIX),Choose file (ZIP/MIX),
-content.pick_hint_web,"Der Weg im Browser: zeige auf Dein eigenes „ra-quickinstall.zip“ (13,5 MB) oder eine MIX-Datei. Die Datei wird nur gelesen und bleibt liegen, wo sie ist; das Ausgelesene bleibt in diesem Browser und wird nirgendwohin geschickt.",The way in the browser: point at your own “ra-quickinstall.zip” (13.5 MB) or a MIX file. The file is only read and stays where it is; what is read out of it stays in this browser and is sent nowhere.,
-content.pick_waiting,Dateiauswahl geöffnet — bitte eine Datei wählen.,File picker opened — please choose a file.,
-content.phase_copy,Datei wird übernommen,Copying file,
-content.err_no_source,"Hier gibt es keine Adresse, von der sich das Paket laden ließe. Wähle unten Deine eigene Datei aus.",There is no address here the package could be loaded from. Choose your own file below.,
-content.err_web_download,Das Paket ließ sich nicht laden. Im Browser ist das der Regelfall: fremde Server erlauben keinen Zugriff von dieser Seite aus. Lade „ra-quickinstall.zip“ einmal selbst herunter und wähle es unten aus.,The package could not be loaded. In the browser this is the normal case: other servers do not allow access from this page. Download “ra-quickinstall.zip” yourself once and choose it below.,
-content.err_pick,Die gewählte Datei ließ sich nicht lesen.,The chosen file could not be read.,
-update.checking,Suche nach Aktualisierungen …,Checking for updates …,
-update.downloading,Aktualisierung wird geladen … %d %%,Downloading update … %d %%,
-update.uptodate,Spielinhalt ist aktuell.,Game content is up to date.,
-update.ready,Aktualisierung geladen — Neustart nötig,Update downloaded — restart required,
-update.restart_now,Jetzt neu starten,Restart now,
-update.restart_hint,Beim nächsten Start der App aktiv.,Active the next time you start the app.,
-update.need_app,Neue App-Version nötig,New app version required,
-update.get_apk,Neue App herunterladen,Download new app,
-update.app_available,App %s verfügbar,App %s available,
-update.app_new_title,Neue Version %s verfügbar,Version %s is available,
-update.app_new_body,"Es gibt eine neuere App-Version. Der Spielinhalt aktualisiert sich weiterhin von selbst — die neue App bringt Änderungen, die nur mit einer Installation kommen.",A newer version of the app is available. Game content keeps updating on its own — the new app brings changes that only arrive with an install.,
-update.app_new_edition,Für Deine Fassung: %s,For your edition: %s,
-update.edition_full,Vollfassung,Full edition,
-update.edition_dist,Verteilfassung,Distribution edition,
-update.app_new_get,Herunterladen,Download,
-update.app_new_later,Später,Later,
-update.err_checksum,Aktualisierung fehlerhaft — wird verworfen.,Update was damaged — discarded.,
-update.check_on,Aktualisierungen beim Start prüfen: an,Check for updates on start: on,
-update.check_off,Aktualisierungen beim Start prüfen: aus,Check for updates on start: off,
-update.check_now,Jetzt nach Aktualisierungen suchen,Check for updates now,
-update.versions,App %s · Spielinhalt %s,App %s · game content %s,
-update.pack_bundled,aus der App,from the app,
-update.blocked_title,Diese Fassung wird nicht mehr unterstützt,This version is no longer supported,
-update.blocked_default,Diese Fassung des Spiels wurde stillgelegt. Bitte lade die aktuelle App-Version herunter.,This build of the game has been retired. Please download the current app version.,
-update.recheck,Erneut prüfen,Check again,
-update.edition_ios,iOS-Fassung über TestFlight,iOS build via TestFlight,
-update.edition_windows,Windows-Fassung,Windows build,
-update.edition_macos,macOS-Fassung,macOS build,
-update.get_ios,Neue Fassung über TestFlight,Get the new build via TestFlight,
-update.blocked_ios,Diese Fassung des Spiels wurde stillgelegt. Auf iPhone und iPad kommt die neue Fassung über TestFlight oder Xcode — im Spiel lässt sie sich nicht laden.,This build of the game has been retired. On iPhone and iPad the new build arrives via TestFlight or Xcode — it cannot be downloaded inside the game.,
-content.why_title,Warum Du etwas herunterladen musst,Why you need to download something,
-content.why,"Diese App enthält nur eigenen Code. Grafiken, Sounds, Filme und Musik von Westwood und Electronic Arts sind urheberrechtlich geschützt und dürfen nicht mitgeliefert werden — die Spieldaten muss jeder selbst beschaffen.","This app contains only its own code. Graphics, sounds, movies and music by Westwood and Electronic Arts are copyrighted and may not be shipped with it — everyone has to obtain the game data themselves.",
-content.why2,"Alles Geladene bleibt nur auf diesem Gerät. Die App lädt nichts hoch und gibt nichts weiter. Unter „Optionen > Spielinhalte“ siehst Du, was installiert ist, und kannst alles wieder löschen.",Everything downloaded stays on this device only. The app uploads nothing and passes nothing on. Under “Settings > Game content” you can see what is installed and delete it all again.,
-content.freeware_src,"Herkunft: Electronic Arts hat diese Ausgabe 2008 kostenlos freigegeben. Geladen wird sie vom Community-Spiegel openra.ppmsite.com — demselben, den OpenRA benutzt.",Where it comes from: Electronic Arts released this edition for free in 2008. It is downloaded from the community mirror openra.ppmsite.com — the same one OpenRA uses.,
-content.cd_src,"Herkunft: Abbilder der Original-CDs aus dem Internet-Archiv (archive.org). Die App lädt sie nur herunter und gibt nichts weiter. Aus dem Abbild werden nur die nötigen Archivdateien ausgelesen, danach wird es sofort gelöscht. Rund 650 MB je Download — WLAN empfohlen, 1,5 GB frei.","Where they come from: images of the original CDs from the Internet Archive (archive.org). The app only downloads them and passes nothing on. Only the archive files that are needed are read out of the image, then it is deleted right away. About 650 MB per download — Wi-Fi recommended, 1.5 GB free.",
-content.cd_allied_what,"Missionsfilme der Alliierten, Original-Musik","Allied mission movies, original music",
-content.cd_soviet_what,"Missionsfilme der Sowjets, Original-Musik","Soviet mission movies, original music",
-content.cd_german_what,"Deutsche Sprachausgabe und Beschriftungen, Filme, Musik","German voice acting and labels, movies, music",
-content.pick_hint,"Liegt die Original-CD oder ein Abbild schon auf dem Gerät, kannst Du sie ohne Download direkt auslesen lassen. Auch dabei wird nur das Nötige entnommen; Deine eigene Datei bleibt unverändert liegen.","If the original CD or an image is already on the device you can have it read directly, without any download. Only what is needed is taken from it; your own file stays where it is, unchanged.",
-content.queue_pos,Auftrag %d von %d,Job %d of %d,
-content.queued,In Warteschlange,Queued,
-content.continue,Weiter,Continue,
-content.space_unknown,Freier Speicher lässt sich auf diesem Gerät nicht prüfen — bitte mindestens %s frei halten.,Free storage cannot be checked on this device — please keep at least %s free.,
-content.pick_folder_hint,Auf diesem Gerät gibt es keine Dateiauswahl: Lege die ISO-Datei mit der Dateien-App in den Ordner „%s“ der App und tippe dann auf „Ordner prüfen“.,"This device has no file picker: put the ISO file into the app’s “%s” folder using the Files app, then tap “Check folder”.",
-content.pick_scan,Ordner prüfen,Check folder,
-content.pick_none,Keine ISO- oder MIX-Datei im Ordner „%s“ gefunden.,No ISO or MIX file found in the “%s” folder.,
-content.pick_use,%s auslesen,Read %s,
-content.busy_pick,Es läuft schon ein Auftrag — bitte warten oder abbrechen.,A job is already running — please wait or cancel.,
-content.reload,Spielinhalte neu laden,Reload game content,
-content.delete_all,Spielinhalte löschen,Delete game content,
-content.delete_all_confirm,"Wirklich alle heruntergeladenen Spielinhalte löschen? Gefecht, Missionen und Tutorial sind danach wieder gesperrt, bis das Freeware-Paket erneut geladen wurde.","Really delete all downloaded game content? Skirmish, missions and tutorial will be locked again until the freeware package has been downloaded once more.",
-content.delete_all_yes,"Ja, löschen","Yes, delete",
-content.status_langs,Sprachen: %s,Languages: %s,
-content.status_total,Belegter Platz: %s,Storage used: %s,
-content.phase_download,Freeware-Paket laden,Downloading freeware package,
-content.phase_checksum,Prüfsumme prüfen,Verifying checksum,
-content.phase_unzip,Entpacken,Extracting,
-content.phase_atlas,Atlas %s bauen,Building atlas %s,
-content.phase_sfx,Sounds wandeln,Converting sounds,
-content.phase_iso,Abbild auslesen,Reading disc image,
-content.speed,%s/s,%s/s,
-content.retry,Erneut versuchen,Try again,
-content.log_show,Protokoll anzeigen,Show log,
-content.log_hide,Protokoll verbergen,Hide log,
-content.err_code,"(Ergebnis %d, Code %d)","(result %d, code %d)",
-content.err_stalled,Verbindung unterbrochen — seit %d Sekunden kamen keine Daten mehr an.,Connection stalled — no data received for %d seconds.,
-content.err_net_resolve,Keine Verbindung — ist das Internet an? Die Serveradresse ließ sich nicht auflösen.,No connection — is the internet on? The server address could not be resolved.,
-content.err_net_connect,Keine Verbindung zum Server — Internet an? Berechtigung erteilt?,Cannot reach the server — internet on? Permission granted?,
-content.err_net_conn,Die Verbindung ist während des Downloads abgerissen.,The connection dropped during the download.,
-content.err_net_tls,Verschlüsselter Verbindungsaufbau fehlgeschlagen (TLS) — Datum und Uhrzeit des Geräts prüfen.,Secure handshake failed (TLS) — check the device date and time.,
-content.err_net_noresp,Der Server hat nicht geantwortet.,The server did not respond.,
-content.err_net_timeout,Zeitüberschreitung beim Warten auf den Server.,Timed out waiting for the server.,
-content.err_net_write,Die Datei ließ sich nicht schreiben — ist der Speicher voll?,Could not write the file — is storage full?,
-content.err_net_open,Die Zieldatei ließ sich nicht anlegen.,Could not create the target file.,
-content.err_net_redirect,Zu viele Weiterleitungen — der Spiegel antwortet nicht wie erwartet.,Too many redirects — the mirror is not answering as expected.,
-content.err_net_other,Netzwerkfehler beim Herunterladen.,Network error while downloading.,
-content.err_http_404,Die Datei liegt nicht mehr auf dem Server (HTTP 404).,The file is no longer on the server (HTTP 404).,
-content.err_http_403,Der Server hat den Zugriff abgelehnt (HTTP 403).,The server refused access (HTTP 403).,
-content.err_http_5xx,Der Server meldet einen Fehler (HTTP %d) — später noch einmal versuchen.,The server reports an error (HTTP %d) — try again later.,
-content.err_http_other,Unerwartete Antwort des Servers (HTTP %d).,Unexpected response from the server (HTTP %d).,
-log.title,Protokoll,Log,
-log.copy,Protokoll kopieren,Copy log,
-log.refresh,Aktualisieren,Refresh,
-log.copied,In die Zwischenablage kopiert (%d Zeilen).,Copied to the clipboard (%d lines).,
-log.unavailable,Diese App-Version führt noch kein eigenes Protokoll — bitte die neue App laden.,This app version does not keep its own log yet — please install the new app.,
-menu.options.log_button,Protokoll anzeigen,Show log,
-music.src_scores,aus scores.mix (Original-CD),from scores.mix (original CD),
-music.src_folder,aus dem Ordner „original/music“,from the “original/music” folder,
-music.src_own,eigene Stücke,own tracks,
-options.music_source_original,Musik: Original (CD),Music: original (CD),
-options.music_source_own,Musik: Eigene Stücke,Music: own tracks,
-options.music_now,Läuft: %s,Now playing: %s,
-music.own_track,Stück %s,Track %s,
-content.disclaimer_title,Bevor es losgeht,Before you start,
-content.disclaimer_1,Diese App enthält keine Spieldaten von Westwood oder Electronic Arts. Sie besteht nur aus eigenem Code.,This app contains no game data from Westwood or Electronic Arts. It consists only of its own code.,
-content.disclaimer_2,Auf Deinen Wunsch lädt sie die Spieldaten von Dritten: das Freeware-Paket vom Community-Spiegel openra.ppmsite.com — Electronic Arts hat diese Ausgabe 2008 kostenlos freigegeben — und CD-Abbilder aus dem Internet-Archiv (archive.org).,At your request it downloads the game data from third parties: the freeware package from the community mirror openra.ppmsite.com — Electronic Arts released this edition free of charge in 2008 — and CD images from the Internet Archive (archive.org).,
-content.disclaimer_3,"Du bist selbst dafür verantwortlich, dass Du diese Inhalte nutzen darfst — bei den CD-Abbildern zum Beispiel, weil Dir die Original-CDs gehören.","You are responsible for making sure you are allowed to use this content — for the CD images, for example, because you own the original CDs.",
-content.disclaimer_4,Die Autoren dieser App stellen die Inhalte nicht bereit und übernehmen keine Haftung dafür.,The authors of this app do not provide the content and accept no liability for it.,
-content.disclaimer_5,Heruntergeladene Abbilder werden nach dem Auslesen sofort gelöscht. Alles bleibt auf diesem Gerät; die App lädt nichts hoch.,Downloaded images are deleted immediately after they have been read. Everything stays on this device; the app uploads nothing.,
-content.disclaimer_6,Die Rechte an Command & Conquer: Alarmstufe Rot liegen bei Electronic Arts.,The rights to Command & Conquer: Red Alert belong to Electronic Arts.,
-content.disclaimer_accept,Ich habe verstanden und stimme zu,I understand and agree,
-content.disclaimer_close,Schließen,Close,
-content.disclaimer_short,"Kurz: Die App enthält keine Inhalte von Westwood oder Electronic Arts. Die Spieldaten lädt sie auf Deinen Wunsch von Dritten (openra.ppmsite.com, archive.org). Du musst selbst dafür sorgen, dass Du sie nutzen darfst; die Autoren haften nicht dafür. Rechte an Alarmstufe Rot: Electronic Arts.","In short: the app contains no content from Westwood or Electronic Arts. It downloads the game data from third parties at your request (openra.ppmsite.com, archive.org). You must make sure yourself that you are allowed to use it; the authors accept no liability. Rights to Red Alert: Electronic Arts.",
-content.disclaimer_read,Hinweis noch einmal lesen,Read the notice again,
-menu.main.multiplayer,Mehrspieler,Multiplayer,
-mp.your_name,Spielername,Player name,
-mp.intro,"Spielt zu zweit bis zu sechst über den Vermittler. Einer legt einen Raum an und nennt den Code, die anderen treten damit bei.","Play with up to six players through the relay. One player creates a room and shares the code, the others join with it.",
-mp.create,Raum erstellen,Create room,
-mp.join,Beitreten,Join,
-mp.create_room,Raum anlegen,Create,
-mp.join_room,Raum betreten,Join room,
-mp.server,Server: %s,Server: %s,
-mp.enter_code,Spielcode eingeben,Enter game code,
-mp.code_hint,"Sechs Zeichen, die der Gastgeber vorliest.",Six characters read out by the host.,
-mp.code_incomplete,Der Code ist noch nicht vollständig.,The code is not complete yet.,
-mp.connecting,Verbinde …,Connecting …,
-mp.error,Fehler: %s,Error: %s,
-mp.disconnected,Verbindung getrennt.,Connection closed.,
-mp.map,Karte: %s,Map: %s,
-mp.seats_info,"Karte bietet %d Plätze, nutzbar sind %d","Map offers %d slots, %d are usable",
-mp.seats_plain,%d Plätze,%d slots,
-mp.leave,Raum verlassen,Leave room,
-mp.ready,Bereit,Ready,
-mp.not_ready,Nicht bereit,Not ready,
-mp.start,Starten,Start,
-mp.add_bot,KI hinzufügen,Add AI,
-mp.bot,KI,AI,
-mp.waiting,Warte auf %s … (%.0f s),Waiting for %s … (%.0f s),
-mp.lost,Verbindung verloren,Connection lost,
-mp.desync,Die Spielstände laufen auseinander (Rahmen %d) — Partie beendet,Games are out of sync (frame %d) — match ended,
-mp.desync_title,Spielstände laufen auseinander,Out of sync,
-mp.ping,Ping %d ms,Ping %d ms,
-mp.ping_none,Ping —,Ping —,
-mp.lag,Rückstand %d,Lag %d,
-mp.chat_log,Chatverlauf,Chat log,
-mp.result_win,Sieg,Victory,
-mp.result_loss,Niederlage,Defeat,
-mp.result_open,im Spiel,in play,
-mp.err.full,Der Raum ist voll.,The room is full.,
-mp.err.nocode,Diesen Spielcode gibt es nicht.,No room with that code.,
-mp.err.mismatch,Die Spielstände passen nicht zusammen — bitte aktualisieren.,Versions do not match — please update.,
-mp.err.badstate,Der Vermittler hat die Verbindung beendet.,The relay ended the connection.,
-mp.err.ratelimit,Zu viele Nachrichten — kurz warten.,Too many messages — wait a moment.,
-mp.err.notallowed,Das ist hier nicht erlaubt.,Not allowed here.,
-mp.err.nothost,Nur der Gastgeber darf das.,Only the host may do that.,
-mp.pick_map,Karte,Map,
-mp.preview,Kartenvorschau,Map preview,
-mp.settings,Einstellungen,Settings,
-mp.seats_room,Raum mit %d Plätzen,Room for %d players,
-mp.map_zoom,Tipp auf die Karte zeigt sie bildschirmfüllend.,Tap the map to see it full screen.,
-mp.map_big,Karte groß,Enlarge map,
-mp.map_hint_lobby,Den Startpunkt wählt jeder in der Lobby.,Everyone picks their start point in the lobby.,
-mp.change_map,Karte wechseln,Change map,
-mp.visibility,Sichtbarkeit: %s,Visibility: %s,
-mp.public,Öffentlich,Public,
-mp.private,Privat,Private,
-mp.public_hint,Der Raum steht unter Beitreten in der Liste — jeder kann ihn per Tipp betreten.,The room is listed under Join — anyone can tap it to enter.,
-mp.private_hint,"Der Raum steht in keiner Liste; nur wer den Spielcode kennt, kommt hinein.",The room is not listed; only players who know the game code can enter.,
-mp.visibility_public,Öffentlicher Raum,Public room,
-mp.visibility_private,Privater Raum,Private room,
-mp.public_rooms,Öffentliche Räume,Public rooms,
-mp.public_rooms_hint,Tipp auf eine Zeile tritt bei.,Tap a row to join.,
-mp.no_public_rooms,Gerade keine öffentlichen Räume,No public rooms right now,
-mp.room_seats,%d/%d Plätze,%d/%d slots,
-mp.room_lobby,Lobby,Lobby,
-mp.room_running,läuft,in progress,
-mp.reconnecting,Verbinde neu …,Reconnecting …,
-mp.absent,weg,away,
-mp.notify_join,%s ist dem Raum beigetreten,%s joined the room,
-mp.notify_start,Die Partie beginnt,The match is starting,
-mp.notify_room,Raum %s — verbunden,Room %s — connected,
-chat.placeholder,Nachricht …,Message …,
-chat.send,Senden,Send,
-chat.scope_all,An alle,To all,
-chat.scope_team,An Team,To team,
-chat.team,Team,Team,
-chat.quick.attack,Angriff!,Attack!,
-chat.quick.help,Hilfe!,Help!,
-chat.quick.yes,Ja,Yes,
-chat.quick.no,Nein,No,
-chat.quick.wait,Warte,Wait,
-chat.quick.gg,Gut gespielt,Good game,
-cmd.chat.label,Chat,Chat,
-cmd.chat.tip,Nachricht an alle oder an das Team,Message to all or to your team,
-help.btn.chat,"Öffnet die Chatzeile. Kurzrufe darüber gehen mit einem Tipp raus; der Umschalter links wählt zwischen allen Mitspielern und dem eigenen Team. Solange die Zeile offen ist, bewegt ein Tipp die Karte nicht.","Opens the chat line. The quick calls above send with one tap; the switch on the left chooses between everyone and your own team. While the line is open, tapping does not move the map.",
-cmd.mic.label,Sprechfunk,Voice,
-cmd.mic.tip,Tipp: Mikrofon an das Team — lang drücken: offener Kanal an alle,Tap: mic to your team — hold: open channel to everyone,
-help.btn.mic,"Sprechfunk im Mehrspieler. Ein Tipp schaltet das Mikrofon an dein Team (grün), ein langer Druck öffnet den offenen Kanal an alle Mitspieler — auch an die Gegner (orange). Ein weiterer Tipp bzw. langer Druck schaltet wieder aus. Gesendet wird nur, solange du wirklich redest. Lautstärke und Abschalten stehen in den Optionen; einzelne Mitspieler lassen sich in der Spielerliste stumm schalten.","Voice chat in multiplayer. A tap opens the mic to your team (green), a long press opens the channel to everyone in the room — enemies included (orange). Tapping or long-pressing again turns it off. Audio is only sent while you actually speak. Volume and the on/off switch are in the options; individual players can be muted in the player list.",
-mp.voice_team,Team,Team,
-mp.voice_all,An alle,To all,
-mp.voice_all_mark, (an alle), (to all),
-mp.voice_speaking,spricht:,speaking:,
-mp.voice_mute_title,Sprechfunk: Mitspieler stumm schalten,Voice: mute players,
-mp.voice_muted_mark,stumm,muted,
-mp.voice_intro_title,Sprechfunk,Voice chat,
-mp.voice_intro_tap,[b]Tippen[/b] auf das Mikrofon: Sprechfunk an das eigene Team — das Symbol wird grün.,[b]Tap[/b] the microphone: voice chat to your own team — the icon turns green.,
-mp.voice_intro_hold,"[b]Lang drücken[/b]: offener Kanal an alle im Raum, auch an die Gegner — das Symbol wird orange.","[b]Long press[/b]: open channel to everyone in the room, enemies included — the icon turns orange.",
-mp.voice_intro_more,"Nochmal tippen bzw. lang drücken schaltet wieder aus. Gesendet wird nur, solange du wirklich redest. Lautstärke und Aus-Schalter stehen in den Optionen.",Tap or long-press again to switch it off. Audio is only sent while you actually speak. Volume and the off switch are in the options.,
-mp.voice_intro_again,Sprechfunk erklären,Explain voice chat,
-mp.voice_lobby_hint,Sprechfunk: Tippen = Team · lang drücken = alle,Voice: tap = team · long press = everyone,
-mp.voice_mute_seat,Stumm,Mute,
-menu.options.mic_probe,Mikrofonprobe,Microphone test,
-menu.options.mic_start,Starten,Start,
-menu.options.mic_stop,Stoppen,Stop,
-menu.options.mic_hint,Nimmt auf und zeigt den Pegel — gesendet wird dabei nichts.,Records and shows the level — nothing is sent.,
-mp.mic_opens,Sendet,Sending,
-mp.mic_silent,Zu leise zum Senden,Too quiet to send,
-mp.mic_level,Pegel,Level,
-mp.mic_threshold,Schwelle,Threshold,
-mp.mic_no_input,Keine Aufnahme — der Eingang liefert nichts.,No recording — the input delivers nothing.,
-mp.mic_no_permission,Kein Mikrofonsignal — die Freigabe fehlt. Android: App-Berechtigungen > Mikrofon. macOS: Systemeinstellungen > Datenschutz & Sicherheit > Mikrofon.,No microphone signal — the permission is missing. Android: app permissions > Microphone. macOS: System Settings > Privacy & Security > Microphone.,
-mp.mic_no_signal,"Freigabe steht, der Eingang bleibt trotzdem stumm. Erst die App einmal vollständig schließen und neu starten. Hilft das nicht, kann dieses Gerät den Sprechfunk nur empfangen — Mithören geht weiter, Sprechen nicht.","Permission is granted but the input stays silent. First close the app completely and start it again. If that does not help, this device can only receive voice chat — you still hear the others, but they cannot hear you.",
-mp.mic_no_signal_ios,"Kein Mikrofonsignal. Auf dem iPhone/iPad meldet das System eine verweigerte Freigabe nicht, es liefert Stille: Einstellungen > PocketRA > Mikrofon einschalten. Steht sie schon, hilft nur, die App einmal ganz zu schließen und neu zu starten.","No microphone signal. On iPhone/iPad the system does not report a denied permission, it delivers silence: turn on Settings > PocketRA > Microphone. If it is already on, the only thing that helps is closing the app completely and starting it again.",
-toast.mic_no_input,Sprechfunk: keine Aufnahme — der Eingang liefert nichts.,Voice chat: no recording — the input delivers nothing.,
-toast.mic_no_permission,Sprechfunk: kein Mikrofonsignal — bitte die Mikrofonfreigabe erteilen.,Voice chat: no microphone signal — please grant the microphone permission.,
-toast.mic_no_signal,"Sprechfunk: Freigabe steht, der Eingang bleibt stumm. App einmal neu starten; hilft das nicht, kann dieses Gerät nur empfangen.","Voice chat: permission granted but the input stays silent. Restart the app once; if that does not help, this device can only receive.",
-toast.mic_no_signal_ios,"Sprechfunk: kein Mikrofonsignal. Einstellungen > PocketRA > Mikrofon prüfen; steht die Freigabe, App einmal neu starten.","Voice chat: no microphone signal. Check Settings > PocketRA > Microphone; if the permission is on, restart the app once.",
-toast.mic_too_quiet,Mikrofon zu leise — Sprechfunk sendet nicht.,Microphone too quiet — voice chat is not sending.,
-menu.options.radio,Sprechfunk,Voice chat,
-menu.options.voice_chat,Sprechfunk benutzen,Use voice chat,
-menu.options.headset,Headset angeschlossen,Headset connected,
-menu.options.notify,Benachrichtigungen,Notifications,
-menu.options.notify_hint,"Meldet, was im Raum passiert, während die App im Hintergrund ist — und hält den Raum so lange offen.",Reports what happens in the room while the app is in the background — and keeps the room open meanwhile.,
-menu.options.notify_join,Beitritt,Joins,
-menu.options.notify_chat,Chat,Chat,
-menu.options.notify_start,Spielstart,Match start,
-menu.options.notify_perm,Android hat Benachrichtigungen noch nicht erlaubt.,Android has not allowed notifications yet.,
-menu.options.notify_allow,Erlauben,Allow,
-toast.voice_team,Mikrofon an — nur dein Team hört mit,Mic on — only your team hears you,
-toast.voice_all,"Offener Kanal — alle hören mit, auch die Gegner","Open channel — everyone hears you, enemies too",
-toast.voice_off,Mikrofon aus,Mic off,
-toast.voice_off_setting,Sprechfunk ist in den Optionen abgeschaltet.,Voice chat is switched off in the options.,
-toast.voice_no_permission,Ohne Mikrofonfreigabe kein Sprechfunk.,No voice chat without microphone permission.,
-toast.voice_no_power,Sprechfunk braucht Strom — Kraftwerk bauen,Radio needs power — build a power plant,
-toast.voice_power_back,Sprechfunk wieder da,Radio is back,
-pause.players,Spieler,Players,
-pause.players_hint,"Farbe, Team und Verhältnis wie in der Lobby; die Zahl nennt die verbliebenen Einheiten und Gebäude.","Colour, team and relationship as in the lobby; the number is the remaining units and buildings.",
-pause.players_none,Keine Spielerangaben vorhanden.,No player information available.,
-pause.rel_self,ich,you,
-pause.rel_allied,verbündet,allied,
-pause.rel_enemy,feindlich,enemy,
-pause.state_alive,im Spiel (%d),in play (%d),
-pause.state_defeated,besiegt,defeated,
-pause.state_gone,Verbindung weg,disconnected,
-pause.state_stalled,keine Antwort,not responding,
-mp.voice_audible,hörbar,audible,
-toast.paused,Pause,Paused,
-toast.resumed,Weiter,Resumed,
-toast.no_pause_mp,Im Mehrspieler nicht möglich,Not possible in multiplayer,
-keys.title,Tastatur und Maus (PC),Keyboard and mouse (PC),
-keys.rmb,Rechtsklick,Right-click,
-keys.lmb,Linksklick,Left-click,
-keys.lmb2,Doppelklick links,Left double-click,
-keys.shift_lmb,Umschalt + Linksklick,Shift + left-click,
-keys.ctrl_lmb,Strg + Linksklick,Ctrl + left-click,
-keys.lmb_drag,Linksklick ziehen,Left-click and drag,
-keys.lmb_hold,Linke Taste halten,Hold left button,
-keys.attack_move,Angriffsbewegung,Attack move,
-keys.guard,Bewachen,Guard,
-keys.stop,Anhalten,Stop,
-keys.deploy,Entfalten,Deploy,
-keys.scatter,Zerstreuen,Scatter,
-keys.repair,Reparatur-Modus,Repair mode,
-keys.sell,Verkaufs-Modus,Sell mode,
-keys.all_units,Alle Einheiten wählen,Select all units,
-keys.base,Zum Bauhof / zur Basis,Cycle base,
-keys.last_event,Zum letzten Ereignis,To last event,
-keys.to_selection,Zur Auswahl,To selection,
-keys.groups,"Kontrollgruppe wählen, mit Strg zuweisen","Select control group, assign with Ctrl",
-keys.escape,"Modus verlassen, Auswahl aufheben, Pausenmenü","Leave mode, clear selection, pause menu",
-keys.scroll,Karte schieben,Scroll the map,
-keys.scroll_wasd,Karte schieben,Scroll the map,
-keys.zoom_in,Näher heran,Zoom in,
-keys.zoom_out,Weiter weg,Zoom out,
-keys.zoom_reset,Zoom zurücksetzen,Reset zoom,
-keys.fullscreen,Vollbild,Fullscreen,
-keys.build_bar,Bauleiste auf/zu,Toggle build bar,
-keys.tabs,Bauleisten-Reiter,Build bar tabs,
-keys.pause,Pause,Pause,
-keys.music,Musik an/aus,Toggle music,
-keys.left_click,"Ohne Auswahl: eigene Einheit wählen. Mit Auswahl: Befehl, auch auf eigene Einheiten (bewegen, angreifen, einsteigen, abliefern)","Nothing selected: select your own unit. With a selection: order, also onto your own units (move, attack, board, deliver)",
-keys.left_drag,Auswahlrahmen,Selection box,
-keys.left_click_add,"Auswahl erweitern, oder Befehl anhängen","Add to the selection, or queue the order",
-keys.left_click_force,Zwangsfeuer,Force fire,
-keys.double_click,Nach einem Auswahlklick: alle sichtbaren desselben Typs,After a selecting click: all visible units of that type,
-keys.left_hold,Eigene Einheit auswählen (danach ziehen: Auswahlrahmen),Select your own unit (then drag: selection box),
-keys.right_click,"Radialmenü (Zwangsfeuer, Bewachen, Anhalten …); räumt zuerst Offenes weg","Radial menu (force fire, guard, stop, ...); first closes what is open",
-keys.right_click_build,"In der Bauleiste: anhalten, nochmal abbrechen","In the build bar: hold, again to cancel",
-menu.options.commander,KI-Kommandeur: Laya-Dienst,AI commander: Laya service,
-menu.options.commander_url,Adresse,Address,
-menu.options.commander_hint,"Dienst läuft nur am Rechner (tools/laya/start.sh). Ohne Dienst entscheiden die KIs wie bisher nach Regeln. Gilt ab dem nächsten Gefecht, nie im Mehrspieler.","The service runs only on a computer (tools/laya/start.sh). Without it the AIs decide by rules as before. Applies from the next battle, never in multiplayer.",
-commander.panel.title,KI-Kommandeur,AI commander,
-commander.panel.show,Kommandeur anzeigen,Show commander,
-commander.panel.state_ok,verbunden,connected,
-commander.panel.state_wartet,wartet,waiting,
-commander.panel.state_pause,"Dienst fehlt, neuer Versuch alle 30 s","service missing, retry every 30 s",
-commander.panel.counts,%d Antworten · %d Rückfälle,%d answers · %d fallbacks,
-commander.panel.src_laya,Laya,Laya,
-commander.panel.src_rule,Regel,Rule,
-commander.panel.src_none,noch nichts,nothing yet,
-commander.panel.fallbacks,Rückfälle %d,fallbacks %d,
-commander.doctrine.land_push,Landvorstoß,Land push,
-commander.doctrine.air_dominance,Luftherrschaft,Air dominance,
-commander.doctrine.naval_dominance,Seeherrschaft,Naval dominance,
-commander.doctrine.eco_turtle,Wirtschaft und Abwehr,Economy and defence,
-commander.doctrine.amphibious,Landung,Amphibious,
-commander.stance.attack,Angriff,Attack,
-commander.stance.hold,Halten,Hold,
-commander.stance.defend,Verteidigen,Defend,
-commander.stance.retreat,Rückzug,Retreat,
+buildbar.ready,BEREIT,READY,就绪
+buildbar.hold_count,HALT ×%d,HOLD ×%d,保持 ×%d
+buildbar.limit,Limit,Limit,上限
+buildbar.locked,gesperrt,locked,已锁定
+buildbar.production_building,Produktionsgebäude,Production building,生产建筑
+buildbar.limit_reached,%s: Höchstzahl erreicht%s,%s: limit reached%s,%s：已达上限%s
+buildbar.requires,%s benötigt: %s,%s requires: %s,%s 需要：%s
+buildbar.missing_producer,%s: %s fehlt,%s: %s missing,%s：缺少 %s
+buildbar.not_buildable_now,%s ist gerade nicht baubar,%s cannot be built right now,%s 现在无法建造
+buildbar.no_landing_pad,%s: kein freier Landeplatz,%s: no free landing pad,%s：没有空闲停机坪
+buildbar.queue_empty,Nichts in der Warteschlange,Nothing in the queue,队列为空
+buildbar.resume,Fortsetzen,Resume,继续生产
+buildbar.hold,Anhalten,Hold,暂停
+buildbar.ready_hint,Fertig. Antippen platziert das Gebäude; „Abbrechen“ in der Platzierung behält es hier. Die Produktion brichst Du unten ab (Kosten werden erstattet).,Ready. Tap to place it; „Cancel“ during placement keeps it here. Cancel the production below (cost is refunded).,就绪。点击放置；放置时按「取消」会保留在这里。取消下方生产可退款
+buildbar.cancel_one,1 abbrechen,Cancel 1,取消 1 个
+buildbar.cancel_all,Alle abbrechen,Cancel All,全部取消
+buildbar.info.price,Preis: $%d,Price: $%d,价格：$%d
+buildbar.info.time,Bauzeit: %d:%02d,Build time: %d:%02d,建造时间：%d:%02d
+buildbar.info.power_gen,Strom: +%d,Power: +%d,电力：+%d
+buildbar.info.power_use,Strom: −%d,Power: −%d,电力：−%d
+status.credits,Credits,Credits,资金
+status.storage,Lager %d / %d,Storage %d / %d,储量 %d / %d
+status.power,Strom,Power,电力
+status.power_detail,Bedarf %d · Strom %d,Drain %d · Power %d,消耗 %d · 电力 %d
+gesture.one_finger.label,Ein Finger,One finger,单指
+gesture.one_finger.desc,"gehört immer den Einheiten, nie der Kamera","always controls units, never the camera",始终控制单位，不移动镜头
+gesture.tap_own.label,Tippen auf eigene Einheit (ohne Auswahl),Tap own unit (nothing selected),点自己的单位（未选中时）
+gesture.tap_own.desc,auswählen,select,选中
+gesture.tap_friendly.label,Tippen auf eigene Einheit (mit Auswahl),Tap own unit (with selection),点自己的单位（已选中时）
+gesture.tap_friendly.desc,die Auswahl fährt hin; ein Transporter nimmt passende Einheiten auf,the selection moves there; a transport picks up units that fit,选择会移动过去；运输车会装载能装下的单位
+gesture.tap_own_building.label,Tippen auf eigenes Gebäude (mit Auswahl),Tap own building (with selection),点自己的建筑（已选中时）
+gesture.tap_own_building.desc,"daneben fahren; Raffinerie: abliefern, Reparaturhof: reparieren, Landeplatz: landen","move next to it; refinery: deliver, service depot: repair, helipad: land",移动到它旁边；精炼厂：卸载，维修厂：修理，停机坪：降落
+gesture.tap_selected.label,Tippen auf gewählte Einheit,Tap a selected unit,点已选中的单位
+gesture.tap_selected.desc,"ein Transporter entlädt, ein MBF klappt aus, sonst fährt die Auswahl hin","a transport unloads, an MCV deploys, otherwise the selection moves there",运输车卸载、MCV 展开，否则选择会移动过去
+gesture.action_bar.label,Aktionsleiste,Action bar,动作栏
+gesture.action_bar.desc,Eintrag antippen führt ihn aus; ein Tipp daneben schließt sie ohne Befehl,"tap an entry to run it; a tap beside it closes it, no order is given",点条目执行；点旁边空白处关闭，不会下达指令
+gesture.double_tap.label,Doppeltippen,Double-tap,双击
+gesture.double_tap.desc,"nach einem Auswahltipp: alle sichtbaren Einheiten desselben Typs, bei einem Gebäude nur dieses","after a selecting tap: all visible units of the same type, or just that building",在选中点击之后：选中视野内同类型全部单位，或只选该建筑
+gesture.drag_empty.label,Ziehen auf leerem Boden,Drag on empty ground,在空地上拖拽
+gesture.drag_empty.desc,Auswahlrahmen; am Bildschirmrand schwenkt die Karte mit,selection box; panning at the screen edge scrolls the map,框选；在屏幕边缘拖动可平移地图
+gesture.tap_ground.label,Tippen auf Boden,Tap ground,点地面
+gesture.tap_ground.desc,hinbewegen,move there,移动到那里
+gesture.tap_enemy.label,Tippen auf Gegner,Tap enemy,点敌人
+gesture.tap_enemy.desc,angreifen,attack,攻击
+gesture.tap_ore.label,Tippen auf Erz (Harvester),Tap ore (harvester),点矿石（采矿车）
+gesture.tap_ore.desc,dort ernten,harvest there,到那里采矿
+gesture.long_press_selection.label,Langes Drücken auf Boden (mit Auswahl),Long press on ground (with selection),长按地面（已选中时）
+gesture.long_press_selection.desc,"Stelle markieren: Aktionsleiste mit Bewegen, Angriffszug, Zwangsfeuer, Entladen hier, Mine legen, Stopp","mark the spot: action bar with move, attack move, force fire, unload here, lay mine, stop",标记该点：动作栏含移动、攻击移动、强制射击、在此卸载、布雷、停止
+gesture.long_press_own.label,Langes Drücken auf eigene Einheit,Long press on own unit,长按自己的单位
+gesture.long_press_own.desc,"auswählen (mit „Auswahl erweitern“ dazunehmen); auf eine gewählte Einheit: ihre Befehle (Bewachen, Zwangsfeuer, Stopp …) und die Infokarte","select it (adds it while Add is on); on a selected unit: its orders (guard, force fire, stop …) and the info card",选中它（「多选+」开启时追加）；对已选单位：显示指令（守卫、强制射击、停止…）和信息卡
+gesture.long_press_foreign.label,Langes Drücken auf fremdes Objekt,Long press on another object,长按其他对象
+gesture.long_press_foreign.desc,"ohne Auswahl die Infokarte; mit Auswahl Aktionsleiste mit Zwangsangriff, Sprengen, Bewachen, Infokarte","nothing selected: the info card; with a selection: action bar with force attack, demolish, guard, info card",未选中时：信息卡；有选中时：动作栏含强制攻击、爆破、守卫、信息卡
+gesture.two_finger_drag.label,Zwei Finger ziehen,Two-finger drag,双指拖动
+gesture.two_finger_drag.desc,Karte schwenken,pan the map,平移地图
+gesture.three_finger_spread.label,Drei Finger spreizen,Three-finger spread,三指张开
+gesture.three_finger_spread.desc,zoomen,zoom in and out,缩放
+gesture.minimap.label,Minimap,Minimap,小地图
+gesture.minimap.desc,"Tippen springt dorthin, Doppeltippen zur eigenen Basis","tap to jump there, double-tap for your own base",点击跳转，双击跳到自己的基地
+gesture.build_bar.label,Bauleiste,Build bar,建造栏
+gesture.build_bar.desc,"Tippen baut, Wischen scrollt, langes Drücken bricht ab","tap to build, swipe to scroll, long press to cancel",点击建造，滑动翻页，长按取消
+gesture.place_building.label,Gebäude setzen,Place building,放置建筑
+gesture.place_building.desc,"Icon tippen, Stelle tippen, dieselbe Stelle nochmal = bauen","tap the icon, tap the spot, tap the same spot again to build",点图标、点位置，再点同一位置确认建造
+gesture.group_column.label,Gruppenspalte links,"Group column, left",左侧编组栏
+gesture.group_column.desc,"Tippen wählt, Doppeltippen springt hin, langes Drücken weist zu","tap to select, double-tap to jump there, long press to assign",点击选中，双击跳转，长按编组
+gesture.button_over_enemy.label,Knopf über einem Gegner,Button on top of an enemy,敌人上方的按钮
+gesture.button_over_enemy.desc,"erst greift die Auswahl an, danach macht der Knopf sein Eigenes","the selection attacks first, then the button does its own job",选择先攻击，随后按钮执行自己的功能
+gesture.bottom_buttons.label,Knöpfe unten links,"Buttons, bottom left",左下按钮
+gesture.bottom_buttons.desc,"Verkaufen, Reparieren, Auswahl erweitern, alle Einheiten, Erzsammler","Sell, repair, add to selection, all units, harvesters",出售、修理、追加选择、全部单位、采矿车
+test.build_bar_run,Testlauf: Bauleiste,Test run: build bar,试玩：建造栏
+sp.ironcurtain,Eiserner Vorhang,Iron Curtain,铁幕
+sp.chronoshift,Chronosphäre,Chronosphere,超时空传送仪
+sp.nuke,Atomrakete,Nuclear missile,核弹
+sp.gps,GPS-Satellit,GPS satellite,GPS 卫星
+sp.more,Weitere Superwaffen,More support powers,更多支援技能
+toast.sp_fired,%s ausgelöst,%s activated,%s 已启动
+toast.sp_not_ready,%s lädt noch,%s is still charging,%s 仍在充能
+toast.sp_no_power,Zu wenig Strom: %s lädt nicht,Low power: %s is not charging,电力不足：%s 无法充能
+toast.sp_chrono_dest,Zielzelle für die Chronosphäre antippen,Tap the chronoshift destination,选择超时空传送目的地
+toast.sp_failed,Nicht möglich,Not possible,无法执行
+toast.sp_gps_auto,"%s startet von selbst, sobald er geladen ist",%s launches by itself once charged,%s 充能完成后会自动发射
+ui.ready,BEREIT,READY,就绪
+menu.options.game_speed,Geschwindigkeit,Game speed,游戏速度
+speed.slowest,Sehr langsam,Slowest,最慢
+speed.slower,Langsam,Slower,较慢
+speed.normal,Normal,Normal,普通
+speed.fast,Schnell,Fast,快
+speed.faster,Sehr schnell,Faster,较快
+speed.superfast,Super-Schnell,Super fast,极快
+save.slot,Slot %s,Slot %s,存档位 %s
+save.slot_auto,Autosave,Autosave,自动存档
+save.slot_empty,leer,empty,空
+save.none,Noch kein Spielstand,No saved game yet,还没有存档
+save.saved,In Slot %s gespeichert,Saved to slot %s,已保存到存档位 %s
+save.failed,Speichern fehlgeschlagen,Saving failed,保存失败
+save.autosaved,Automatisch gespeichert,Autosaved,已自动保存
+save.mode_skirmish,Gefecht,Skirmish,遭遇战
+save.mode_mission,Mission,Mission,任务
+save.mode_restart,Mission (Neustart),Mission (restart),任务（重新开始）
+save.mission_restart_only,Missionen sichern nur den Startpunkt: Der Stand beginnt die Mission von vorn.,Missions only store the starting point: loading restarts the mission.,任务只保存起点：读取会重新开始该任务。
+lobby.you,Ich,You,你
+lobby.ai,KI %d,AI %d,AI %d
+lobby.team,Team %s,Team %s,队伍 %s
+lobby.team_none,–,–,–
+lobby.spawn,Startpunkt: %s,Start: %s,起点：%s
+lobby.spawn_random,zufällig,random,随机
+lobby.map_hint,Marker antippen = eigener Startpunkt,Tap a marker to pick your start,点击标记选择你的出生点
+lobby.map_hint_ai,Marker antippen = Startpunkt für %s,Tap a marker to set the start for %s,点击标记设置 %s 的出生点
+lobby.spawn_short,Nr. %s,#%s,#%s
+lobby.spawn_ai_tip,Startpunkt dieser KI wählen,Pick this AI's start point,选择该 AI 的出生点
+lobby.spawn_taken,Startpunkt ist schon belegt,That start point is taken,该出生点已被占用
+lobby.slots,Plätze,Slots,位置
+faction.random,Zufällig,Random,随机
+toast.you_play,Du spielst: %s,You play: %s,你使用：%s
+info.armor,Panzerung: %s,Armor: %s,装甲：%s
+info.speed,Tempo: %s Zellen/s,Speed: %s cells/s,速度：%s 格/秒
+info.weapon_range,Waffe: %s · Reichweite %s Zellen,Weapon: %s · Range %s cells,武器：%s · 射程 %s 格
+info.prereq,Voraussetzung: %s,Requires: %s,需要：%s
+info.unarmed,Unbewaffnet,Unarmed,无武器
+armor.none,keine,none,无
+armor.wood,Holz,wood,木质
+armor.light,leicht,light,轻型
+armor.heavy,schwer,heavy,重型
+armor.concrete,Beton,concrete,混凝土
+armor.tree,Baum,tree,树木
+menu.options.content_button,Spielinhalte,Game content,游戏内容
+content.locked_hint,Erst unter Optionen > Spielinhalte das Freeware-Paket herunterladen.,Download the freeware package under Settings > Game content first.,请先在「设置 → 游戏内容」里下载免费素材包。
+content.title,Spielinhalte einrichten,Set up game content,设置游戏内容
+content.freeware_title,Freeware-Paket (Pflicht),Freeware package (required),免费素材包（必需）
+content.freeware_hint,"Enthält Einheiten, Gebäude, Gelände, Karten, Regeln und Soundeffekte, also alles, was ein Gefecht braucht. Ohne dieses Paket bleiben Gefecht, Missionen und Tutorial gesperrt.","Contains units, buildings, terrain, maps, rules and sound effects, everything a battle needs. Without it, skirmish, missions and the tutorial stay locked.",包含单位、建筑、地形、地图、规则和音效，战斗所需的一切。没有它，遭遇战无法开始
+content.cd_title,CD-Inhalte (optional),CD content (optional),光盘内容（可选）
+content.cd_hint,Optional: Missionsfilme und Original-Musik.,Optional: mission movies and the original music.,可选：任务过场动画和原版音乐。
+content.cd_allied,Alliierte CD,Allied CD,盟军光盘
+content.cd_soviet,Sowjet-CD,Soviet CD,苏军光盘
+content.cd_german,Deutsche CD,German CD,德文光盘
+content.pick_file,Datei wählen (ISO/MIX),Choose file (ISO/MIX),选择文件（ISO/MIX）
+content.pick_title,Eigene CD oder eigenes Abbild,Your own CD or image,你自己的光盘或镜像
+content.pick_unsupported,Dateiauswahl wird auf diesem Gerät nicht unterstützt.,File picker is not supported on this device.,此设备不支持文件选择。
+content.lang_hint,Deutsche Sprachausgabe gibt es nur mit der deutschen CD.,German voice acting is only available with the German CD.,德文语音仅在德文光盘中提供。
+content.voice_en,Sprachausgabe: Englisch,Voices: English,语音：英文
+content.voice_de,Sprachausgabe: Deutsch (%d Dateien),Voices: German (%d files),语音：德文（%d 个文件）
+content.voice_missing,Sprachausgabe: Englisch — die deutschen Stimmen sind noch nicht aus der CD ausgelesen.,Voices: English — the German voices have not been read out of the CD yet.,语音：英文——德文语音尚未从光盘中读取。
+content.voice_build,Deutsche Stimmen auslesen,Read German voices,读取德文语音
+content.voice_rebuild,Deutsche Stimmen neu auslesen,Read German voices again,重新读取德文语音
+content.voice_done,Deutsche Sprachausgabe bereit (%d Dateien).,German voices ready (%d files).,德文语音已就绪（%d 个文件）。
+content.voice_partial,"Nur %d von %d deutschen Clips — die Bestätigungen der Fahrzeuge fehlen. Sie stecken in Archiven, die ein älterer Import nicht behalten hat: die deutsche CD einmal löschen und neu einlesen holt sie nach.",Only %d of %d German clips — the vehicle acknowledgements are missing. They sit in archives an older import did not keep: delete the German CD once and read it in again to get them.,%d/%d 个德文语音片段——缺少载具的应答语音。它们在旧版导入不支持的归档中
+content.err_voice,Deutsche Stimmen konnten nicht ausgelesen werden.,Could not read the German voices.,无法读取德文语音。
+content.installed,Installiert (%s),Installed (%s),已安装（%s）
+content.not_installed,Nicht installiert,Not installed,未安装
+content.dev_bundled,In dieser Entwicklungsfassung bereits enthalten.,Already bundled in this development build.,此开发版已内置。
+content.download,Herunterladen (%s MB),Download (%s MB),下载（%s MB）
+content.freeware_get,Paket herunterladen,Download package,下载素材包
+extras.loading,Lade %s … %d %%,Loading %s … %d %%,正在加载 %s … %d %%
+extras.done,Inhalte vollstaendig geladen,Content fully loaded,内容已全部加载
+extras.failed,Nachladen fehlgeschlagen. Beim naechsten Start wird es erneut versucht.,Loading failed. It will be retried on the next start.,加载失败，下次启动时会重试。
+content.cd_download,Herunterladen,Download,下载
+content.delete,Löschen,Delete,删除
+content.cancelled,Abgebrochen.,Cancelled.,已取消。
+content.done,Fertig.,Done.,完成。
+content.err_request,Anfrage fehlgeschlagen (%s),Request failed (%s),请求失败（%s）
+content.err_download,"Download fehlgeschlagen (Ergebnis %s, Code %s)","Download failed (result %s, code %s)",下载失败（结果 %s，代码 %s）
+content.err_checksum,"Prüfsumme falsch (erwartet %s, erhalten %s)","Checksum mismatch (expected %s, got %s)",校验值不匹配（期望 %s，实际 %s）
+content.err_zip,Zip-Archiv beschädigt oder leer.,Zip archive damaged or empty.,压缩包损坏或为空。
+content.err_backend,Inhalte-Erweiterung noch nicht geladen — bitte später erneut versuchen.,Content extension not loaded yet — please try again later.,内容扩展尚未加载，请稍后再试。
+content.err_iso,Abbild konnte nicht gelesen werden.,Could not read image.,无法读取图片。
+content.err_space,"Zu wenig freier Speicher: %s frei, mindestens %s nötig (Abbild rund 650 MB plus Auslesen).","Not enough free storage: %s free, at least %s required (image about 650 MB plus extraction).",存储空间不足：剩 %s，至少需要 %s（镜像约 650 MB，另需解压空间）。
+content.freeware_src_web,"Herkunft: Electronic Arts hat diese Ausgabe 2008 kostenlos freigegeben. Die Seite selbst kann sie nicht laden, weil die Spiegel keine Zugriffe von fremden Seiten erlauben. Der Knopf lädt „ra-quickinstall.zip“ deshalb über Deinen Browser herunter (openra.ppmsite.com). Danach wählst Du die Datei unten aus.","Where it comes from: Electronic Arts released this edition for free in 2008. This page cannot fetch it itself, because the mirrors do not allow requests from other sites. The button therefore downloads “ra-quickinstall.zip” through your browser (openra.ppmsite.com). Then choose the file below.",来源：EA 于 2008 年免费发布了这个版本。本页面无法自行下载，
+content.cd_web_unavailable,"Im Browser nicht verfügbar: die Abbilder lassen sich von hier aus nicht laden, und 650 MB je CD passen nicht in den Speicher, den ein Browser einer Seite gibt. Filme und Original-Musik gibt es deshalb nur in den App-Fassungen.","Not available in the browser: the images cannot be fetched from here, and 650 MB per CD do not fit into the storage a browser grants a page. Movies and the original music are therefore only in the app versions.",浏览器中不可用：这里无法获取镜像，而且每张光盘 650 MB 放不进存储
+content.pick_title_web,Eigene Datei wählen,Choose your own file,选择你自己的文件
+content.pick_file_web,Datei wählen (ZIP/MIX),Choose file (ZIP/MIX),选择文件（ZIP/MIX）
+content.pick_hint_web,"Der Weg im Browser: zeige auf Dein eigenes „ra-quickinstall.zip“ (13,5 MB) oder eine MIX-Datei. Die Datei wird nur gelesen und bleibt liegen, wo sie ist; das Ausgelesene bleibt in diesem Browser und wird nirgendwohin geschickt.",The way in the browser: point at your own “ra-quickinstall.zip” (13.5 MB) or a MIX file. The file is only read and stays where it is; what is read out of it stays in this browser and is sent nowhere.,浏览器中的做法：指定你自己的 ra-quickinstall.zip（13.5 MB）或 MIX 文件。文件只会被读取
+content.pick_waiting,Dateiauswahl geöffnet — bitte eine Datei wählen.,File picker opened — please choose a file.,已打开文件选择器——请选择文件。
+content.phase_copy,Datei wird übernommen,Copying file,正在复制文件
+content.err_no_source,"Hier gibt es keine Adresse, von der sich das Paket laden ließe. Wähle unten Deine eigene Datei aus.",There is no address here the package could be loaded from. Choose your own file below.,这里没有可下载素材包的地址。请在下方选择你自己的文件。
+content.err_web_download,Das Paket ließ sich nicht laden. Im Browser ist das der Regelfall: fremde Server erlauben keinen Zugriff von dieser Seite aus. Lade „ra-quickinstall.zip“ einmal selbst herunter und wähle es unten aus.,The package could not be loaded. In the browser this is the normal case: other servers do not allow access from this page. Download “ra-quickinstall.zip” yourself once and choose it below.,素材包无法加载。浏览器中这是正常现象：其他服务器不允许从这里访问
+content.err_pick,Die gewählte Datei ließ sich nicht lesen.,The chosen file could not be read.,选择的文件无法读取。
+update.checking,Suche nach Aktualisierungen …,Checking for updates …,正在检查更新…
+update.downloading,Aktualisierung wird geladen … %d %%,Downloading update … %d %%,正在下载更新… %d %%
+update.uptodate,Spielinhalt ist aktuell.,Game content is up to date.,游戏内容已是最新。
+update.ready,Aktualisierung geladen — Neustart nötig,Update downloaded — restart required,更新已下载——需要重启
+update.restart_now,Jetzt neu starten,Restart now,立即重启
+update.restart_hint,Beim nächsten Start der App aktiv.,Active the next time you start the app.,下次启动应用时生效。
+update.need_app,Neue App-Version nötig,New app version required,需要新版应用
+update.get_apk,Neue App herunterladen,Download new app,下载新版应用
+update.app_available,App %s verfügbar,App %s available,应用 %s 可用
+update.app_new_title,Neue Version %s verfügbar,Version %s is available,版本 %s 可用
+update.app_new_body,"Es gibt eine neuere App-Version. Der Spielinhalt aktualisiert sich weiterhin von selbst — die neue App bringt Änderungen, die nur mit einer Installation kommen.",A newer version of the app is available. Game content keeps updating on its own — the new app brings changes that only arrive with an install.,有新版本应用可用。游戏内容会自行更新——新版应用带来的是其他改动
+update.app_new_edition,Für Deine Fassung: %s,For your edition: %s,你的版本：%s
+update.edition_full,Vollfassung,Full edition,完整版
+update.edition_dist,Verteilfassung,Distribution edition,分发版
+update.app_new_get,Herunterladen,Download,下载
+update.app_new_later,Später,Later,稍后
+update.err_checksum,Aktualisierung fehlerhaft — wird verworfen.,Update was damaged — discarded.,更新已损坏——已丢弃。
+update.check_on,Aktualisierungen beim Start prüfen: an,Check for updates on start: on,启动时检查更新：开
+update.check_off,Aktualisierungen beim Start prüfen: aus,Check for updates on start: off,启动时检查更新：关
+update.check_now,Jetzt nach Aktualisierungen suchen,Check for updates now,立即检查更新
+update.versions,App %s · Spielinhalt %s,App %s · game content %s,应用 %s · 游戏内容 %s
+update.pack_bundled,aus der App,from the app,来自应用
+update.blocked_title,Diese Fassung wird nicht mehr unterstützt,This version is no longer supported,此版本已不再支持
+update.blocked_default,Diese Fassung des Spiels wurde stillgelegt. Bitte lade die aktuelle App-Version herunter.,This build of the game has been retired. Please download the current app version.,该构建已停用。请下载当前版本的应用。
+update.recheck,Erneut prüfen,Check again,重新检查
+update.edition_ios,iOS-Fassung über TestFlight,iOS build via TestFlight,iOS 版通过 TestFlight
+update.edition_windows,Windows-Fassung,Windows build,Windows 版
+update.edition_macos,macOS-Fassung,macOS build,macOS 版
+update.get_ios,Neue Fassung über TestFlight,Get the new build via TestFlight,通过 TestFlight 获取新版本
+update.blocked_ios,Diese Fassung des Spiels wurde stillgelegt. Auf iPhone und iPad kommt die neue Fassung über TestFlight oder Xcode — im Spiel lässt sie sich nicht laden.,This build of the game has been retired. On iPhone and iPad the new build arrives via TestFlight or Xcode — it cannot be downloaded inside the game.,该构建已停用。在 iPhone 和 iPad 上，新版通过 TestFlight 或 Xcode 推送
+content.why_title,Warum Du etwas herunterladen musst,Why you need to download something,为什么需要下载内容
+content.why,"Diese App enthält nur eigenen Code. Grafiken, Sounds, Filme und Musik von Westwood und Electronic Arts sind urheberrechtlich geschützt und dürfen nicht mitgeliefert werden — die Spieldaten muss jeder selbst beschaffen.","This app contains only its own code. Graphics, sounds, movies and music by Westwood and Electronic Arts are copyrighted and may not be shipped with it — everyone has to obtain the game data themselves.",本应用只包含自己的代码。Westwood 与 EA 的图形、音效、影片和音乐来自
+content.why2,"Alles Geladene bleibt nur auf diesem Gerät. Die App lädt nichts hoch und gibt nichts weiter. Unter „Optionen > Spielinhalte“ siehst Du, was installiert ist, und kannst alles wieder löschen.",Everything downloaded stays on this device only. The app uploads nothing and passes nothing on. Under “Settings > Game content” you can see what is installed and delete it all again.,所有下载内容只保存在本设备。应用不上传、不转发任何东西。在「设置
+content.freeware_src,"Herkunft: Electronic Arts hat diese Ausgabe 2008 kostenlos freigegeben. Geladen wird sie vom Community-Spiegel openra.ppmsite.com — demselben, den OpenRA benutzt.",Where it comes from: Electronic Arts released this edition for free in 2008. It is downloaded from the community mirror openra.ppmsite.com — the same one OpenRA uses.,来源：EA 于 2008 年免费发布了这个版本。它从社区镜像下载
+content.cd_src,"Herkunft: Abbilder der Original-CDs aus dem Internet-Archiv (archive.org). Die App lädt sie nur herunter und gibt nichts weiter. Aus dem Abbild werden nur die nötigen Archivdateien ausgelesen, danach wird es sofort gelöscht. Rund 650 MB je Download — WLAN empfohlen, 1,5 GB frei.","Where they come from: images of the original CDs from the Internet Archive (archive.org). The app only downloads them and passes nothing on. Only the archive files that are needed are read out of the image, then it is deleted right away. About 650 MB per download — Wi-Fi recommended, 1.5 GB free.",来源：原版光盘映像来自 Internet Archive（archive.org）。应用只下载
+content.cd_allied_what,"Missionsfilme der Alliierten, Original-Musik","Allied mission movies, original music",盟军任务影片、原版音乐
+content.cd_soviet_what,"Missionsfilme der Sowjets, Original-Musik","Soviet mission movies, original music",苏军任务影片、原版音乐
+content.cd_german_what,"Deutsche Sprachausgabe und Beschriftungen, Filme, Musik","German voice acting and labels, movies, music",德文语音与文字、影片、音乐
+content.pick_hint,"Liegt die Original-CD oder ein Abbild schon auf dem Gerät, kannst Du sie ohne Download direkt auslesen lassen. Auch dabei wird nur das Nötige entnommen; Deine eigene Datei bleibt unverändert liegen.","If the original CD or an image is already on the device you can have it read directly, without any download. Only what is needed is taken from it; your own file stays where it is, unchanged.",如果设备上已有原版光盘或映像，可以直接读取，无需下载
+content.queue_pos,Auftrag %d von %d,Job %d of %d,第 %d 项，共 %d 项
+content.queued,In Warteschlange,Queued,排队中
+content.continue,Weiter,Continue,继续
+content.space_unknown,Freier Speicher lässt sich auf diesem Gerät nicht prüfen — bitte mindestens %s frei halten.,Free storage cannot be checked on this device — please keep at least %s free.,此设备无法检查剩余存储——请至少保留 %s 空间。
+content.pick_folder_hint,Auf diesem Gerät gibt es keine Dateiauswahl: Lege die ISO-Datei mit der Dateien-App in den Ordner „%s“ der App und tippe dann auf „Ordner prüfen“.,"This device has no file picker: put the ISO file into the app’s “%s” folder using the Files app, then tap “Check folder”.",此设备没有文件选择器：请用文件管理器把 ISO 放进应用的「%s」文件夹，再点「检查
+content.pick_scan,Ordner prüfen,Check folder,检查文件夹
+content.pick_none,Keine ISO- oder MIX-Datei im Ordner „%s“ gefunden.,No ISO or MIX file found in the “%s” folder.,「%s」文件夹里没有找到 ISO 或 MIX 文件。
+content.pick_use,%s auslesen,Read %s,读取 %s
+content.busy_pick,Es läuft schon ein Auftrag — bitte warten oder abbrechen.,A job is already running — please wait or cancel.,已有任务在运行——请等待或取消。
+content.reload,Spielinhalte neu laden,Reload game content,重新加载游戏内容
+content.delete_all,Spielinhalte löschen,Delete game content,删除游戏内容
+content.delete_all_confirm,"Wirklich alle heruntergeladenen Spielinhalte löschen? Gefecht, Missionen und Tutorial sind danach wieder gesperrt, bis das Freeware-Paket erneut geladen wurde.","Really delete all downloaded game content? Skirmish, missions and tutorial will be locked again until the freeware package has been downloaded once more.",确定删除所有已下载的游戏内容？在重新安装免费素材包之前，遭遇战、任务和教学都会被锁住
+content.delete_all_yes,"Ja, löschen","Yes, delete",是，删除
+content.status_langs,Sprachen: %s,Languages: %s,语言：%s
+content.status_total,Belegter Platz: %s,Storage used: %s,已用存储：%s
+content.phase_download,Freeware-Paket laden,Downloading freeware package,正在下载免费素材包
+content.phase_checksum,Prüfsumme prüfen,Verifying checksum,正在校验
+content.phase_unzip,Entpacken,Extracting,正在解压
+content.phase_atlas,Atlas %s bauen,Building atlas %s,正在生成图集 %s
+content.phase_sfx,Sounds wandeln,Converting sounds,正在转换音效
+content.phase_iso,Abbild auslesen,Reading disc image,正在读取光盘映像
+content.speed,%s/s,%s/s,%s/秒
+content.retry,Erneut versuchen,Try again,重试
+content.log_show,Protokoll anzeigen,Show log,显示日志
+content.log_hide,Protokoll verbergen,Hide log,隐藏日志
+content.err_code,"(Ergebnis %d, Code %d)","(result %d, code %d)",（结果 %d，代码 %d）
+content.err_stalled,Verbindung unterbrochen — seit %d Sekunden kamen keine Daten mehr an.,Connection stalled — no data received for %d seconds.,连接停滞——%d 秒未收到数据。
+content.err_net_resolve,Keine Verbindung — ist das Internet an? Die Serveradresse ließ sich nicht auflösen.,No connection — is the internet on? The server address could not be resolved.,没有网络——是否已联网？无法解析服务器地址。
+content.err_net_connect,Keine Verbindung zum Server — Internet an? Berechtigung erteilt?,Cannot reach the server — internet on? Permission granted?,无法连接服务器——是否联网？权限是否已授予？
+content.err_net_conn,Die Verbindung ist während des Downloads abgerissen.,The connection dropped during the download.,下载过程中连接断开。
+content.err_net_tls,Verschlüsselter Verbindungsaufbau fehlgeschlagen (TLS) — Datum und Uhrzeit des Geräts prüfen.,Secure handshake failed (TLS) — check the device date and time.,安全握手失败（TLS）——请检查设备日期和时间。
+content.err_net_noresp,Der Server hat nicht geantwortet.,The server did not respond.,服务器没有响应。
+content.err_net_timeout,Zeitüberschreitung beim Warten auf den Server.,Timed out waiting for the server.,等待服务器超时。
+content.err_net_write,Die Datei ließ sich nicht schreiben — ist der Speicher voll?,Could not write the file — is storage full?,无法写入文件——存储是否已满？
+content.err_net_open,Die Zieldatei ließ sich nicht anlegen.,Could not create the target file.,无法创建目标文件。
+content.err_net_redirect,Zu viele Weiterleitungen — der Spiegel antwortet nicht wie erwartet.,Too many redirects — the mirror is not answering as expected.,重定向次数过多——镜像服务器响应异常。
+content.err_net_other,Netzwerkfehler beim Herunterladen.,Network error while downloading.,下载时发生网络错误。
+content.err_http_404,Die Datei liegt nicht mehr auf dem Server (HTTP 404).,The file is no longer on the server (HTTP 404).,服务器上已无该文件（HTTP 404）。
+content.err_http_403,Der Server hat den Zugriff abgelehnt (HTTP 403).,The server refused access (HTTP 403).,服务器拒绝访问（HTTP 403）。
+content.err_http_5xx,Der Server meldet einen Fehler (HTTP %d) — später noch einmal versuchen.,The server reports an error (HTTP %d) — try again later.,服务器报错（HTTP %d）——请稍后再试。
+content.err_http_other,Unerwartete Antwort des Servers (HTTP %d).,Unexpected response from the server (HTTP %d).,服务器返回异常响应（HTTP %d）。
+log.title,Protokoll,Log,日志
+log.copy,Protokoll kopieren,Copy log,复制日志
+log.refresh,Aktualisieren,Refresh,刷新
+log.copied,In die Zwischenablage kopiert (%d Zeilen).,Copied to the clipboard (%d lines).,已复制到剪贴板（%d 行）。
+log.unavailable,Diese App-Version führt noch kein eigenes Protokoll — bitte die neue App laden.,This app version does not keep its own log yet — please install the new app.,此版本应用还没有日志功能——请安装新版应用。
+menu.options.log_button,Protokoll anzeigen,Show log,显示日志
+music.src_scores,aus scores.mix (Original-CD),from scores.mix (original CD),来自 scores.mix（原版光盘）
+music.src_folder,aus dem Ordner „original/music“,from the “original/music” folder,来自「original/music」文件夹
+music.src_own,eigene Stücke,own tracks,自有曲目
+options.music_source_original,Musik: Original (CD),Music: original (CD),音乐：原版（光盘）
+options.music_source_own,Musik: Eigene Stücke,Music: own tracks,音乐：自有曲目
+options.music_now,Läuft: %s,Now playing: %s,正在播放：%s
+music.own_track,Stück %s,Track %s,曲目 %s
+content.disclaimer_title,Bevor es losgeht,Before you start,开始之前
+content.disclaimer_1,Diese App enthält keine Spieldaten von Westwood oder Electronic Arts. Sie besteht nur aus eigenem Code.,This app contains no game data from Westwood or Electronic Arts. It consists only of its own code.,本应用不包含 Westwood 或 EA 的任何游戏数据，只有自己的代码。
+content.disclaimer_2,Auf Deinen Wunsch lädt sie die Spieldaten von Dritten: das Freeware-Paket vom Community-Spiegel openra.ppmsite.com — Electronic Arts hat diese Ausgabe 2008 kostenlos freigegeben — und CD-Abbilder aus dem Internet-Archiv (archive.org).,At your request it downloads the game data from third parties: the freeware package from the community mirror openra.ppmsite.com — Electronic Arts released this edition free of charge in 2008 — and CD images from the Internet Archive (archive.org).,经你请求，它会从第三方下载游戏数据：免费素材包来自社区镜像
+content.disclaimer_3,"Du bist selbst dafür verantwortlich, dass Du diese Inhalte nutzen darfst — bei den CD-Abbildern zum Beispiel, weil Dir die Original-CDs gehören.","You are responsible for making sure you are allowed to use this content — for the CD images, for example, because you own the original CDs.",你需要自行确认有权使用这些内容——例如光盘映像，因为
+content.disclaimer_4,Die Autoren dieser App stellen die Inhalte nicht bereit und übernehmen keine Haftung dafür.,The authors of this app do not provide the content and accept no liability for it.,本应用的作者不提供这些内容，也不承担任何责任。
+content.disclaimer_5,Heruntergeladene Abbilder werden nach dem Auslesen sofort gelöscht. Alles bleibt auf diesem Gerät; die App lädt nichts hoch.,Downloaded images are deleted immediately after they have been read. Everything stays on this device; the app uploads nothing.,下载的映像读取后会立即删除。所有内容只留在这台设备上；应用
+content.disclaimer_6,Die Rechte an Command & Conquer: Alarmstufe Rot liegen bei Electronic Arts.,The rights to Command & Conquer: Red Alert belong to Electronic Arts.,《命令与征服：红色警戒》的相关权利归 Electronic Arts 所有。
+content.disclaimer_accept,Ich habe verstanden und stimme zu,I understand and agree,我已理解并同意
+content.disclaimer_close,Schließen,Close,关闭
+content.disclaimer_short,"Kurz: Die App enthält keine Inhalte von Westwood oder Electronic Arts. Die Spieldaten lädt sie auf Deinen Wunsch von Dritten (openra.ppmsite.com, archive.org). Du musst selbst dafür sorgen, dass Du sie nutzen darfst; die Autoren haften nicht dafür. Rechte an Alarmstufe Rot: Electronic Arts.","In short: the app contains no content from Westwood or Electronic Arts. It downloads the game data from third parties at your request (openra.ppmsite.com, archive.org). You must make sure yourself that you are allowed to use it; the authors accept no liability. Rights to Red Alert: Electronic Arts.",简而言之：本应用不含 Westwood 或 EA 的任何内容，游戏数据从第三方下载
+content.disclaimer_read,Hinweis noch einmal lesen,Read the notice again,再次阅读声明
+menu.main.multiplayer,Mehrspieler,Multiplayer,多人对战
+mp.your_name,Spielername,Player name,玩家名称
+mp.intro,"Spielt zu zweit bis zu sechst über den Vermittler. Einer legt einen Raum an und nennt den Code, die anderen treten damit bei.","Play with up to six players through the relay. One player creates a room and shares the code, the others join with it.",通过中继最多六人对战。一名玩家创建房间并分享房间号，其他人加入
+mp.create,Raum erstellen,Create room,创建房间
+mp.join,Beitreten,Join,加入
+mp.create_room,Raum anlegen,Create,创建
+mp.join_room,Raum betreten,Join room,加入房间
+mp.server,Server: %s,Server: %s,服务器：%s
+mp.enter_code,Spielcode eingeben,Enter game code,输入房间号
+mp.code_hint,"Sechs Zeichen, die der Gastgeber vorliest.",Six characters read out by the host.,由房主念出的六个字符。
+mp.code_incomplete,Der Code ist noch nicht vollständig.,The code is not complete yet.,房间号还不完整。
+mp.connecting,Verbinde …,Connecting …,正在连接…
+mp.error,Fehler: %s,Error: %s,错误：%s
+mp.disconnected,Verbindung getrennt.,Connection closed.,连接已关闭。
+mp.map,Karte: %s,Map: %s,地图：%s
+mp.seats_info,"Karte bietet %d Plätze, nutzbar sind %d","Map offers %d slots, %d are usable",地图共 %d 个位置，可用 %d 个
+mp.seats_plain,%d Plätze,%d slots,%d 个位置
+mp.leave,Raum verlassen,Leave room,离开房间
+mp.ready,Bereit,Ready,准备
+mp.not_ready,Nicht bereit,Not ready,未准备
+mp.start,Starten,Start,开始
+mp.add_bot,KI hinzufügen,Add AI,添加 AI
+mp.bot,KI,AI,AI
+mp.waiting,Warte auf %s … (%.0f s),Waiting for %s … (%.0f s),正在等待 %s …（%.0f 秒）
+mp.lost,Verbindung verloren,Connection lost,连接丢失
+mp.desync,Die Spielstände laufen auseinander (Rahmen %d) — Partie beendet,Games are out of sync (frame %d) — match ended,游戏不同步（帧 %d）——对局结束
+mp.desync_title,Spielstände laufen auseinander,Out of sync,不同步
+mp.ping,Ping %d ms,Ping %d ms,延迟 %d 毫秒
+mp.ping_none,Ping —,Ping —,延迟 —
+mp.lag,Rückstand %d,Lag %d,卡顿 %d
+mp.chat_log,Chatverlauf,Chat log,聊天记录
+mp.result_win,Sieg,Victory,胜利
+mp.result_loss,Niederlage,Defeat,失败
+mp.result_open,im Spiel,in play,进行中
+mp.err.full,Der Raum ist voll.,The room is full.,房间已满。
+mp.err.nocode,Diesen Spielcode gibt es nicht.,No room with that code.,没有该房间号。
+mp.err.mismatch,Die Spielstände passen nicht zusammen — bitte aktualisieren.,Versions do not match — please update.,版本不一致——请更新。
+mp.err.badstate,Der Vermittler hat die Verbindung beendet.,The relay ended the connection.,中继已断开连接。
+mp.err.ratelimit,Zu viele Nachrichten — kurz warten.,Too many messages — wait a moment.,消息过于频繁——请稍候。
+mp.err.notallowed,Das ist hier nicht erlaubt.,Not allowed here.,此处不允许。
+mp.err.nothost,Nur der Gastgeber darf das.,Only the host may do that.,只有房主可以这样做。
+mp.pick_map,Karte,Map,地图
+mp.preview,Kartenvorschau,Map preview,地图预览
+mp.settings,Einstellungen,Settings,设置
+mp.seats_room,Raum mit %d Plätzen,Room for %d players,可容纳 %d 名玩家
+mp.map_zoom,Tipp auf die Karte zeigt sie bildschirmfüllend.,Tap the map to see it full screen.,点击地图可全屏查看。
+mp.map_big,Karte groß,Enlarge map,放大地图
+mp.map_hint_lobby,Den Startpunkt wählt jeder in der Lobby.,Everyone picks their start point in the lobby.,每位玩家在大厅里选择出生点。
+mp.change_map,Karte wechseln,Change map,更换地图
+mp.visibility,Sichtbarkeit: %s,Visibility: %s,可见性：%s
+mp.public,Öffentlich,Public,公开
+mp.private,Privat,Private,私密
+mp.public_hint,Der Raum steht unter Beitreten in der Liste — jeder kann ihn per Tipp betreten.,The room is listed under Join — anyone can tap it to enter.,房间会出现在「加入」列表里，任何人都能点击进入。
+mp.private_hint,"Der Raum steht in keiner Liste; nur wer den Spielcode kennt, kommt hinein.",The room is not listed; only players who know the game code can enter.,房间不公开，只有知道房间号的玩家可以进入。
+mp.visibility_public,Öffentlicher Raum,Public room,公开房间
+mp.visibility_private,Privater Raum,Private room,私密房间
+mp.public_rooms,Öffentliche Räume,Public rooms,公开房间
+mp.public_rooms_hint,Tipp auf eine Zeile tritt bei.,Tap a row to join.,点击一行即可加入。
+mp.no_public_rooms,Gerade keine öffentlichen Räume,No public rooms right now,暂无公开房间
+mp.room_seats,%d/%d Plätze,%d/%d slots,%d/%d 个位置
+mp.room_lobby,Lobby,Lobby,大厅
+mp.room_running,läuft,in progress,进行中
+mp.reconnecting,Verbinde neu …,Reconnecting …,正在重连…
+mp.absent,weg,away,离开
+mp.notify_join,%s ist dem Raum beigetreten,%s joined the room,%s 加入了房间
+mp.notify_start,Die Partie beginnt,The match is starting,对局即将开始
+mp.notify_room,Raum %s — verbunden,Room %s — connected,房间 %s——已连接
+chat.placeholder,Nachricht …,Message …,消息…
+chat.send,Senden,Send,发送
+chat.scope_all,An alle,To all,对所有人
+chat.scope_team,An Team,To team,对队伍
+chat.team,Team,Team,队伍
+chat.quick.attack,Angriff!,Attack!,进攻！
+chat.quick.help,Hilfe!,Help!,支援！
+chat.quick.yes,Ja,Yes,是
+chat.quick.no,Nein,No,否
+chat.quick.wait,Warte,Wait,等等
+chat.quick.gg,Gut gespielt,Good game,打得漂亮
+cmd.chat.label,Chat,Chat,聊天
+cmd.chat.tip,Nachricht an alle oder an das Team,Message to all or to your team,向所有人或队伍发消息
+help.btn.chat,"Öffnet die Chatzeile. Kurzrufe darüber gehen mit einem Tipp raus; der Umschalter links wählt zwischen allen Mitspielern und dem eigenen Team. Solange die Zeile offen ist, bewegt ein Tipp die Karte nicht.","Opens the chat line. The quick calls above send with one tap; the switch on the left chooses between everyone and your own team. While the line is open, tapping does not move the map.",打开聊天栏。上方快捷键单击即发；左侧开关切换「所有人」或「队伍」
+cmd.mic.label,Sprechfunk,Voice,语音
+cmd.mic.tip,Tipp: Mikrofon an das Team — lang drücken: offener Kanal an alle,Tap: mic to your team — hold: open channel to everyone,单击：对自己队伍说话——长按：向所有人开麦
+help.btn.mic,"Sprechfunk im Mehrspieler. Ein Tipp schaltet das Mikrofon an dein Team (grün), ein langer Druck öffnet den offenen Kanal an alle Mitspieler — auch an die Gegner (orange). Ein weiterer Tipp bzw. langer Druck schaltet wieder aus. Gesendet wird nur, solange du wirklich redest. Lautstärke und Abschalten stehen in den Optionen; einzelne Mitspieler lassen sich in der Spielerliste stumm schalten.","Voice chat in multiplayer. A tap opens the mic to your team (green), a long press opens the channel to everyone in the room — enemies included (orange). Tapping or long-pressing again turns it off. Audio is only sent while you actually speak. Volume and the on/off switch are in the options; individual players can be muted in the player list.",多人对战语音。单击开麦给本队（绿色），长按则向房间内所有人开麦
+mp.voice_team,Team,Team,队伍
+mp.voice_all,An alle,To all,所有人
+mp.voice_all_mark, (an alle), (to all),（所有人）
+mp.voice_speaking,spricht:,speaking:,正在说话：
+mp.voice_mute_title,Sprechfunk: Mitspieler stumm schalten,Voice: mute players,语音：屏蔽玩家
+mp.voice_muted_mark,stumm,muted,已屏蔽
+mp.voice_intro_title,Sprechfunk,Voice chat,语音聊天
+mp.voice_intro_tap,[b]Tippen[/b] auf das Mikrofon: Sprechfunk an das eigene Team — das Symbol wird grün.,[b]Tap[/b] the microphone: voice chat to your own team — the icon turns green.,[b]单击[/b]麦克风：与本队语音——图标变绿。
+mp.voice_intro_hold,"[b]Lang drücken[/b]: offener Kanal an alle im Raum, auch an die Gegner — das Symbol wird orange.","[b]Long press[/b]: open channel to everyone in the room, enemies included — the icon turns orange.",[b]长按[/b]：向房间内所有人开麦，包括敌人——图标变橙。
+mp.voice_intro_more,"Nochmal tippen bzw. lang drücken schaltet wieder aus. Gesendet wird nur, solange du wirklich redest. Lautstärke und Aus-Schalter stehen in den Optionen.",Tap or long-press again to switch it off. Audio is only sent while you actually speak. Volume and the off switch are in the options.,再次单击或长按照旧关闭。只有你真的说话时才会发送音频。音量与关闭开关
+mp.voice_intro_again,Sprechfunk erklären,Explain voice chat,说明语音聊天
+mp.voice_lobby_hint,Sprechfunk: Tippen = Team · lang drücken = alle,Voice: tap = team · long press = everyone,语音：单击=本队 · 长按=所有人
+mp.voice_mute_seat,Stumm,Mute,屏蔽
+menu.options.mic_probe,Mikrofonprobe,Microphone test,麦克风测试
+menu.options.mic_start,Starten,Start,开始
+menu.options.mic_stop,Stoppen,Stop,停止
+menu.options.mic_hint,Nimmt auf und zeigt den Pegel — gesendet wird dabei nichts.,Records and shows the level — nothing is sent.,只录制并显示电平，不会发送任何内容。
+mp.mic_opens,Sendet,Sending,正在发送
+mp.mic_silent,Zu leise zum Senden,Too quiet to send,声音太小，无法发送
+mp.mic_level,Pegel,Level,电平
+mp.mic_threshold,Schwelle,Threshold,阈值
+mp.mic_no_input,Keine Aufnahme — der Eingang liefert nichts.,No recording — the input delivers nothing.,没有录音——输入设备没有输出。
+mp.mic_no_permission,Kein Mikrofonsignal — die Freigabe fehlt. Android: App-Berechtigungen > Mikrofon. macOS: Systemeinstellungen > Datenschutz & Sicherheit > Mikrofon.,No microphone signal — the permission is missing. Android: app permissions > Microphone. macOS: System Settings > Privacy & Security > Microphone.,没有麦克风信号——缺少权限。Android：应用权限 > 麦克风。macOS：系统设置
+mp.mic_no_signal,"Freigabe steht, der Eingang bleibt trotzdem stumm. Erst die App einmal vollständig schließen und neu starten. Hilft das nicht, kann dieses Gerät den Sprechfunk nur empfangen — Mithören geht weiter, Sprechen nicht.","Permission is granted but the input stays silent. First close the app completely and start it again. If that does not help, this device can only receive voice chat — you still hear the others, but they cannot hear you.",权限已授予但输入仍然静音。请先完全关闭应用再重新启动。如果仍然
+mp.mic_no_signal_ios,"Kein Mikrofonsignal. Auf dem iPhone/iPad meldet das System eine verweigerte Freigabe nicht, es liefert Stille: Einstellungen > PocketRA > Mikrofon einschalten. Steht sie schon, hilft nur, die App einmal ganz zu schließen und neu zu starten.","No microphone signal. On iPhone/iPad the system does not report a denied permission, it delivers silence: turn on Settings > PocketRA > Microphone. If it is already on, the only thing that helps is closing the app completely and starting it again.",没有麦克风信号。在 iPhone/iPad 上系统不会报告权限被拒，而是给出静音：
+toast.mic_no_input,Sprechfunk: keine Aufnahme — der Eingang liefert nichts.,Voice chat: no recording — the input delivers nothing.,语音聊天：没有录音——输入设备没有输出。
+toast.mic_no_permission,Sprechfunk: kein Mikrofonsignal — bitte die Mikrofonfreigabe erteilen.,Voice chat: no microphone signal — please grant the microphone permission.,语音聊天：没有麦克风信号——请授予麦克风权限。
+toast.mic_no_signal,"Sprechfunk: Freigabe steht, der Eingang bleibt stumm. App einmal neu starten; hilft das nicht, kann dieses Gerät nur empfangen.","Voice chat: permission granted but the input stays silent. Restart the app once; if that does not help, this device can only receive.",语音聊天：权限已授予但输入静音。请重启应用一次；如果仍然不行
+toast.mic_no_signal_ios,"Sprechfunk: kein Mikrofonsignal. Einstellungen > PocketRA > Mikrofon prüfen; steht die Freigabe, App einmal neu starten.","Voice chat: no microphone signal. Check Settings > PocketRA > Microphone; if the permission is on, restart the app once.",语音聊天：没有麦克风信号。请检查 设置 > PocketRA > 麦克风；权限已开则重启
+toast.mic_too_quiet,Mikrofon zu leise — Sprechfunk sendet nicht.,Microphone too quiet — voice chat is not sending.,麦克风声音过小——语音聊天未在发送。
+menu.options.radio,Sprechfunk,Voice chat,语音聊天
+menu.options.voice_chat,Sprechfunk benutzen,Use voice chat,使用语音聊天
+menu.options.headset,Headset angeschlossen,Headset connected,已连接耳机
+menu.options.notify,Benachrichtigungen,Notifications,通知
+menu.options.notify_hint,"Meldet, was im Raum passiert, während die App im Hintergrund ist — und hält den Raum so lange offen.",Reports what happens in the room while the app is in the background — and keeps the room open meanwhile.,应用在后台时上报房间内发生的事，并在此期间保持房间连接。
+menu.options.notify_join,Beitritt,Joins,加入
+menu.options.notify_chat,Chat,Chat,聊天
+menu.options.notify_start,Spielstart,Match start,对局开始
+menu.options.notify_perm,Android hat Benachrichtigungen noch nicht erlaubt.,Android has not allowed notifications yet.,Android 尚未允许通知。
+menu.options.notify_allow,Erlauben,Allow,允许
+toast.voice_team,Mikrofon an — nur dein Team hört mit,Mic on — only your team hears you,麦克风开——只有本队能听到你
+toast.voice_all,"Offener Kanal — alle hören mit, auch die Gegner","Open channel — everyone hears you, enemies too",公开频道——所有人（包括敌人）都能听到你
+toast.voice_off,Mikrofon aus,Mic off,麦克风关
+toast.voice_off_setting,Sprechfunk ist in den Optionen abgeschaltet.,Voice chat is switched off in the options.,语音聊天已在选项里关闭。
+toast.voice_no_permission,Ohne Mikrofonfreigabe kein Sprechfunk.,No voice chat without microphone permission.,没有麦克风权限就无法使用语音聊天。
+toast.voice_no_power,Sprechfunk braucht Strom — Kraftwerk bauen,Radio needs power — build a power plant,电台需要电力——请建造发电厂
+toast.voice_power_back,Sprechfunk wieder da,Radio is back,电台已恢复
+pause.players,Spieler,Players,玩家
+pause.players_hint,"Farbe, Team und Verhältnis wie in der Lobby; die Zahl nennt die verbliebenen Einheiten und Gebäude.","Colour, team and relationship as in the lobby; the number is the remaining units and buildings.",颜色、队伍和敌我关系与大厅一致；数字是剩余的单位和建筑。
+pause.players_none,Keine Spielerangaben vorhanden.,No player information available.,没有可用的玩家信息。
+pause.rel_self,ich,you,你
+pause.rel_allied,verbündet,allied,盟友
+pause.rel_enemy,feindlich,enemy,敌人
+pause.state_alive,im Spiel (%d),in play (%d),游戏中（%d）
+pause.state_defeated,besiegt,defeated,已击败
+pause.state_gone,Verbindung weg,disconnected,已断开
+pause.state_stalled,keine Antwort,not responding,无响应
+mp.voice_audible,hörbar,audible,可听
+toast.paused,Pause,Paused,已暂停
+toast.resumed,Weiter,Resumed,已继续
+toast.no_pause_mp,Im Mehrspieler nicht möglich,Not possible in multiplayer,多人对战中不可用
+keys.title,Tastatur und Maus (PC),Keyboard and mouse (PC),键盘鼠标（PC）
+keys.rmb,Rechtsklick,Right-click,右键
+keys.lmb,Linksklick,Left-click,左键
+keys.lmb2,Doppelklick links,Left double-click,左键双击
+keys.shift_lmb,Umschalt + Linksklick,Shift + left-click,Shift + 左键
+keys.ctrl_lmb,Strg + Linksklick,Ctrl + left-click,Ctrl + 左键
+keys.lmb_drag,Linksklick ziehen,Left-click and drag,左键拖拽
+keys.lmb_hold,Linke Taste halten,Hold left button,按住左键
+keys.attack_move,Angriffsbewegung,Attack move,攻击移动
+keys.guard,Bewachen,Guard,守卫
+keys.stop,Anhalten,Stop,停止
+keys.deploy,Entfalten,Deploy,部署
+keys.scatter,Zerstreuen,Scatter,散开
+keys.repair,Reparatur-Modus,Repair mode,修理模式
+keys.sell,Verkaufs-Modus,Sell mode,出售模式
+keys.all_units,Alle Einheiten wählen,Select all units,选中全部单位
+keys.base,Zum Bauhof / zur Basis,Cycle base,切换基地
+keys.last_event,Zum letzten Ereignis,To last event,跳到最近事件
+keys.to_selection,Zur Auswahl,To selection,跳到当前选择
+keys.groups,"Kontrollgruppe wählen, mit Strg zuweisen","Select control group, assign with Ctrl",选择编组，Ctrl 编组
+keys.escape,"Modus verlassen, Auswahl aufheben, Pausenmenü","Leave mode, clear selection, pause menu",退出模式、清除选择、暂停菜单
+keys.scroll,Karte schieben,Scroll the map,滚动地图
+keys.scroll_wasd,Karte schieben,Scroll the map,滚动地图
+keys.zoom_in,Näher heran,Zoom in,放大
+keys.zoom_out,Weiter weg,Zoom out,缩小
+keys.zoom_reset,Zoom zurücksetzen,Reset zoom,重置缩放
+keys.fullscreen,Vollbild,Fullscreen,全屏
+keys.build_bar,Bauleiste auf/zu,Toggle build bar,显示/隐藏建造栏
+keys.tabs,Bauleisten-Reiter,Build bar tabs,建造栏分页
+keys.pause,Pause,Pause,暂停
+keys.music,Musik an/aus,Toggle music,开关音乐
+keys.left_click,"Ohne Auswahl: eigene Einheit wählen. Mit Auswahl: Befehl, auch auf eigene Einheiten (bewegen, angreifen, einsteigen, abliefern)","Nothing selected: select your own unit. With a selection: order, also onto your own units (move, attack, board, deliver)",未选中时：选自己的单位。有选中时：下达指令，也可作用到自己单位上（移动、攻击、登车
+keys.left_drag,Auswahlrahmen,Selection box,框选
+keys.left_click_add,"Auswahl erweitern, oder Befehl anhängen","Add to the selection, or queue the order",追加选择，或将指令排队
+keys.left_click_force,Zwangsfeuer,Force fire,强制射击
+keys.double_click,Nach einem Auswahlklick: alle sichtbaren desselben Typs,After a selecting click: all visible units of that type,在选中点击之后：选中视野内该类型全部单位
+keys.left_hold,Eigene Einheit auswählen (danach ziehen: Auswahlrahmen),Select your own unit (then drag: selection box),选中自己的单位（随后拖拽：框选）
+keys.right_click,"Radialmenü (Zwangsfeuer, Bewachen, Anhalten …); räumt zuerst Offenes weg","Radial menu (force fire, guard, stop, ...); first closes what is open",环形菜单（强制射击、守卫、停止…）；先关闭已打开的界面
+keys.right_click_build,"In der Bauleiste: anhalten, nochmal abbrechen","In the build bar: hold, again to cancel",建造栏内：按住，再按一次取消
+menu.options.commander,KI-Kommandeur: Laya-Dienst,AI commander: Laya service,AI 指挥：Laya 服务
+menu.options.commander_url,Adresse,Address,地址
+menu.options.commander_hint,"Dienst läuft nur am Rechner (tools/laya/start.sh). Ohne Dienst entscheiden die KIs wie bisher nach Regeln. Gilt ab dem nächsten Gefecht, nie im Mehrspieler.","The service runs only on a computer (tools/laya/start.sh). Without it the AIs decide by rules as before. Applies from the next battle, never in multiplayer.",该服务只在电脑上运行（tools/laya/start.sh）。没有它时 AI 仍按规则决策。应用
+commander.panel.title,KI-Kommandeur,AI commander,AI 指挥
+commander.panel.show,Kommandeur anzeigen,Show commander,显示指挥
+commander.panel.state_ok,verbunden,connected,已连接
+commander.panel.state_wartet,wartet,waiting,等待中
+commander.panel.state_pause,"Dienst fehlt, neuer Versuch alle 30 s","service missing, retry every 30 s",服务未启动，每 30 秒重试
+commander.panel.counts,%d Antworten · %d Rückfälle,%d answers · %d fallbacks,%d 次回答 · %d 次回退
+commander.panel.src_laya,Laya,Laya,Laya
+commander.panel.src_rule,Regel,Rule,规则
+commander.panel.src_none,noch nichts,nothing yet,暂无
+commander.panel.fallbacks,Rückfälle %d,fallbacks %d,回退 %d
+commander.doctrine.land_push,Landvorstoß,Land push,地面推进
+commander.doctrine.air_dominance,Luftherrschaft,Air dominance,制空权
+commander.doctrine.naval_dominance,Seeherrschaft,Naval dominance,制海权
+commander.doctrine.eco_turtle,Wirtschaft und Abwehr,Economy and defence,经济与防御
+commander.doctrine.amphibious,Landung,Amphibious,两栖突击
+commander.stance.attack,Angriff,Attack,进攻
+commander.stance.hold,Halten,Hold,坚守
+commander.stance.defend,Verteidigen,Defend,防守
+commander.stance.retreat,Rückzug,Retreat,撤退
