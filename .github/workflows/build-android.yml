@@ -75,11 +75,30 @@ jobs:
           ls game/android/build | head -8
           echo "版本号: $(cat game/android/.build_version)"
 
-      - name: 导出 APK
+      - name: 生成签名密钥并配置发布版
+        run: |
+          set -e
+          keytool -genkeypair -keystore game/release.keystore -alias dsh -keyalg RSA -keysize 2048 \
+            -validity 10000 -storepass dshpass -keypass dshpass -dname "CN=DSH" -noprompt
+          python3 - <<'EOF'
+import re
+p = 'game/export_presets.cfg'
+s = open(p).read()
+ents = [('keystore/release', 'res://release.keystore'), ('keystore/release_user', 'dsh'), ('keystore/release_password', 'dshpass')]
+for k, v in ents:
+    if re.search(rf'^{k}=', s, re.M):
+        s = re.sub(rf'^{k}=.*$', f'{k}="{v}"', s, flags=re.M)
+    else:
+        s = s.replace('gradle_build/export_format=0', 'gradle_build/export_format=0\n' + f'{k}="{v}"', 1)
+open(p, 'w').write(s)
+EOF
+          ls -l game/release.keystore
+
+      - name: 导出 APK（发布版）
         timeout-minutes: 40
         run: |
           mkdir -p out
-          set -o pipefail; timeout 2000 godot --headless --path game --export-debug "Android" "$PWD/out/PocketRA-debug.apk" 2>&1 | tail -40
+          set -o pipefail; timeout 2000 godot --headless --path game --export-release "Android" "$PWD/out/PocketRA-release.apk" 2>&1 | tail -40
           ls -lh out
 
       - uses: actions/upload-artifact@v4
