@@ -26,7 +26,7 @@ jobs:
           SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
           [ -x "$SDKM" ] || SDKM="$ANDROID_HOME/tools/bin/sdkmanager"
           yes | "$SDKM" --licenses > /dev/null 2>&1 || true
-          "$SDKM" --install "platforms;android-35" "build-tools;35.0.0" "ndk;27.2.12479018" > /dev/null 2>&1 || true
+          "$SDKM" --install "platforms;android-35" "build-tools;35.0.0" "ndk;28.1.13356709" > /dev/null 2>&1 || true
           ls "$ANDROID_HOME/ndk"
 
       - name: 安装 Godot 与导出模板
@@ -48,7 +48,7 @@ jobs:
           python3 -m pip install --quiet scons
           cd gdext
           scons platform=android arch=arm64 target=template_release -j4 \
-            ANDROID_HOME="$ANDROID_HOME" ANDROID_NDK_ROOT="$ANDROID_HOME/ndk/27.2.12479018" 2>&1 | tail -20
+            ANDROID_HOME="$ANDROID_HOME" ANDROID_NDK_ROOT="$ANDROID_HOME/ndk/28.1.13356709" 2>&1 | tail -20
           ls -lh ../game/bin || true
 
       - name: 编译 Linux 版扩展（供导入/导出时加载）
@@ -58,24 +58,25 @@ jobs:
           scons platform=linux arch=x86_64 target=template_debug -j4 2>&1 | tail -10
           ls -lh ../game/bin/*.so || true
 
-      - name: 安装 Android 构建模板（手动解压）
-        run: |
-          set -e
-          TPL=~/.local/share/godot/export_templates/4.7.2.stable
-          mkdir -p game/android/build
-          unzip -q "$TPL/android_source.zip" -d game/android/build
-          ls game/android/build | head -5
 
       - name: 导入工程（首次导入较慢）
         timeout-minutes: 45
         run: |
-          timeout 2400 godot --headless --path game --import 2>&1 | tail -20 || echo "导入超时或失败，继续尝试导出"
+          timeout 2400 godot --headless --path game --import 2>&1 | tail -20 || echo "导入失败，继续"
+
+      - name: 安装 Android 构建模板（用 Godot 官方命令写版本信息）
+        timeout-minutes: 15
+        run: |
+          set -o pipefail
+          timeout 600 godot --headless --path game --install-android-build-template 2>&1 | tail -15
+          ls game/android/build | head -5
+          cat game/android/build/.build_version 2>/dev/null || true
 
       - name: 导出 APK
         timeout-minutes: 40
         run: |
           mkdir -p out
-          timeout 2000 godot --headless --path game --export-debug "Android" "$PWD/out/PocketRA-debug.apk" 2>&1 | tail -40
+          set -o pipefail; timeout 2000 godot --headless --path game --export-debug "Android" "$PWD/out/PocketRA-debug.apk" 2>&1 | tail -40
           ls -lh out
 
       - uses: actions/upload-artifact@v4
