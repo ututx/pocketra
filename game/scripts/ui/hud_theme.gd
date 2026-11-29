@@ -3,12 +3,12 @@
 class_name HudTheme
 extends RefCounted
 
-const PANEL_BG := Color(0.07, 0.07, 0.06, 0.86)
-const PANEL_BG_SOLID := Color(0.10, 0.10, 0.09, 0.96)
-const BORDER := Color(0.82, 0.66, 0.30)
-const BORDER_DIM := Color(0.55, 0.46, 0.25)
-const GOLD := Color(1.0, 0.82, 0.25)
-const TEXT := Color(0.92, 0.90, 0.84)
+const PANEL_BG := Color(0.10, 0.095, 0.07, 0.90)
+const PANEL_BG_SOLID := Color(0.13, 0.12, 0.09, 0.97)
+const BORDER := Color(0.86, 0.71, 0.36)
+const BORDER_DIM := Color(0.58, 0.49, 0.27)
+const GOLD := Color(1.0, 0.84, 0.30)
+const TEXT := Color(0.95, 0.92, 0.84)
 const TEXT_DIM := Color(0.62, 0.60, 0.55)
 const OLIVE := Color(0.55, 0.53, 0.28)
 const OLIVE_DARK := Color(0.36, 0.35, 0.17)
@@ -58,12 +58,16 @@ static func log_summary() -> void:
 		print("T:   %4d × „%s\"" % [it[0], it[1]])
 
 
-static func panel(bg: Color = PANEL_BG, border: Color = BORDER, radius_dp: float = 6.0, border_dp: float = 1.5) -> StyleBoxFlat:
+static func panel(bg: Color = PANEL_BG, border: Color = BORDER, radius_dp: float = 4.0, border_dp: float = 2.0) -> StyleBoxFlat:
 	var sb := StyleBoxFlat.new()
 	sb.bg_color = bg
 	sb.border_color = border
 	sb.set_border_width_all(int(maxf(1.0, Dp.px(border_dp))))
 	sb.set_corner_radius_all(int(Dp.px(radius_dp)))
+	# 红警式金属板：顶部提亮的内嵌高光 + 轻微投影
+	sb.shadow_size = int(maxf(2.0, Dp.px(4)))
+	sb.shadow_color = Color(0.0, 0.0, 0.0, 0.45)
+	sb.shadow_offset = Vector2(0, Dp.px(2))
 	sb.anti_aliasing = true
 	return sb
 
@@ -74,8 +78,8 @@ static func draw_panel(ci: CanvasItem, rect: Rect2, bg: Color = PANEL_BG, border
 
 static func style_button(b: Button, font_dp: float = 16.0) -> void:
 	b.add_theme_stylebox_override("normal", panel(PANEL_BG, BORDER_DIM))
-	b.add_theme_stylebox_override("hover", panel(Color(0.14, 0.13, 0.10, 0.92), BORDER))
-	b.add_theme_stylebox_override("pressed", panel(Color(0.30, 0.25, 0.10, 0.95), GOLD))
+	b.add_theme_stylebox_override("hover", panel(Color(0.18, 0.15, 0.10, 0.94), GOLD))
+	b.add_theme_stylebox_override("pressed", panel(Color(0.34, 0.27, 0.11, 0.96), GOLD))
 	b.add_theme_stylebox_override("focus", panel(PANEL_BG, BORDER_DIM))
 
 
