@@ -54,7 +54,7 @@ boot_splash/use_filter=true
 
 [internationalization]
 
-locale/translations=PackedStringArray("res://i18n/strings.de.translation", "res://i18n/strings.en.translation")
+locale/translations=PackedStringArray("res://i18n/strings.de.translation", "res://i18n/strings.en.translation", "res://i18n/strings.zh.translation")
 locale/fallback="en"
 
 [audio]
