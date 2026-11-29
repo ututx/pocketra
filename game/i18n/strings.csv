@@ -788,3 +788,4 @@ commander.stance.attack,Angriff,Attack,进攻
 commander.stance.hold,Halten,Hold,坚守
 commander.stance.defend,Verteidigen,Defend,防守
 commander.stance.retreat,Rückzug,Retreat,撤退
+buildbar.only_full,nur in der Vollversion,full version only,仅完整版可用

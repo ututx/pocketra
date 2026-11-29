@@ -711,7 +711,7 @@ func _on_tap(s: BuildSlot) -> void:
 
 		if HomepageDemo.enabled() and HomepageDemo.locked(world.type_names[s.type_id],
 				world.types[world.type_names[s.type_id]]):
-			blocked.emit("%s — %s" % [label, "nur in der Vollversion" if Lang.is_de() else "full version only"])
+			blocked.emit("%s — %s" % [label, tr("buildbar.only_full")])
 			return
 		if s.limited:
 			var lim: int = world.sim.build_limit(s.type_id) if world.sim.has_method("build_limit") else 0
