@@ -1146,7 +1146,27 @@ func get_message(key: String) -> String:
 		_load_missions_de()
 		if _missions_de.has(key):
 			return _missions_de[key]
+	if Lang.is_zh():
+		_load_messages_zh()
+		if _messages_zh.has(key):
+			return str(_messages_zh[key])
 	return messages.get(key, key)
+
+
+var _messages_zh := {}
+var _messages_zh_loaded := false
+
+
+func _load_messages_zh() -> void:
+	if _messages_zh_loaded:
+		return
+	_messages_zh_loaded = true
+	if not FileAccess.file_exists("res://i18n/messages_zh.json"):
+		return
+	var txt := FileAccess.get_file_as_string("res://i18n/messages_zh.json")
+	var data = JSON.parse_string(txt)
+	if data is Dictionary:
+		_messages_zh = data
 
 
 func display_message(text: String, prefix: String = "") -> void:
