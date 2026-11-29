@@ -162,6 +162,10 @@ static func video(slug: String, role: String) -> String:
 
 
 static func _ftl_for(slug: String) -> String:
+	if Lang.is_zh():
+		var zf := "res://i18n/ftl_zh/%s.map.zh.ftl" % slug
+		if FileAccess.file_exists(zf):
+			return zf
 	var p := ContentPaths.maps_dir().path_join("%s.map.%s.ftl" % [slug, Lang.code()])
 	if FileAccess.file_exists(p):
 		return p
