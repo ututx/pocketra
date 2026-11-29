@@ -129,7 +129,7 @@ class BuildSlot extends Control:
 
 			draw_rect(r.grow(-Dp.px(3)), Color(0, 0, 0, 0.34), true)
 
-		if not done and name_text != "":
+		if not done and name_text != "" and Lang.is_zh():
 			var lfs := int(maxf(9.0, Dp.px(9)))
 			var strip_h := lfs + Dp.px(3)
 			var strip := Rect2(r.position.x, r.end.y - strip_h, r.size.x, strip_h)
